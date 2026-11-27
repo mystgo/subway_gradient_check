@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지하철 경사도 지도</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --text: #1d2129; --muted: #5f6673; --line: #d9dde3;
+    --accent: #2457d6; --ok: #1f8a4c; --warn: #c27c00; --bad: #c8322f; --unknown: #8a919c;
+    --route: #2457d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161a; --surface: #1d2026; --text: #e8eaee; --muted: #a0a7b3; --line: #343842;
+      --accent: #7aa2ff; --ok: #4cc47f; --warn: #f0b23c; --bad: #ff6b66; --unknown: #8a919c;
+      --route: #7aa2ff;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161a; --surface: #1d2026; --text: #e8eaee; --muted: #a0a7b3; --line: #343842;
+    --accent: #7aa2ff; --ok: #4cc47f; --warn: #f0b23c; --bad: #ff6b66; --unknown: #8a919c;
+    --route: #7aa2ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.5; }
+  header { padding: 16px; max-width: 960px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 1.35rem; }
+  header p { margin: 0; color: var(--muted); font-size: .9rem; }
+  .notice { margin-top: 8px; font-size: .82rem; color: var(--warn); }
+  nav { display: flex; gap: 8px; max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  nav button { flex: 1; padding: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+    border-radius: 10px; font-size: 1rem; cursor: pointer; }
+  nav button[aria-selected="true"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+  main { max-width: 960px; margin: 0 auto; padding: 16px; }
+  section[hidden] { display: none; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+  .card h2 { margin: 0 0 12px; font-size: 1.05rem; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: .82rem; color: var(--muted); margin-bottom: 8px; }
+  .legend span::before { content: ""; display: inline-block; width: 18px; height: 4px; border-radius: 2px;
+    margin-right: 6px; vertical-align: middle; background: var(--c); }
+  .legend .dash::before { background: repeating-linear-gradient(90deg, var(--c) 0 4px, transparent 4px 7px); }
+  .map-wrap { overflow-x: auto; }
+  svg { display: block; width: 100%; min-width: 600px; height: auto; }
+  .level-label { fill: var(--muted); font-size: 12px; }
+  .level-band { fill: var(--bg); }
+  .node circle { fill: var(--surface); stroke: var(--text); stroke-width: 2; }
+  .node text { fill: var(--text); font-size: 12px; text-anchor: middle; paint-order: stroke;
+    stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+  .edge { cursor: pointer; }
+  .edge .hit { stroke: transparent; stroke-width: 18; }
+  .edge .vis { stroke-width: 5; stroke-linecap: round; fill: none; }
+  .edge .tag { font-size: 11px; fill: var(--text); text-anchor: middle; paint-order: stroke;
+    stroke: var(--surface); stroke-width: 4px; }
+  .edge.selected .vis { stroke-width: 9; }
+  .edge.on-route .vis { filter: drop-shadow(0 0 4px var(--route)); }
+  .route-halo { stroke: var(--route); stroke-width: 14; stroke-opacity: .25; stroke-linecap: round; fill: none; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+  label { font-size: .9rem; color: var(--muted); }
+  select, input[type="number"], button.btn { font-size: .95rem; padding: 8px 10px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+  button.btn { cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .detail { font-size: .92rem; }
+  .detail dt { color: var(--muted); float: left; clear: left; width: 6.5em; }
+  .detail dd { margin: 0 0 4px 6.5em; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .8rem; color: #fff; background: var(--c); }
+  .route-result { font-size: .92rem; }
+  .route-result ol { padding-left: 1.3em; margin: 8px 0; }
+  .gauge { text-align: center; padding: 8px 0; }
+  .gauge .big { font-size: 3rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--c, var(--text)); }
+  .gauge .sub { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .level-bar { position: relative; height: 10px; margin: 12px auto; max-width: 320px; background: var(--line); border-radius: 5px; overflow: hidden; }
+  .level-bar i { position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; background: var(--c, var(--text)); }
+  .hint { font-size: .82rem; color: var(--muted); }
+  input[type="range"] { width: 100%; }
+  table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  @media (max-width: 600px) { .gauge .big { font-size: 2.4rem; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">프로토타입</small></h1>
+  <p>역 안의 이동 구간마다 경사도를 기록하고, 휠체어로 갈 수 있는 경로를 찾습니다.</p>
+  <p class="notice">※ "예시역"은 가상의 역이며, 모든 수치는 설명을 위한 예시 데이터입니다.</p>
+</header>
+
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="map">역 지도</button>
+  <button role="tab" aria-selected="false" data-tab="measure">경사 측정</button>
+</nav>
+
+<main>
+  <!-- 역 지도 -->
+  <section id="tab-map">
+    <div class="card">
+      <h2 id="station-title">역 구조도</h2>
+      <div class="legend">
+        <span style="--c:var(--ok)">1/12 이하 (기준 충족)</span>
+        <span style="--c:var(--warn)">1/12 ~ 1/8 (완화 기준)</span>
+        <span style="--c:var(--bad)">1/8 초과</span>
+        <span class="dash" style="--c:var(--unknown)">미측정</span>
+        <span style="--c:var(--text)">계단·에스컬레이터 (휠체어 불가)</span>
+        <span class="dash" style="--c:var(--accent)">엘리베이터</span>
+      </div>
+      <div class="map-wrap"><svg id="map" viewBox="0 0 780 440" role="img" aria-label="역 구조도"></svg></div>
+      <p class="hint">구간(선)을 누르면 상세 정보가 보입니다.</p>
+    </div>
+
+    <div class="card">
+      <h2>구간 정보</h2>
+      <div id="edge-detail" class="detail"><span class="hint">선택된 구간이 없습니다.</span></div>
+    </div>
+
+    <div class="card">
+      <h2>휠체어 경로 찾기</h2>
+      <div class="row">
+        <label>출발 <select id="from"></select></label>
+        <label>도착 <select id="to"></select></label>
+      </div>
+      <div class="row">
+        <label>허용 최대 경사
+          <select id="max-slope">
+            <option value="5">1/20 (5%) — 혼자 이동</option>
+            <option value="8.33" selected>1/12 (8.3%) — 법정 기준</option>
+            <option value="12.5">1/8 (12.5%) — 보조자 동행</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="allow-unknown" checked> 미측정 구간 포함</label>
+        <button class="btn primary" id="find-route">경로 찾기</button>
+      </div>
+      <div id="route-result" class="route-result"></div>
+    </div>
+  </section>
+
+  <!-- 경사 측정 -->
+  <section id="tab-measure" hidden>
+    <div class="card">
+      <h2>스마트폰 경사계</h2>
+      <p class="hint">휴대폰을 경사로 바닥에 <b>진행 방향으로 길게</b> 내려놓고 측정하세요.
+        먼저 평평한 바닥에서 "영점 맞추기"를 하면 더 정확합니다.</p>
+      <div class="row">
+        <button class="btn primary" id="sensor-start">센서 켜기</button>
+        <button class="btn" id="calibrate" disabled>영점 맞추기</button>
+        <span id="sensor-status" class="hint">센서 꺼짐</span>
+      </div>
+      <div class="gauge" id="gauge">
+        <div class="big" id="g-percent">–</div>
+        <div class="sub" id="g-sub">각도 – · 기울기 1:–</div>
+        <div class="level-bar"><i id="g-bubble"></i></div>
+        <div id="g-class"></div>
+      </div>
+      <details>
+        <summary class="hint">센서가 없는 기기 (PC 등): 직접 입력</summary>
+        <div class="row" style="margin-top:8px">
+          <input type="range" id="manual" min="0" max="20" step="0.1" value="0">
+          <span class="hint">PC에서 시연할 때 슬라이더로 경사(%)를 입력합니다.</span>
+        </div>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>측정값 저장</h2>
+      <div class="row">
+        <label>구간 <select id="m-edge"></select></label>
+      </div>
+      <div class="row">
+        <button class="btn primary" id="m-record">2초 평균으로 측정·저장</button>
+        <span id="m-status" class="hint"></span>
+      </div>
+      <p class="hint">저장하면 역 지도의 해당 구간 색상과 경로 찾기 결과에 바로 반영됩니다. (이 브라우저에만 저장)</p>
+    </div>
+
+    <div class="card">
+      <h2>측정 기록</h2>
+      <div id="history"></div>
+      <div class="row" style="margin-top:8px">
+        <button class="btn" id="export">JSON 내보내기</button>
+        <button class="btn" id="reset">기록 초기화</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+/* =========================================================
+ * 1. 예시 데이터 (가상의 역)
+ *    nodes: 지점 (출구, 대합실, 개찰구, 승강장 등)
+ *    edges: 지점 사이 이동 구간. slope = 경사(%) / null = 미측정
+ * ========================================================= */
+const STATION = {
+  id: "sample-001",
+  name: "예시역",
+  levels: [
+    { z: 0,  label: "지상",      y: 60 },
+    { z: -1, label: "지하 1층 (대합실)", y: 220 },
+    { z: -2, label: "지하 2층 (승강장)", y: 380 }
+  ],
+  nodes: [
+    { id: "E1", name: "1번 출구", type: "exit",     z: 0,  x: 150 },
+    { id: "E2", name: "2번 출구", type: "exit",     z: 0,  x: 330 },
+    { id: "E3", name: "3번 출구", type: "exit",     z: 0,  x: 520 },
+    { id: "E4", name: "4번 출구", type: "exit",     z: 0,  x: 720 },
+    { id: "C1", name: "대합실 서측", type: "hall",  z: -1, x: 150 },
+    { id: "C2", name: "대합실 중앙", type: "hall",  z: -1, x: 330 },
+    { id: "G",  name: "개찰구",     type: "gate",  z: -1, x: 425 },
+    { id: "C3", name: "대합실 동측", type: "hall",  z: -1, x: 520 },
+    { id: "C4", name: "대합실 동단", type: "hall",  z: -1, x: 720 },
+    { id: "P",  name: "승강장",     type: "platform", z: -2, x: 425 },
+    { id: "T",  name: "환승통로",   type: "transfer", z: -2, x: 670 }
+  ],
+  edges: [
+    { id: "e1",  from: "E1", to: "C1", type: "ramp",      slope: 7.5,  length: 24, note: "출입구 경사로 (지붕 있음)" },
+    { id: "e2",  from: "E2", to: "C2", type: "stairs",    slope: null, length: 18, note: "계단 전용 출구" },
+    { id: "e3",  from: "E3", to: "C3", type: "elevator",  slope: null, length: 0,  note: "외부 엘리베이터" },
+    { id: "e4",  from: "E4", to: "C4", type: "escalator", slope: null, length: 20, note: "상행 에스컬레이터 + 계단" },
+    { id: "e5",  from: "C1", to: "C2", type: "ramp",      slope: 10.2, length: 12, note: "통로 단차 경사로" },
+    { id: "e6",  from: "C2", to: "G",  type: "flat",      slope: 1.0,  length: 30, note: "" },
+    { id: "e7",  from: "G",  to: "C3", type: "flat",      slope: 0.8,  length: 30, note: "" },
+    { id: "e8",  from: "C3", to: "C4", type: "ramp",      slope: null, length: 40, note: "아직 측정하지 않음" },
+    { id: "e9",  from: "G",  to: "P",  type: "elevator",  slope: null, length: 0,  note: "승강장 엘리베이터 (개찰구 안)" },
+    { id: "e10", from: "C3", to: "P",  type: "stairs",    slope: null, length: 22, note: "" },
+    { id: "e11", from: "P",  to: "T",  type: "ramp",      slope: 13.5, length: 18, note: "환승통로 진입 경사로" }
+  ]
+};
+
+const TYPE_LABEL = { ramp: "경사로", flat: "평지 통로", stairs: "계단", escalator: "에스컬레이터", elevator: "엘리베이터" };
+const STORAGE_KEY = "subway-gradient-measurements-v1";
+
+/* 경사 등급: 1/12(8.33%) 이하 기준 충족, 1/8(12.5%)까지 완화 기준 */
+function grade(slope) {
+  if (slope == null) return { key: "unknown", label: "미측정", color: "var(--unknown)" };
+  if (slope <= 8.33) return { key: "ok",   label: "기준 충족", color: "var(--ok)" };
+  if (slope <= 12.5) return { key: "warn", label: "완화 기준", color: "var(--warn)" };
+  return { key: "bad", label: "기준 초과", color: "var(--bad)" };
+}
+const ratio = (pct) => pct > 0.05 ? "1:" + (100 / pct).toFixed(1) : "평지";
+const isSlopeType = (t) => t === "ramp" || t === "flat";
+
+/* ---------- 저장된 측정값 ---------- */
+function loadHistory() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; } catch { return []; }
+}
+function saveHistory(h) {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(h)); } catch {}
+}
+let history = loadHistory();
+function applyHistory() {
+  for (const m of history) {
+    const e = STATION.edges.find(x => x.id === m.edgeId);
+    if (e) { e.slope = m.slope; e.measuredAt = m.at; }
+  }
+}
+applyHistory();
+
+/* =========================================================
+ * 2. 역 지도 (SVG)
+ * ========================================================= */
+const svg = document.getElementById("map");
+const NS = "http://www.w3.org/2000/svg";
+const nodeById = Object.fromEntries(STATION.nodes.map(n => [n.id, n]));
+const levelY = Object.fromEntries(STATION.levels.map(l => [l.z, l.y]));
+let selectedEdge = null;
+let routeEdges = new Set();
+
+function el(tag, attrs = {}, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text != null) e.textContent = text;
+  return e;
+}
+function pos(n) { return { x: n.x, y: levelY[n.z] }; }
+
+function edgeStyle(e) {
+  if (e.type === "stairs" || e.type === "escalator") return { color: "var(--text)", dash: "2 6" };
+  if (e.type === "elevator") return { color: "var(--accent)", dash: "8 6" };
+  const g = grade(e.slope);
+  return { color: g.color, dash: g.key === "unknown" ? "6 6" : null };
+}
+function edgeTag(e) {
+  if (e.type === "stairs") return "계단";
+  if (e.type === "escalator") return "에스컬레이터";
+  if (e.type === "elevator") return "엘리베이터";
+  return e.slope == null ? "미측정" : e.slope.toFixed(1) + "%";
+}
+
+function drawMap() {
+  svg.innerHTML = "";
+  document.getElementById("station-title").textContent = STATION.name + " 구조도";
+  for (const l of STATION.levels) {
+    svg.appendChild(el("rect", { class: "level-band", x: 0, y: l.y - 45, width: 780, height: 90, rx: 8 }));
+    svg.appendChild(el("text", { class: "level-label", x: 8, y: l.y - 30 }, l.label));
+  }
+  for (const e of STATION.edges) {
+    const a = pos(nodeById[e.from]), b = pos(nodeById[e.to]);
+    const s = edgeStyle(e);
+    const g = el("g", { class: "edge" + (selectedEdge === e.id ? " selected" : "") + (routeEdges.has(e.id) ? " on-route" : ""),
+      tabindex: 0, role: "button", "aria-label": `${nodeById[e.from].name}–${nodeById[e.to].name} ${TYPE_LABEL[e.type]} ${edgeTag(e)}` });
+    if (routeEdges.has(e.id)) g.appendChild(el("line", { class: "route-halo", x1: a.x, y1: a.y, x2: b.x, y2: b.y }));
+    const vis = el("line", { class: "vis", x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: s.color });
+    if (s.dash) vis.setAttribute("stroke-dasharray", s.dash);
+    g.appendChild(vis);
+    g.appendChild(el("line", { class: "hit", x1: a.x, y1: a.y, x2: b.x, y2: b.y }));
+    g.appendChild(el("text", { class: "tag", x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 - 6 }, edgeTag(e)));
+    g.addEventListener("click", () => selectEdge(e.id));
+    g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectEdge(e.id); } });
+    svg.appendChild(g);
+  }
+  for (const n of STATION.nodes) {
+    const p = pos(n);
+    const g = el("g", { class: "node" });
+    g.appendChild(el("circle", { cx: p.x, cy: p.y, r: 8 }));
+    g.appendChild(el("text", { x: p.x, y: n.z === 0 ? p.y - 16 : p.y + 24 }, n.name));
+    svg.appendChild(g);
+  }
+}
+
+function selectEdge(id) {
+  selectedEdge = id;
+  const e = STATION.edges.find(x => x.id === id);
+  const g = grade(e.slope);
+  const showSlope = isSlopeType(e.type);
+  document.getElementById("edge-detail").innerHTML = `
+    <dl>
+      <dt>구간</dt><dd>${nodeById[e.from].name} ↔ ${nodeById[e.to].name}</dd>
+      <dt>종류</dt><dd>${TYPE_LABEL[e.type]}</dd>
+      ${showSlope ? `<dt>경사</dt><dd>${e.slope == null ? "미측정" : `${e.slope.toFixed(1)}% (${ratio(e.slope)})`}
+        <span class="badge" style="--c:${g.color}">${g.label}</span></dd>` : ""}
+      ${e.length ? `<dt>길이</dt><dd>약 ${e.length}m</dd>` : ""}
+      <dt>휠체어</dt><dd>${e.type === "stairs" || e.type === "escalator" ? "이용 불가" : "이용 가능 (경사 조건 확인)"}</dd>
+      ${e.note ? `<dt>메모</dt><dd>${e.note}</dd>` : ""}
+      ${e.measuredAt ? `<dt>측정일</dt><dd>${new Date(e.measuredAt).toLocaleString("ko-KR")}</dd>` : ""}
+    </dl>`;
+  if (isSlopeType(e.type)) document.getElementById("m-edge").value = e.id;
+  drawMap();
+}
+
+/* =========================================================
+ * 3. 휠체어 경로 찾기 (다익스트라)
+ * ========================================================= */
+function findRoute(from, to, maxSlope, allowUnknown) {
+  const passable = (e) => {
+    if (e.type === "stairs" || e.type === "escalator") return false;
+    if (e.type === "elevator") return true;
+    if (e.slope == null) return allowUnknown;
+    return e.slope <= maxSlope;
+  };
+  // 비용: 거리 + 경사 페널티 (가파를수록 피하도록)
+  const cost = (e) => e.type === "elevator" ? 15 : (e.length || 1) * (1 + (e.slope ?? 5) / 5);
+  const dist = { [from]: 0 }, prev = {}, done = new Set();
+  while (true) {
+    let u = null;
+    for (const k in dist) if (!done.has(k) && (u === null || dist[k] < dist[u])) u = k;
+    if (u === null || u === to) break;
+    done.add(u);
+    for (const e of STATION.edges) {
+      if (!passable(e)) continue;
+      const v = e.from === u ? e.to : e.to === u ? e.from : null;
+      if (!v || done.has(v)) continue;
+      const d = dist[u] + cost(e);
+      if (dist[v] === undefined || d < dist[v]) { dist[v] = d; prev[v] = { node: u, edge: e }; }
+    }
+  }
+  if (dist[to] === undefined) return null;
+  const path = [];
+  for (let n = to; n !== from; n = prev[n].node) path.unshift({ from: prev[n].node, to: n, edge: prev[n].edge });
+  return path;
+}
+
+function fillSelects() {
+  const opts = STATION.nodes.map(n => `<option value="${n.id}">${n.name}</option>`).join("");
+  document.getElementById("from").innerHTML = opts;
+  document.getElementById("to").innerHTML = opts;
+  document.getElementById("from").value = "E1";
+  document.getElementById("to").value = "P";
+  document.getElementById("m-edge").innerHTML = STATION.edges.filter(e => isSlopeType(e.type))
+    .map(e => `<option value="${e.id}">${nodeById[e.from].name} ↔ ${nodeById[e.to].name} (${TYPE_LABEL[e.type]})</option>`).join("");
+}
+
+document.getElementById("find-route").addEventListener("click", () => {
+  const from = document.getElementById("from").value, to = document.getElementById("to").value;
+  const maxSlope = parseFloat(document.getElementById("max-slope").value);
+  const allowUnknown = document.getElementById("allow-unknown").checked;
+  const out = document.getElementById("route-result");
+  if (from === to) { out.innerHTML = "출발지와 도착지가 같습니다."; routeEdges = new Set(); drawMap(); return; }
+  const path = findRoute(from, to, maxSlope, allowUnknown);
+  if (!path) {
+    routeEdges = new Set();
+    // 출발지가 출구라면, 같은 조건으로 갈 수 있는 다른 출구를 찾아 추천
+    const alternatives = nodeById[from].type === "exit"
+      ? STATION.nodes.filter(n => n.type === "exit" && n.id !== from && findRoute(n.id, to, maxSlope, allowUnknown))
+      : [];
+    out.innerHTML = `<b style="color:var(--bad)">조건에 맞는 경로가 없습니다.</b> ` +
+      (alternatives.length
+        ? `대신 <b>${alternatives.map(n => n.name).join(", ")}</b>로 들어오면 이동할 수 있습니다.`
+        : `허용 경사를 높이거나 다른 출발지를 선택해 보세요.`);
+  } else {
+    routeEdges = new Set(path.map(p => p.edge.id));
+    const unknown = path.some(p => isSlopeType(p.edge.type) && p.edge.slope == null);
+    const maxOnRoute = Math.max(0, ...path.map(p => p.edge.slope ?? 0));
+    out.innerHTML = `<b style="color:var(--ok)">이동 가능한 경로를 찾았습니다.</b>
+      <ol>${path.map(p => `<li>${nodeById[p.from].name} → ${nodeById[p.to].name}
+        · ${TYPE_LABEL[p.edge.type]}${isSlopeType(p.edge.type) ? ` ${p.edge.slope == null ? "(미측정)" : p.edge.slope.toFixed(1) + "%"}` : ""}</li>`).join("")}</ol>
+      <div class="hint">경로상 최대 경사: ${maxOnRoute.toFixed(1)}%${unknown ? " · <span style='color:var(--warn)'>미측정 구간이 포함되어 있습니다</span>" : ""}</div>`;
+  }
+  drawMap();
+});
+
+/* =========================================================
+ * 4. 스마트폰 경사계 (DeviceOrientation)
+ *    폰을 바닥에 눕혔을 때 beta/gamma 로부터 전체 기울기 계산
+ * ========================================================= */
+let current = null;          // 현재 경사 (%)
+let offset = { b: 0, g: 0 }; // 영점
+let raw = { b: 0, g: 0 };
+let samples = [];
+const rad = d => d * Math.PI / 180, deg = r => r * 180 / Math.PI;
+
+function tiltPercent(b, g) {
+  const angle = deg(Math.acos(Math.min(1, Math.cos(rad(b)) * Math.cos(rad(g)))));
+  return { angle, pct: Math.tan(rad(angle)) * 100 };
+}
+function updateGauge(pct, angle, bx = 0) {
+  current = pct;
+  samples.push({ t: Date.now(), pct });
+  samples = samples.filter(s => Date.now() - s.t < 2000);
+  const g = grade(pct);
+  const gauge = document.getElementById("gauge");
+  gauge.style.setProperty("--c", g.color);
+  document.getElementById("g-percent").textContent = pct.toFixed(1) + "%";
+  document.getElementById("g-sub").textContent = `각도 ${angle.toFixed(1)}° · 기울기 ${ratio(pct)}`;
+  document.getElementById("g-class").innerHTML = `<span class="badge" style="--c:${g.color}">${g.label}</span>`;
+  document.getElementById("g-bubble").style.left = (50 + Math.max(-48, Math.min(48, bx * 3))) + "%";
+}
+function onOrientation(ev) {
+  if (ev.beta == null) return;
+  raw = { b: ev.beta, g: ev.gamma };
+  const b = ev.beta - offset.b, g = ev.gamma - offset.g;
+  const t = tiltPercent(b, g);
+  updateGauge(t.pct, t.angle, b);
+}
+
+document.getElementById("sensor-start").addEventListener("click", async () => {
+  const status = document.getElementById("sensor-status");
+  if (typeof DeviceOrientationEvent === "undefined") { status.textContent = "이 기기는 방향 센서를 지원하지 않습니다. 아래 직접 입력을 사용하세요."; return; }
+  try {
+    if (typeof DeviceOrientationEvent.requestPermission === "function") {   // iOS
+      const r = await DeviceOrientationEvent.requestPermission();
+      if (r !== "granted") { status.textContent = "센서 권한이 거부되었습니다."; return; }
+    }
+    window.addEventListener("deviceorientation", onOrientation);
+    status.textContent = "센서 작동 중 (값이 변하지 않으면 센서가 없는 기기입니다)";
+    document.getElementById("calibrate").disabled = false;
+  } catch (err) { status.textContent = "센서를 켤 수 없습니다: " + err.message; }
+});
+document.getElementById("calibrate").addEventListener("click", () => {
+  offset = { ...raw };
+  document.getElementById("sensor-status").textContent = "영점 설정 완료";
+});
+document.getElementById("manual").addEventListener("input", (ev) => {
+  const pct = parseFloat(ev.target.value);
+  updateGauge(pct, deg(Math.atan(pct / 100)), pct);
+});
+
+/* ---------- 측정 저장 ---------- */
+document.getElementById("m-record").addEventListener("click", () => {
+  const status = document.getElementById("m-status");
+  if (current == null) { status.textContent = "먼저 센서를 켜거나 값을 입력하세요."; return; }
+  status.textContent = "측정 중… 움직이지 마세요";
+  setTimeout(() => {
+    const recent = samples.length ? samples : [{ pct: current }];
+    const avg = recent.reduce((s, x) => s + x.pct, 0) / recent.length;
+    const edgeId = document.getElementById("m-edge").value;
+    const m = { edgeId, stationId: STATION.id, slope: Math.round(avg * 10) / 10, samples: recent.length, at: new Date().toISOString() };
+    history.push(m);
+    saveHistory(history);
+    applyHistory();
+    status.textContent = `${m.slope}% 저장됨 (${grade(m.slope).label})`;
+    renderHistory();
+    drawMap();
+  }, 2000);
+});
+
+function renderHistory() {
+  const box = document.getElementById("history");
+  if (!history.length) { box.innerHTML = `<span class="hint">아직 측정 기록이 없습니다.</span>`; return; }
+  box.innerHTML = `<table><thead><tr><th>일시</th><th>구간</th><th>경사</th><th>판정</th></tr></thead><tbody>
+    ${history.slice().reverse().map(m => {
+      const e = STATION.edges.find(x => x.id === m.edgeId); const g = grade(m.slope);
+      return `<tr><td>${new Date(m.at).toLocaleString("ko-KR")}</td>
+        <td>${e ? nodeById[e.from].name + " ↔ " + nodeById[e.to].name : m.edgeId}</td>
+        <td>${m.slope}% (${ratio(m.slope)})</td><td><span class="badge" style="--c:${g.color}">${g.label}</span></td></tr>`;
+    }).join("")}</tbody></table>`;
+}
+document.getElementById("export").addEventListener("click", () => {
+  const data = { station: STATION, measurements: history, exportedAt: new Date().toISOString() };
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+  a.download = `${STATION.id}-measurements.json`;
+  a.click();
+});
+document.getElementById("reset").addEventListener("click", () => {
+  if (!confirm("이 브라우저에 저장된 측정 기록을 모두 지울까요?")) return;
+  history = []; saveHistory(history); location.reload();
+});
+
+/* ---------- 탭 ---------- */
+document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b === btn));
+  document.getElementById("tab-map").hidden = btn.dataset.tab !== "map";
+  document.getElementById("tab-measure").hidden = btn.dataset.tab !== "measure";
+}));
+
+fillSelects();
+drawMap();
+renderHistory();
+</script>
+</body>
+</html>
