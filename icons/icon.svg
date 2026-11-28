@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="0" fill="#2457d6"/>
+  <!-- ramp -->
+  <path d="M96 384 L416 384 L416 216 Z" fill="#ffffff"/>
+  <!-- angle arc -->
+  <path d="M176 384 A80 80 0 0 0 170 354" fill="none" stroke="#2457d6" stroke-width="14" stroke-linecap="round"/>
+  <!-- level bubble -->
+  <rect x="136" y="120" width="240" height="56" rx="28" fill="none" stroke="#ffffff" stroke-width="16"/>
+  <circle cx="276" cy="148" r="16" fill="#7ee0a6"/>
+</svg>

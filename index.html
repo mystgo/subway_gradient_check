@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>지하철 경사도 지도</title>
+<meta name="description" content="지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.">
+<meta name="theme-color" content="#2457d6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="경사도 측정">
 <style>
   :root {
     --bg: #f6f7f9; --surface: #ffffff; --text: #1d2129; --muted: #5f6673; --line: #d9dde3;
@@ -111,12 +119,15 @@
   .detail dd { margin: 0 0 4px 6.5em; font-size: .92rem; }
   .route-result { font-size: .92rem; }
   .route-result ol { padding-left: 1.3em; margin: 8px 0; }
+  .net { display: inline-block; margin-left: 6px; vertical-align: middle; }
+  .install { border-color: var(--accent); }
+  .install[hidden] { display: none; }
   @media (max-width: 600px) { .gauge .big { font-size: 2.4rem; } nav button { font-size: .88rem; } }
 </style>
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.2</small></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.3</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -129,6 +140,14 @@
 <main>
   <!-- ================= 현장 측정 ================= -->
   <section id="tab-measure">
+    <div class="card install" id="install-card" hidden>
+      <h2>홈 화면에 설치하기</h2>
+      <p class="hint" id="install-text">홈 화면에 설치하면 어플처럼 바로 열리고, 인터넷이 안 되는 역 안에서도 쓸 수 있습니다.</p>
+      <div class="row">
+        <button class="btn primary" id="install-btn" hidden>설치하기</button>
+        <button class="btn" id="install-close">닫기</button>
+      </div>
+    </div>
     <div class="card">
       <h2>1. 경사로 고르기</h2>
       <div class="row">
@@ -280,7 +299,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.2";
+const APP_VERSION = "0.3";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -793,6 +812,44 @@ document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("cli
   for (const t of ["measure", "status", "map"]) $("tab-" + t).hidden = btn.dataset.tab !== t;
   if (btn.dataset.tab === "status") renderStatus();
 }));
+
+/* ---------- 설치 · 오프라인 ---------- */
+const KEY_INSTALL_DISMISS = "sgc-install-dismissed-v1";
+const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+let deferredInstall = null;
+function showInstall(text, withButton) {
+  if (isStandalone() || load(KEY_INSTALL_DISMISS, false)) return;
+  if (text) $("install-text").innerHTML = text;
+  $("install-btn").hidden = !withButton;
+  $("install-card").hidden = false;
+}
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferredInstall = e; showInstall(null, true); });
+$("install-btn").addEventListener("click", async () => {
+  if (!deferredInstall) return;
+  deferredInstall.prompt();
+  await deferredInstall.userChoice.catch(() => {});
+  deferredInstall = null; $("install-card").hidden = true;
+});
+$("install-close").addEventListener("click", () => { $("install-card").hidden = true; store(KEY_INSTALL_DISMISS, true); });
+window.addEventListener("appinstalled", () => { $("install-card").hidden = true; });
+if (isIOS && !isStandalone()) {
+  showInstall("아이폰은 Safari 아래쪽의 <b>공유 버튼(□↑)</b> → <b>홈 화면에 추가</b>를 누르면 설치됩니다. "
+    + "설치하면 인터넷이 안 되는 역 안에서도 쓸 수 있고, 측정 기록이 지워질 위험도 줄어듭니다.", false);
+}
+
+function showNet() {
+  $("net").textContent = navigator.onLine ? "온라인" : "오프라인";
+  $("net").style.color = navigator.onLine ? "" : "var(--warn)";
+}
+window.addEventListener("online", showNet); window.addEventListener("offline", showNet); showNet();
+
+const secure = location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
+if ("serviceWorker" in navigator && secure) {
+  navigator.serviceWorker.register("sw.js").catch((e) => console.warn("서비스 워커 등록 실패", e));
+}
+// 브라우저가 저장 공간이 부족할 때 측정 기록을 지우지 않도록 요청
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
 /* ---------- 시작 ---------- */
 if (!RAMPS.length) $("ramp-list").innerHTML = `<span class="hint" style="color:var(--bad)">경사로 목록(data/ramps.js)을 불러오지 못했습니다.</span>`;
