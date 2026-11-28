@@ -127,7 +127,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.3</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.4</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -218,7 +218,8 @@
         <button class="btn primary big" id="save" disabled>이 경사로 기록 저장</button>
         <button class="btn" id="clear-readings">측정값 지우기</button>
       </div>
-      <p class="hint">기록은 이 휴대폰의 브라우저에 저장됩니다. "측정 현황" 탭에서 파일로 내보내 모아 주세요.</p>
+      <p class="hint">기록은 이 기기에 저장되고, 인터넷이 연결되면 서버로 자동 전송됩니다.
+        <b>메모와 측정값은 다른 측정자에게 공개</b>되고, 측정자 이름은 서버에만 저장되며 공개되지 않습니다.</p>
     </div>
   </section>
 
@@ -240,6 +241,15 @@
       <div class="table-wrap" id="records"></div>
     </div>
     <div class="card">
+      <h2>서버 동기화</h2>
+      <p class="hint">측정 기록은 서버로 자동 전송되고, 다른 측정자의 기록도 받아 와서 위 현황에 합쳐집니다.
+        인터넷이 없을 때는 이 기기에 모아 두었다가 연결되면 보냅니다.</p>
+      <div class="row">
+        <button class="btn primary" id="sync-now">지금 동기화</button>
+        <span id="sync-status" class="hint" role="status">동기화 전</span>
+      </div>
+    </div>
+    <div class="card">
       <h2>내보내기 · 합치기</h2>
       <p class="hint">여러 사람이 측정한 기록은 JSON 파일로 내보낸 뒤, 한 기기에서 "가져오기"로 합칠 수 있습니다. 같은 기록은 중복되지 않습니다.</p>
       <div class="row">
@@ -247,7 +257,7 @@
         <button class="btn" id="export-csv">CSV 내보내기 (엑셀용)</button>
         <label class="btn" style="cursor:pointer">JSON 가져오기<input type="file" id="import" accept="application/json,.json" hidden></label>
       </div>
-      <div class="row"><button class="btn" id="reset">이 기기의 기록 모두 지우기</button><span id="io-status" class="hint"></span></div>
+      <div class="row"><button class="btn" id="reset">이 기기의 기록 지우기 (서버 기록은 유지)</button><span id="io-status" class="hint"></span></div>
     </div>
   </section>
 
@@ -299,7 +309,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.3";
+const APP_VERSION = "0.4";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -588,6 +598,10 @@ $("save").addEventListener("click", () => {
   readings = []; resetForm();
   $("m-status").textContent = `저장했습니다: ${r.station} ${r.kind} ${r.location} — ${rec.maxPct.toFixed(1)}% (${grade(rec.maxPct).label})`;
   selectRamp(r.id); fillStations(); renderStatus();
+  sync().then(() => {
+    const st = records.find(x => x.id === rec.id);
+    $("m-status").textContent += st && st.synced ? " · 서버 전송됨" : " · 오프라인: 연결되면 자동 전송";
+  });
 });
 
 /* =========================================================
@@ -653,16 +667,17 @@ $("import").addEventListener("change", async (ev) => {
     const add = d.records.filter(r => r && r.id && r.rampId && typeof r.maxPct === "number" && !have.has(r.id));
     const haveC = new Set(customRamps.map(r => r.id));
     const addC = (d.customRamps || []).filter(r => r && r.id && !haveC.has(r.id));
+    add.forEach(r => { r.synced = false; delete r.syncError; delete r.fromServer; });   // 서버가 중복을 걸러 준다
     records = records.concat(add); customRamps = customRamps.concat(addC);
     store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps);
     $("io-status").textContent = `${add.length}건을 합쳤습니다 (중복 ${d.records.length - add.length}건 제외).`;
-    fillLines(); fillStations(); renderStatus();
+    fillLines(); fillStations(); renderStatus(); sync();
   } catch (e) { $("io-status").textContent = "가져오기 실패: " + e.message; }
   ev.target.value = "";
 });
 $("reset").addEventListener("click", () => {
   if (!confirm("이 기기에 저장된 측정 기록을 모두 지울까요? 먼저 JSON으로 내보내 두는 것을 권장합니다.")) return;
-  records = []; customRamps = []; store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps);
+  records = []; customRamps = []; store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps); store(KEY_PULL, null);
   fillLines(); fillStations(); renderStatus(); $("io-status").textContent = "모두 지웠습니다.";
 });
 
@@ -813,6 +828,114 @@ document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("cli
   if (btn.dataset.tab === "status") renderStatus();
 }));
 
+/* =========================================================
+ * 5. 서버 동기화 (Supabase)
+ *   - 공개 키는 브라우저에 노출되도록 만들어진 키다. 서버 권한은
+ *     "추가"와 "공개 열 조회"만 허용되어 있다 (수정·삭제 불가, 측정자 이름 비공개).
+ * ========================================================= */
+const SERVER = {
+  url: "https://yabiwwcxmkbgrlxzdhvi.supabase.co/rest/v1/measurements",
+  key: "sb_publishable_QN97R0wz-1tHZh7jytcupw_0bFwQHOx"
+};
+const KEY_DEVICE = "sgc-device-v1", KEY_PULL = "sgc-last-pull-v1";
+const PUBLIC_COLS = "id,ramp_id,operator,line,station,kind,location,design_slope,max_pct,avg_pct,readings,length_m,width_m,handrail,memo,custom_ramp,measured_at,app_version,created_at";
+let deviceId = load(KEY_DEVICE, null);
+if (!deviceId) { deviceId = uid(); store(KEY_DEVICE, deviceId); }
+let syncing = null, lastSyncAt = null, lastSyncError = "";
+
+function toRow(r) {
+  const round = (v) => v == null ? null : Math.round(v * 100) / 100;
+  return {
+    id: r.id, ramp_id: r.rampId, operator: r.operator, line: r.line, station: r.station, kind: r.kind, location: r.location,
+    design_slope: r.designSlope ?? null, max_pct: round(r.maxPct), avg_pct: round(r.avgPct),
+    readings: r.readings.map(x => ({ pct: x.pct, method: x.method, at: x.at, ...(x.warn ? { warn: x.warn } : {}) })),
+    length_m: r.lengthM ?? null, width_m: r.widthM ?? null, handrail: r.handrail || null,
+    memo: (r.memo || "").slice(0, 1000), measured_by: (r.measuredBy || "").slice(0, 50), device_id: deviceId,
+    custom_ramp: r.customRamp || null, measured_at: r.at, app_version: r.appVersion || ""
+  };
+}
+function fromRow(w) {
+  return {
+    id: w.id, rampId: w.ramp_id, operator: w.operator, line: w.line, station: w.station, kind: w.kind, location: w.location,
+    designSlope: w.design_slope == null ? null : +w.design_slope, readings: w.readings || [],
+    maxPct: +w.max_pct, avgPct: +w.avg_pct, lengthM: w.length_m == null ? null : +w.length_m, widthM: w.width_m == null ? null : +w.width_m,
+    handrail: w.handrail, memo: w.memo || "", measuredBy: "", at: w.measured_at, appVersion: w.app_version,
+    customRamp: w.custom_ramp || undefined, synced: true, fromServer: true
+  };
+}
+async function api(method, query, body, prefer) {
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 15000);
+  try {
+    const res = await fetch(SERVER.url + query, {
+      method, signal: ctl.signal,
+      headers: { apikey: SERVER.key, "Content-Type": "application/json", ...(prefer ? { Prefer: prefer } : {}) },
+      body: body ? JSON.stringify(body) : undefined
+    });
+    if (!res.ok) { const e = new Error(`서버 오류 ${res.status}`); e.status = res.status; e.detail = await res.text().catch(() => ""); throw e; }
+    return method === "GET" ? res.json() : null;
+  } finally { clearTimeout(t); }
+}
+async function pushPending() {
+  const pending = records.filter(r => !r.synced && !r.syncError);
+  const post = (rows) => api("POST", "?on_conflict=id", rows, "resolution=ignore-duplicates,return=minimal");
+  for (let i = 0; i < pending.length; i += 50) {
+    const batch = pending.slice(i, i + 50);
+    try { await post(batch.map(toRow)); batch.forEach(r => r.synced = true); }
+    catch (e) {
+      if (e.status !== 400) throw e;            // 네트워크·서버 문제: 나중에 다시
+      for (const r of batch) {                   // 값 문제: 한 건씩 보내서 문제 기록만 표시
+        try { await post([toRow(r)]); r.synced = true; }
+        catch (e2) { if (e2.status === 400) r.syncError = (e2.detail || "").slice(0, 200); else throw e2; }
+      }
+    } finally { store(KEY_RECORDS, records); }
+  }
+}
+async function pullNew() {
+  let since = load(KEY_PULL, "1970-01-01T00:00:00Z"), added = 0;
+  for (let page = 0; page < 50; page++) {
+    const rows = await api("GET", `?select=${PUBLIC_COLS}&created_at=gte.${encodeURIComponent(since)}&order=created_at.asc&limit=1000`);
+    const byId = new Map(records.map(r => [r.id, r]));
+    for (const w of rows) {
+      const mine = byId.get(w.id);
+      if (mine) { mine.synced = true; continue; }
+      const rec = fromRow(w); records.push(rec); byId.set(rec.id, rec); added++;
+      if (rec.customRamp && rec.customRamp.id && !customRamps.some(c => c.id === rec.customRamp.id)) customRamps.push(rec.customRamp);
+    }
+    if (rows.length) since = rows[rows.length - 1].created_at;
+    if (rows.length < 1000) break;
+  }
+  store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps); store(KEY_PULL, since);
+  return added;
+}
+function showSync(msg) {
+  const pending = records.filter(r => !r.synced && !r.syncError).length;
+  const bad = records.filter(r => r.syncError).length;
+  $("sync-status").textContent = msg || [
+    lastSyncAt ? `마지막 동기화 ${lastSyncAt.toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" })}` : "동기화 전",
+    `미전송 ${pending}건`, bad ? `전송 불가 ${bad}건` : "", lastSyncError ? `(${lastSyncError})` : ""
+  ].filter(Boolean).join(" · ");
+}
+function sync() {
+  if (syncing) return syncing;
+  if (!navigator.onLine) { showSync(); return Promise.resolve(); }
+  showSync("동기화 중…");
+  syncing = (async () => {
+    try {
+      await pushPending();
+      const added = await pullNew();
+      lastSyncAt = new Date(); lastSyncError = "";
+      if (added) { fillLines(); fillStations(); }
+      renderStatus();
+    } catch (e) {
+      lastSyncError = e.name === "AbortError" ? "서버 응답 없음" : e.message;
+    } finally { syncing = null; showSync(); }
+  })();
+  return syncing;
+}
+$("sync-now").addEventListener("click", sync);
+window.addEventListener("online", sync);
+setInterval(() => { if (document.visibilityState === "visible") sync(); }, 60000);
+
 /* ---------- 설치 · 오프라인 ---------- */
 const KEY_INSTALL_DISMISS = "sgc-install-dismissed-v1";
 const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
@@ -853,7 +976,7 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
 
 /* ---------- 시작 ---------- */
 if (!RAMPS.length) $("ramp-list").innerHTML = `<span class="hint" style="color:var(--bad)">경사로 목록(data/ramps.js)을 불러오지 못했습니다.</span>`;
-fillLines(); fillStations(); renderStatus(); updateButtons();
+fillLines(); fillStations(); renderStatus(); updateButtons(); showSync(); sync();
 </script>
 </body>
 </html>
