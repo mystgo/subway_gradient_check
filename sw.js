@@ -1,6 +1,6 @@
 // 오프라인 동작용 서비스 워커.
 // 앱 파일을 바꾸면 VERSION을 올려야 사용자 기기의 캐시가 새 파일로 바뀐다.
-const VERSION = "v0.4.1";
+const VERSION = "v0.5.0";
 const CACHE = "sgc-" + VERSION;
 const SHELL = [
   "./",

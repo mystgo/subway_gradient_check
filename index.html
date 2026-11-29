@@ -132,7 +132,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.4.1</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.5</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -321,7 +321,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.4.1";
+const APP_VERSION = "0.5";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -405,7 +405,9 @@ function selectRamp(id) {
   const rec = latestRecord(id);
   $("target-info").innerHTML = `<b>${esc(r.station)}</b> ${esc(lineLabel(lineKey(r)))} · ${esc(r.kind)} ${esc(r.location)}`
     + (r.designSlope != null ? `<br>도면 설계값: ${r.designSlope}% (${ratio(r.designSlope)})` : "")
-    + (rec ? `<br>최근 기록: ${rec.maxPct.toFixed(1)}% ${badge(rec.maxPct)} (${new Date(rec.at).toLocaleDateString("ko-KR")})` : "");
+    + (rec ? `<br>최근 기록: ${rec.maxPct.toFixed(1)}% ${badge(rec.maxPct)} (${new Date(rec.at).toLocaleDateString("ko-KR")})`
+      + (isMine(rec) ? ` <button class="btn" id="del-latest" style="padding:2px 10px;font-size:.8rem">이 기록 삭제</button>` : "") : "");
+  if ($("del-latest")) $("del-latest").addEventListener("click", () => deleteRecord(rec.id));
   renderRampList(); renderReadings(); updateButtons();
   $("measure-card").scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -652,12 +654,15 @@ function renderStatus() {
 
   const f = $("rec-filter").value;
   const list = records.slice().sort((a, b) => b.at.localeCompare(a.at)).filter(x => f === "all" || grade(x.maxPct).key === f);
-  $("records").innerHTML = list.length ? `<table><thead><tr><th>일시</th><th>역 · 경사로</th><th>최대</th><th>판정</th><th>측정자</th></tr></thead><tbody>${
+  $("records").innerHTML = list.length ? `<table><thead><tr><th>일시</th><th>역 · 경사로</th><th>최대</th><th>판정</th><th>측정자</th><th></th></tr></thead><tbody>${
     list.map(x => `<tr><td>${new Date(x.at).toLocaleString("ko-KR")}</td>
       <td>${esc(x.station)} (${esc(x.line)})<br><small>${esc(x.kind)} ${esc(x.location)}</small></td>
       <td>${x.maxPct.toFixed(1)}%${x.designSlope != null ? `<br><small>설계 ${x.designSlope}%</small>` : ""}</td>
-      <td>${badge(x.maxPct)}</td><td>${esc(x.measuredBy || "")}</td></tr>`).join("")}</tbody></table>`
+      <td>${badge(x.maxPct)}</td><td>${esc(x.measuredBy || "")}</td>
+      <td>${isMine(x) ? `<button class="btn" data-del-rec="${esc(x.id)}" aria-label="이 기록 삭제">삭제</button>` : ""}</td></tr>`).join("")}</tbody></table>
+      <p class="hint">내가 이 기기에서 측정한 기록만 삭제할 수 있습니다.</p>`
     : `<span class="hint">기록이 없습니다.</span>`;
+  $("records").querySelectorAll("[data-del-rec]").forEach(b => b.addEventListener("click", () => deleteRecord(b.dataset.delRec)));
 }
 $("rec-filter").addEventListener("change", renderStatus);
 
@@ -700,7 +705,7 @@ $("import").addEventListener("change", async (ev) => {
 });
 $("reset").addEventListener("click", () => {
   if (!confirm("이 기기에 저장된 측정 기록을 모두 지울까요? 먼저 JSON으로 내보내 두는 것을 권장합니다.")) return;
-  records = []; customRamps = []; store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps); store(KEY_PULL, null);
+  records = []; customRamps = []; store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps); store(KEY_PULL, null); store(KEY_TOMB, null);
   fillLines(); fillStations(); renderStatus(); $("io-status").textContent = "모두 지웠습니다.";
 });
 
@@ -862,7 +867,10 @@ const SERVER = {
   key: "sb_publishable_QN97R0wz-1tHZh7jytcupw_0bFwQHOx"
 };
 const KEY_DEVICE = "sgc-device-v1", KEY_PULL = "sgc-last-pull-v1";
-const PUBLIC_COLS = "id,ramp_id,operator,line,station,kind,location,design_slope,max_pct,avg_pct,readings,length_m,width_m,handrail,memo,custom_ramp,measured_at,app_version,created_at";
+const PUBLIC_COLS = "id,ramp_id,operator,line,station,kind,location,design_slope,max_pct,avg_pct,readings,length_m,width_m,handrail,memo,custom_ramp,measured_at,app_version,created_at,deleted_at";
+const KEY_TOMB = "sgc-last-tombstone-v1", KEY_PENDING_DEL = "sgc-pending-deletes-v1";
+let pendingDeletes = load(KEY_PENDING_DEL, []);
+const RPC_URL = SERVER.url.replace(/\/measurements$/, "/rpc/");
 let deviceId = load(KEY_DEVICE, null);
 if (!deviceId) { deviceId = uid(); store(KEY_DEVICE, deviceId); }
 let syncing = null, lastSyncAt = null, lastSyncError = "";
@@ -887,16 +895,16 @@ function fromRow(w) {
     customRamp: w.custom_ramp || undefined, synced: true, fromServer: true
   };
 }
-async function api(method, query, body, prefer) {
+async function api(method, query, body, prefer, base = SERVER.url) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 15000);
   try {
-    const res = await fetch(SERVER.url + query, {
+    const res = await fetch(base + query, {
       method, signal: ctl.signal,
       headers: { apikey: SERVER.key, "Content-Type": "application/json", ...(prefer ? { Prefer: prefer } : {}) },
       body: body ? JSON.stringify(body) : undefined
     });
     if (!res.ok) { const e = new Error(`서버 오류 ${res.status}`); e.status = res.status; e.detail = await res.text().catch(() => ""); throw e; }
-    return method === "GET" ? res.json() : null;
+    return method === "GET" || base === RPC_URL ? res.json() : null;
   } finally { clearTimeout(t); }
 }
 async function pushPending() {
@@ -921,6 +929,10 @@ async function pullNew() {
     const byId = new Map(records.map(r => [r.id, r]));
     for (const w of rows) {
       const mine = byId.get(w.id);
+      if (w.deleted_at || pendingDeletes.includes(w.id)) {
+        if (mine) { records.splice(records.indexOf(mine), 1); byId.delete(w.id); }
+        continue;
+      }
       if (mine) { mine.synced = true; continue; }
       const rec = fromRow(w); records.push(rec); byId.set(rec.id, rec); added++;
       if (rec.customRamp && rec.customRamp.id && !customRamps.some(c => c.id === rec.customRamp.id)) customRamps.push(rec.customRamp);
@@ -931,12 +943,49 @@ async function pullNew() {
   store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps); store(KEY_PULL, since);
   return added;
 }
+/* ---------- 삭제 ---------- */
+// 이 기기에서 만든 기록만 삭제할 수 있다. 서버는 기록 ID + 기기 ID가 맞아야 삭제 표시를 남긴다.
+function isMine(r) { return r && !r.fromServer; }
+function deleteRecord(id) {
+  const r = records.find(x => x.id === id);
+  if (!r || !isMine(r)) return;
+  const label = `${r.station} ${r.kind} ${r.location} — ${r.maxPct.toFixed(1)}%`;
+  if (!confirm(`이 기록을 삭제할까요?\n${label}\n\n다른 측정자의 화면에서도 사라집니다.`)) return;
+  records.splice(records.indexOf(r), 1);
+  if (r.synced) { pendingDeletes.push(r.id); store(KEY_PENDING_DEL, pendingDeletes); }
+  store(KEY_RECORDS, records);
+  if (selectedRampId) selectRamp(selectedRampId);
+  fillStations(); renderStatus(); showSync();
+  sync();
+}
+async function processDeletes() {
+  for (const id of pendingDeletes.slice()) {
+    await api("POST", "delete_my_measurement", { p_id: id, p_device_id: deviceId }, null, RPC_URL);
+    // true: 삭제됨, false: 이미 삭제됐거나 다른 기기 기록 → 어느 쪽이든 다시 시도하지 않는다
+    pendingDeletes = pendingDeletes.filter(x => x !== id); store(KEY_PENDING_DEL, pendingDeletes);
+  }
+}
+async function pullTombstones() {
+  let since = load(KEY_TOMB, "1970-01-01T00:00:00Z"), removed = 0;
+  for (let page = 0; page < 20; page++) {
+    const rows = await api("GET", `?select=id,deleted_at&deleted_at=gte.${encodeURIComponent(since)}&order=deleted_at.asc&limit=1000`);
+    const gone = new Set(rows.map(w => w.id));
+    const before = records.length;
+    records = records.filter(r => !gone.has(r.id));
+    removed += before - records.length;
+    if (rows.length) since = rows[rows.length - 1].deleted_at;
+    if (rows.length < 1000) break;
+  }
+  store(KEY_RECORDS, records); store(KEY_TOMB, since);
+  return removed;
+}
+
 function showSync(msg) {
   const pending = records.filter(r => !r.synced && !r.syncError).length;
   const bad = records.filter(r => r.syncError).length;
   $("sync-status").textContent = msg || [
     lastSyncAt ? `마지막 동기화 ${lastSyncAt.toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" })}` : "동기화 전",
-    `미전송 ${pending}건`, bad ? `전송 불가 ${bad}건` : "", lastSyncError ? `(${lastSyncError})` : ""
+    `미전송 ${pending}건`, pendingDeletes.length ? `삭제 대기 ${pendingDeletes.length}건` : "", bad ? `전송 불가 ${bad}건` : "", lastSyncError ? `(${lastSyncError})` : ""
   ].filter(Boolean).join(" · ");
 }
 function sync() {
@@ -945,10 +994,12 @@ function sync() {
   showSync("동기화 중…");
   syncing = (async () => {
     try {
+      await processDeletes();
       await pushPending();
       const added = await pullNew();
+      const removed = await pullTombstones();
       lastSyncAt = new Date(); lastSyncError = "";
-      if (added) { fillLines(); fillStations(); }
+      if (added || removed) { fillLines(); fillStations(); if (selectedRampId && rampById(selectedRampId)) selectRamp(selectedRampId); }
       renderStatus();
     } catch (e) {
       lastSyncError = e.name === "AbortError" ? "서버 응답 없음" : e.message;
