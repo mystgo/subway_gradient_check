@@ -66,7 +66,7 @@
 ## 문서
 
 - [`docs/data-sources.md`](docs/data-sources.md): 공개 데이터 조사 결과 (기울기 수치가 담긴 공개 데이터는 없음)
-- [`docs/foi-request-seoul-metro.md`](docs/foi-request-seoul-metro.md): 서울교통공사 정보공개청구서 초안
+- [`docs/foi-request-seoul-metro.md`](docs/foi-request-seoul-metro.md): 경사로 자료 요청 계획 (국민신문고 질의 → 5개 역 시범 청구 → 전체 청구, 다른 기관 병행 청구)
 
 ## 어플처럼 설치하기 (PWA)
 
