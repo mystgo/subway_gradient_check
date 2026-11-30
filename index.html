@@ -150,7 +150,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.6.2</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.7</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -170,6 +170,10 @@
         <button class="btn primary" id="install-btn" hidden>설치하기</button>
         <button class="btn" id="install-close">닫기</button>
       </div>
+    </div>
+    <div class="card install" id="invite-notice" hidden>
+      <p style="margin:0">초대 코드가 없어 측정 기록이 <b>이 기기에만</b> 저장됩니다.
+        코드를 받으셨다면 <button class="btn" id="invite-go" style="padding:4px 10px">초대 코드 입력</button></p>
     </div>
     <div class="card">
       <h2>1. 경사로 고르기</h2>
@@ -280,6 +284,17 @@
       </div>
       <div class="table-wrap" id="records"></div>
     </div>
+    <div class="card" id="invite-card">
+      <h2>초대 코드</h2>
+      <p class="hint">측정 기록을 서버에 올리려면 초대 코드가 필요합니다. 기록 보기는 코드 없이도 됩니다.
+        코드는 측정에 함께하는 단체·운영팀에서 받을 수 있습니다.</p>
+      <div class="row">
+        <input type="text" id="invite-input" autocomplete="off" autocapitalize="characters" spellcheck="false"
+          placeholder="예: ABCD-EFGH-JKLM" style="flex:1 1 180px;text-transform:uppercase" aria-label="초대 코드">
+        <button class="btn primary" id="invite-save">확인</button>
+      </div>
+      <p id="invite-status" class="hint" role="status"></p>
+    </div>
     <div class="card">
       <h2>서버 동기화</h2>
       <p class="hint">측정 기록은 서버로 자동 전송되고, 다른 측정자의 기록도 받아 와서 위 현황에 합쳐집니다.
@@ -362,7 +377,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.6.2";
+const APP_VERSION = "0.7";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -672,7 +687,8 @@ $("save").addEventListener("click", () => {
   selectRamp(r.id); fillStations(); renderStatus();
   sync().then(() => {
     const st = records.find(x => x.id === rec.id);
-    $("m-status").textContent += st && st.synced ? " · 서버 전송됨" : " · 오프라인: 연결되면 자동 전송";
+    $("m-status").textContent += st && st.synced ? " · 서버 전송됨"
+      : !inviteCode ? " · 초대 코드가 없어 이 기기에만 저장됨" : " · 오프라인: 연결되면 자동 전송";
   });
 });
 
@@ -935,7 +951,7 @@ function toRow(r) {
     memo: (r.memo || "").slice(0, 1000), measured_by: (r.measuredBy || "").slice(0, 50), device_id: deviceId,
     custom_ramp: r.customRamp || null, measured_at: r.at, app_version: r.appVersion || "",
     lat: r.lat ?? null, lng: r.lng ?? null, loc_accuracy_m: r.locAccuracy == null ? null : Math.round(r.locAccuracy),
-    location_note: (r.locationNote || "").slice(0, 300), photo_path: r.photoPath && !r.photoData ? r.photoPath : (r.photoUploaded ? r.photoPath : null)
+    location_note: (r.locationNote || "").slice(0, 300), photo_path: r.photoPath || null
   };
 }
 function fromRow(w) {
@@ -954,7 +970,8 @@ async function api(method, query, body, prefer, base = SERVER.url) {
   try {
     const res = await fetch(base + query, {
       method, signal: ctl.signal,
-      headers: { apikey: SERVER.key, "Content-Type": "application/json", ...(prefer ? { Prefer: prefer } : {}) },
+      headers: { apikey: SERVER.key, "Content-Type": "application/json", ...(prefer ? { Prefer: prefer } : {}),
+        ...(inviteCode ? { "x-invite-code": inviteCode } : {}) },
       body: body ? JSON.stringify(body) : undefined
     });
     if (!res.ok) { const e = new Error(`서버 오류 ${res.status}`); e.status = res.status; e.detail = await res.text().catch(() => ""); throw e; }
@@ -971,21 +988,25 @@ async function uploadPhoto(r) {
   r.photoUploaded = true; delete r.photoData; store(KEY_RECORDS, records);
 }
 async function pushPending() {
-  for (const r of records.filter(r => !r.synced && !r.syncError && r.photoData)) {
-    try { await uploadPhoto(r); } catch (e) { if (!navigator.onLine) throw e; console.warn(e); }
-  }
-  const pending = records.filter(r => !r.synced && !r.syncError && !r.photoData);
+  const pending = records.filter(r => !r.synced && !r.syncError);
+  if (pending.length && !inviteCode) { needInvite = true; return; }     // 코드가 없으면 이 기기에만 보관
+  needInvite = false;
   const post = (rows) => api("POST", "?on_conflict=id", rows, "resolution=ignore-duplicates,return=minimal");
   for (let i = 0; i < pending.length; i += 50) {
     const batch = pending.slice(i, i + 50);
     try { await post(batch.map(toRow)); batch.forEach(r => r.synced = true); }
     catch (e) {
+      if (/invalid invite code/.test(e.detail || "")) { inviteBad = true; renderInvite(); throw new Error("초대 코드가 유효하지 않습니다"); }
       if (e.status !== 400) throw e;            // 네트워크·서버 문제: 나중에 다시
       for (const r of batch) {                   // 값 문제: 한 건씩 보내서 문제 기록만 표시
         try { await post([toRow(r)]); r.synced = true; }
         catch (e2) { if (e2.status === 400) r.syncError = (e2.detail || "").slice(0, 200); else throw e2; }
       }
     } finally { store(KEY_RECORDS, records); }
+  }
+  // 사진은 기록이 서버에 올라간 뒤에만 올릴 수 있다 (서버 규칙)
+  for (const r of records.filter(r => r.synced && r.photoData && !r.fromServer)) {
+    try { await uploadPhoto(r); } catch (e) { if (!navigator.onLine) throw e; console.warn(e); }
   }
 }
 async function pullNew() {
@@ -1051,11 +1072,13 @@ function showSync(msg) {
   const bad = records.filter(r => r.syncError).length;
   $("sync-status").textContent = msg || [
     lastSyncAt ? `마지막 동기화 ${lastSyncAt.toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" })}` : "동기화 전",
-    `미전송 ${pending}건`, pendingDeletes.length ? `삭제 대기 ${pendingDeletes.length}건` : "", bad ? `전송 불가 ${bad}건` : "", lastSyncError ? `(${lastSyncError})` : ""
+    `미전송 ${pending}건`, needInvite ? "초대 코드를 입력하면 전송됩니다" : "", pendingDeletes.length ? `삭제 대기 ${pendingDeletes.length}건` : "", bad ? `전송 불가 ${bad}건` : "", lastSyncError ? `(${lastSyncError})` : ""
   ].filter(Boolean).join(" · ");
 }
+let syncAgain = false;
 function sync() {
-  if (syncing) return syncing;
+  // 진행 중에 다시 요청되면(예: 초대 코드 입력) 끝난 뒤 한 번 더 돈다
+  if (syncing) { syncAgain = true; return syncing; }
   if (!navigator.onLine) { showSync(); return Promise.resolve(); }
   showSync("동기화 중…");
   syncing = (async () => {
@@ -1069,7 +1092,10 @@ function sync() {
       renderStatus();
     } catch (e) {
       lastSyncError = e.name === "AbortError" ? "서버 응답 없음" : e.message;
-    } finally { syncing = null; showSync(); }
+    } finally {
+      syncing = null; showSync();
+      if (syncAgain) { syncAgain = false; setTimeout(sync, 0); }
+    }
   })();
   return syncing;
 }
@@ -1143,7 +1169,7 @@ function renderLocBox(r) {
   const q = encodeURIComponent(w.query);
   let html = `<div class="desc">${esc(r.desc || (r.kind + " " + r.location))}</div>`;
 
-  if (k.photo) html += `<img class="loc-photo" src="${esc(photoSrc(k.photo))}" alt="${esc(name)} 현장 사진" loading="lazy">`;
+  if (k.photo) html += `<img class="loc-photo" src="${esc(photoSrc(k.photo))}" alt="${esc(name)} 현장 사진" loading="lazy" onerror="this.remove()">`;
 
   html += `<h4 style="margin:10px 0 4px">찾아가는 방법</h4><ol class="steps">${w.steps.map(x => `<li>${x}</li>`).join("")}</ol>`;
   if (k.note) html += `<p style="margin:6px 0 0">🧭 <b>현장 메모:</b> ${esc(k.note.locationNote)}</p>`;
@@ -1219,6 +1245,50 @@ $("f-photo").addEventListener("change", async (ev) => {
     $("photo-preview").src = curPhoto; $("photo-preview").hidden = false; $("photo-clear").hidden = false;
   } catch { $("m-status").textContent = "사진을 읽지 못했습니다."; clearPhoto(); }
 });
+
+/* ---------- 초대 코드 ---------- */
+const KEY_INVITE = "sgc-invite-v1";
+let inviteCode = load(KEY_INVITE, null), inviteLabel = load(KEY_INVITE + "-label", null);
+let needInvite = false, inviteBad = false;
+const normCode = (c) => String(c || "").trim().toUpperCase();
+function renderInvite() {
+  $("invite-input").value = inviteCode || "";
+  $("invite-status").innerHTML = !inviteCode ? "아직 입력한 코드가 없습니다."
+    : inviteBad ? `<span style="color:var(--bad)">이 코드는 사용할 수 없습니다. 다시 확인해 주세요.</span>`
+    : `<span style="color:var(--ok)">✓ ${esc(inviteLabel || "확인됨")} 그룹으로 기록을 올립니다.</span>`;
+  $("invite-notice").hidden = !!inviteCode && !inviteBad;
+}
+async function setInvite(code) {
+  code = normCode(code);
+  if (!code) return;
+  $("invite-status").textContent = "확인 중…";
+  try {
+    const label = await api("POST", "check_invite", { p_code: code }, null, RPC_URL);
+    if (!label) { $("invite-status").innerHTML = `<span style="color:var(--bad)">올바른 초대 코드가 아닙니다.</span>`; return; }
+    inviteCode = code; inviteLabel = label; inviteBad = false;
+    store(KEY_INVITE, code); store(KEY_INVITE + "-label", label);
+    renderInvite(); sync();
+  } catch {
+    // 오프라인이면 일단 저장해 두고, 연결되면 서버가 확인한다
+    inviteCode = code; inviteLabel = null; store(KEY_INVITE, code);
+    $("invite-status").textContent = "인터넷 연결 후 확인됩니다. 코드는 저장해 두었습니다.";
+    $("invite-notice").hidden = true;
+  }
+}
+$("invite-save").addEventListener("click", () => setInvite($("invite-input").value));
+$("invite-input").addEventListener("keydown", (e) => { if (e.key === "Enter") setInvite($("invite-input").value); });
+$("invite-go").addEventListener("click", () => {
+  document.querySelector('nav button[data-tab="status"]').click();
+  $("invite-card").scrollIntoView({ behavior: "smooth" }); $("invite-input").focus();
+});
+// 모집 링크(…/?code=XXXX-XXXX-XXXX)로 들어오면 자동 입력하고 주소창에서는 지운다
+(function readInviteFromUrl() {
+  const u = new URL(location.href), c = u.searchParams.get("code");
+  if (!c) return;
+  u.searchParams.delete("code"); history.replaceState(null, "", u.pathname + u.search + u.hash);
+  setInvite(c);
+})();
+renderInvite();
 
 /* ---------- 설치 · 오프라인 ---------- */
 const KEY_INSTALL_DISMISS = "sgc-install-dismissed-v1";
