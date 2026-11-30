@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>경사로 측정 안내서</title>
+<style>
+@font-face { font-family: P; src: url(Pretendard-Regular.woff2); font-weight: 400; }
+@font-face { font-family: P; src: url(Pretendard-SemiBold.woff2); font-weight: 600; }
+@font-face { font-family: P; src: url(Pretendard-Bold.woff2); font-weight: 700; }
+@font-face { font-family: P; src: url(Pretendard-ExtraBold.woff2); font-weight: 800; }
+@page { size: A4; margin: 0; }
+:root { --blue:#2457d6; --ink:#1b2230; --muted:#5b6474; --line:#dfe3ea; --soft:#f2f5fb;
+        --ok:#1f9d55; --warn:#d99a00; --bad:#d64545; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; }
+body { font-family: P, sans-serif; color: var(--ink); font-size: 10.1pt; line-height: 1.42;
+       width: 210mm; height: 297mm; padding: 10mm 12mm 8mm; display: flex; flex-direction: column; }
+b, strong { font-weight: 700; }
+.top { display: flex; justify-content: space-between; align-items: flex-end;
+       border-bottom: 3px solid var(--blue); padding-bottom: 3.5mm; }
+.kicker { color: var(--blue); font-weight: 700; font-size: 9.5pt; letter-spacing: .02em; }
+h1 { margin: 1mm 0 0; font-size: 21pt; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.lead { margin: 1.5mm 0 0; color: var(--muted); font-size: 10.5pt; }
+.time { text-align: right; flex: none; }
+.time .n { font-size: 26pt; font-weight: 800; color: var(--blue); line-height: 1; }
+.time .u { font-size: 9pt; color: var(--muted); }
+
+.before { margin-top: 3.2mm; background: var(--soft); border-radius: 3mm; padding: 3mm 4mm;
+          display: grid; grid-template-columns: auto 1fr; gap: 1mm 4mm; align-items: start; }
+.before .tag { background: var(--blue); color: #fff; font-weight: 700; font-size: 9pt;
+               border-radius: 99px; padding: .8mm 3mm; white-space: nowrap; margin-top: .4mm; }
+.before ol { margin: 0; padding-left: 4.5mm; }
+.before li { margin: .4mm 0; }
+
+.steps { margin-top: 3.5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm 5mm; }
+.step { display: grid; grid-template-columns: 8.5mm 1fr; gap: 0 2.5mm; }
+.num { width: 8.5mm; height: 8.5mm; border-radius: 50%; background: var(--blue); color: #fff;
+       font-weight: 800; font-size: 13pt; display: grid; place-items: center; }
+.step h2 { margin: .6mm 0 .8mm; font-size: 12pt; font-weight: 800; letter-spacing: -.01em; }
+.step p { margin: 0 0 .8mm; }
+.btn { display: inline-block; border: 1.2px solid var(--blue); color: var(--blue); background: #fff;
+       border-radius: 1.6mm; padding: 0 1.6mm; font-weight: 700; font-size: 9.4pt; white-space: nowrap; }
+.btn.fill { background: var(--blue); color: #fff; }
+.note { color: var(--muted); font-size: 9.2pt; }
+.wide { grid-column: 1 / -1; }
+
+.rot { display: flex; align-items: center; gap: 2mm; margin: 1.2mm 0 .5mm; }
+.rot svg { flex: none; }
+.rot .cap { white-space: nowrap; font-size: 9pt; color: var(--muted); line-height: 1.35; }
+
+.save { border: 2px solid var(--bad); border-radius: 3mm; padding: 2.4mm 3.5mm; background: #fff6f6; }
+.save h2 { color: var(--bad); }
+
+.grades { margin-top: 3.2mm; display: grid; grid-template-columns: auto 1fr 1fr 1fr; gap: 2mm; align-items: stretch; }
+.grades .lbl { font-weight: 800; font-size: 10.5pt; align-self: center; padding-right: 1mm; }
+.g { border-radius: 2.4mm; padding: 2mm 3mm; color: #fff; }
+.g b { display: block; font-size: 11pt; }
+.g span { font-size: 8.8pt; opacity: .95; }
+.g.ok { background: var(--ok); } .g.warn { background: var(--warn); } .g.bad { background: var(--bad); }
+
+.bottom { margin-top: 3.2mm; display: grid; grid-template-columns: 1.25fr 1fr; gap: 5mm; }
+.box h3 { margin: 0 0 1.2mm; font-size: 11pt; font-weight: 800; }
+.faq { margin: 0; padding: 0; list-style: none; }
+.faq li { margin: 0 0 1.3mm; padding-left: 3.5mm; position: relative; }
+.faq li::before { content: ""; position: absolute; left: 0; top: 2.1mm; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--blue); }
+.faq .q { font-weight: 700; }
+.manner { background: var(--soft); border-radius: 3mm; padding: 3mm 3.5mm; }
+.manner ul { margin: 0; padding-left: 4mm; }
+.manner li { margin: .5mm 0; }
+
+.foot { margin-top: auto; padding-top: 2.5mm; border-top: 1px solid var(--line);
+        display: flex; justify-content: space-between; font-size: 8.6pt; color: var(--muted); }
+.foot b { color: var(--ink); }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div>
+    <div class="kicker">지하철 경사도 지도 · 측정 안내서</div>
+    <h1>휴대폰 하나로 지하철 경사로 기울기 재기</h1>
+    <p class="lead">처음이어도 괜찮아요. 아래 순서대로 누르기만 하면 됩니다.</p>
+  </div>
+  <div class="time"><div class="n">3분</div><div class="u">경사로 1곳 기준</div></div>
+</div>
+
+<div class="before">
+  <span class="tag">출발 전 1번만</span>
+  <ol>
+    <li>단체에서 받은 <b>참여 링크</b>를 휴대폰 <b>크롬·사파리</b>로 엽니다. 초대 코드가 자동으로 입력돼요.<br>
+      <span class="note">확인: <span class="btn">측정 현황</span> 탭 아래 “✓ ○○ 그룹으로 기록을 올립니다”가 보이면 준비 완료.</span></li>
+    <li><b>홈 화면에 추가</b>해 두세요. 역 안에서 인터넷이 안 돼도 열리고 측정됩니다.
+      <span class="note">(안드로이드: 앱 안 <span class="btn">설치하기</span> · 아이폰: 공유 □↑ → 홈 화면에 추가)</span></li>
+  </ol>
+</div>
+
+<div class="steps">
+  <div class="step">
+    <div class="num">1</div>
+    <div>
+      <h2>경사로 고르기</h2>
+      <p><span class="btn">현장 측정</span> 탭에서 역 이름을 검색하고, 목록에서 지금 서 있는 경사로를 누릅니다.</p>
+      <p class="note">위치 설명과 지도가 나와요. 목록에 없으면 <span class="btn">+ 목록에 없는 경사로 추가</span></p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">2</div>
+    <div>
+      <h2>센서 켜기</h2>
+      <p><span class="btn fill">센서 켜기</span>를 누르고, “센서 작동 중”이 뜨는지 봅니다.</p>
+      <p class="note">아이폰은 “동작 및 방향 접근”을 물어보면 <b>허용</b>을 눌러 주세요.</p>
+    </div>
+  </div>
+
+  <div class="step wide">
+    <div class="num">3</div>
+    <div>
+      <h2>정밀 측정: 같은 자리에서 두 번 (가장 중요해요)</h2>
+      <div style="display:grid;grid-template-columns:1fr auto;gap:3mm;align-items:center">
+        <div>
+          <p>① 휴대폰 <b>케이스를 빼고</b>, <b>화면이 위로</b> 오게 경사로 바닥에 내려놓고 <span class="btn fill">정밀 ① 측정</span><br>
+             → <b>2초 동안 손을 떼고</b> 기다립니다.</p>
+          <p>② <b>같은 자리에서</b> 휴대폰을 <b>180° 돌려</b> 놓고 <span class="btn fill">정밀 ② 180° 돌려 측정</span></p>
+          <p class="note">왜 두 번? 휴대폰 센서마다 조금씩 오차가 있는데, 돌려서 두 번 재면 그 오차가 서로 지워져서 정확해집니다.</p>
+        </div>
+        <div class="rot" aria-label="휴대폰 위쪽이 경사로 위를 보게 놓고 잰 뒤, 화면은 위로 둔 채 위아래만 바꿔 다시 잰다">
+          <svg width="132" height="81" viewBox="0 0 150 92" role="img">
+            <title>180도 돌리는 방법</title>
+            <!-- phone 1 -->
+            <rect x="6" y="10" width="34" height="62" rx="6" fill="#fff" stroke="#2457d6" stroke-width="2.4"/>
+            <rect x="18" y="14" width="10" height="2.6" rx="1.3" fill="#2457d6"/>
+            <path d="M23 56 V30 M16 37 L23 29 L30 37" fill="none" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="23" y="86" text-anchor="middle" font-family="P" font-weight="800" font-size="11" fill="#1b2230">①</text>
+            <!-- arrow -->
+            <path d="M50 34 C 64 20, 86 20, 100 34" fill="none" stroke="#5b6474" stroke-width="2" stroke-dasharray="3 3"/>
+            <path d="M95 27 L101 35 L92 36" fill="none" stroke="#5b6474" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="75" y="52" text-anchor="middle" font-family="P" font-weight="700" font-size="11" fill="#5b6474">180°</text>
+            <!-- phone 2 -->
+            <rect x="110" y="10" width="34" height="62" rx="6" fill="#fff" stroke="#2457d6" stroke-width="2.4"/>
+            <rect x="122" y="65.4" width="10" height="2.6" rx="1.3" fill="#2457d6"/>
+            <path d="M127 26 V52 M120 45 L127 53 L134 45" fill="none" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="127" y="86" text-anchor="middle" font-family="P" font-weight="800" font-size="11" fill="#1b2230">②</text>
+          </svg>
+          <div class="cap">화면은 <b>위로 둔 채</b><br>위아래 방향만<br>바꿔 주세요</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">4</div>
+    <div>
+      <h2>시작·중간·끝, 3곳 재기</h2>
+      <p>경사로의 <b>시작·중간·끝</b>에서 3번을 반복합니다.</p>
+      <p class="note">가장 가파른 값으로 판정돼요. 한 곳만 재도 기록은 됩니다.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">5</div>
+    <div>
+      <h2>위치 남기기 (권장)</h2>
+      <p><span class="btn">📍 지금 위치 저장</span> · 찾아가는 설명 한 줄 · <span class="btn">📷 사진 찍기</span></p>
+      <p class="note">예: “2번 출구 왼쪽 엘리베이터 앞”. 사진은 경사로 전체가 보이게, <b>사람 얼굴은 빼고</b>.</p>
+    </div>
+  </div>
+
+  <div class="step wide save">
+    <div class="num" style="background:var(--bad)">6</div>
+    <div>
+      <h2>꼭! <span class="btn fill" style="background:var(--bad);border-color:var(--bad)">이 경사로 기록 저장</span>을 눌러야 끝납니다</h2>
+      <p style="margin:0">측정만 하고 저장을 안 누르면 기록이 남지 않아요. 화면 아래에 “저장 전 측정 ○회”가 보이면 아직 저장 전입니다.
+        인터넷이 안 돼도 저장은 되고, 연결되면 자동으로 올라갑니다.</p>
+    </div>
+  </div>
+</div>
+
+<div class="grades">
+  <div class="lbl">결과 색깔</div>
+  <div class="g ok"><b>초록 · 기준 충족</b><span>8.33% (1/12) 이하 — 법정 기준 안</span></div>
+  <div class="g warn"><b>노랑 · 완화 기준</b><span>12.5% (1/8) 이하 — 보조자가 필요할 수 있음</span></div>
+  <div class="g bad"><b>빨강 · 기준 초과</b><span>12.5% 초과 — 휠체어 혼자 이동이 어려움</span></div>
+</div>
+
+<div class="bottom">
+  <div class="box">
+    <h3>이럴 땐 이렇게</h3>
+    <ul class="faq">
+      <li><span class="q">“흔들림이 큽니다”</span> — 휴대폰에서 손을 완전히 떼고, 2초 뒤 다시 누르세요.</li>
+      <li><span class="q">“센서 값이 들어오지 않습니다”</span> — 카카오톡 등 앱 안에서 열었다면 크롬·사파리로 다시 열어 보세요.</li>
+      <li><span class="q">“초대 코드가 없어 이 기기에만 저장됩니다”</span> — 측정은 그대로 하셔도 돼요. 받은 참여 링크를 한 번 열면 쌓인 기록이 한꺼번에 올라갑니다.</li>
+      <li><span class="q">지하라 위치(GPS)가 안 잡혀요</span> — 설명과 사진만 남겨도 충분합니다.</li>
+    </ul>
+  </div>
+  <div class="box manner">
+    <h3>현장 매너</h3>
+    <ul>
+      <li>휠체어·유모차·어르신이 오시면 <b>먼저 비켜 주세요.</b></li>
+      <li>통로를 막지 않게, 사람이 적을 때 재 주세요.</li>
+      <li>역 직원이 물으면: “휠체어 경사로 기울기를 재는 시민 조사예요.”</li>
+      <li>측정자 이름은 공개되지 않습니다.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="foot">
+  <span><b>앱 주소</b> mystgo.github.io/subway_gradient_check</span>
+  <span>측정 데이터는 CC BY 4.0으로 누구나 쓸 수 있게 공개됩니다</span>
+</div>
+
+</body>
+</html>
