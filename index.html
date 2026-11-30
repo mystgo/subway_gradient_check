@@ -88,6 +88,8 @@
   .loc-box .desc { font-weight: 700; }
   .loc-photo { display: block; max-width: 100%; max-height: 220px; border-radius: 8px; margin-top: 6px; }
   .links a { margin-right: 12px; color: var(--accent); }
+  a.btn { text-decoration: none; }
+  .loc-box .steps li { margin-bottom: 2px; }
   .savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -4px 12px rgba(0,0,0,.08); }
   .savebar[hidden] { display: none; }
@@ -137,7 +139,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.6</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.6.1</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -344,7 +346,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.6";
+const APP_VERSION = "0.6.1";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -1088,53 +1090,88 @@ function loadLeaflet() {
   });
   return leafletReady;
 }
+function exitNo(r) {
+  const m = /#(\d+)/.exec(r.location || "");
+  return m ? m[1] : null;
+}
+// 공식 표기로부터 "찾아가는 순서"를 만든다
+function wayfinding(r) {
+  const n = exitNo(r), st = `${r.station}역`;
+  const inside = ["대합실", "승강장", "내부E/V"].includes(r.kind);
+  const steps = [];
+  if (r.kind === "외부E/V") {
+    steps.push(n ? `${st} <b>${n}번 출구</b>를 찾아가세요.` : `${st} 출구 쪽으로 가세요.`);
+    steps.push(`출구 근처의 <b>외부 엘리베이터</b>(지상에서 역으로 내려가는 엘리베이터)를 찾으세요.`);
+    steps.push(`엘리베이터 <b>앞</b>에 경사로가 있습니다.`);
+  } else if (r.kind === "외부출입구") {
+    steps.push(n ? `${st} <b>${n}번 출구</b>를 찾아가세요.` : `${st} 출구 쪽으로 가세요.`);
+    steps.push(`출구 <b>입구</b>(계단이 시작되는 곳) 쪽에 경사로가 있습니다.`);
+  } else if (inside) {
+    steps.push(`${st}으로 들어가세요. 휠체어로는 외부 엘리베이터를 이용합니다.`);
+    const where = r.kind === "승강장" ? "<b>승강장</b>" : r.kind === "내부E/V" ? "역 안 <b>엘리베이터 앞</b>" : "<b>대합실</b>(개찰구가 있는 층)";
+    const what = (r.desc || r.location).replace(/^(대합실|승강장),?\s*/, "");
+    steps.push(`${where}에서 찾으세요: ${esc(what)}`);
+    steps.push(`역 안은 지도에 나오지 않으니, 역 안내도나 현장 사진을 참고하세요.`);
+  } else {
+    steps.push(`${st}: ${esc(r.desc || r.location)}`);
+  }
+  return { steps, query: n && !inside ? `${st} ${n}번출구` : st };
+}
 function renderLocBox(r) {
   const box = $("loc-box");
   const st = r.stationKey ? STATIONS[r.stationKey] : null;
   const k = knownLocation(r.id);
   const center = k.gps ? [k.gps.lat, k.gps.lng] : st ? [st.lat, st.lng] : null;
   const name = `${r.station}역 ${r.desc || ""}`.trim();
+  const w = wayfinding(r);
+  const q = encodeURIComponent(w.query);
   let html = `<div class="desc">${esc(r.desc || (r.kind + " " + r.location))}</div>`;
-  html += `<div class="hint">공식 표기: ${esc(r.kind)} ${esc(r.location)}</div>`;
-  if (k.gps || k.note || k.photo) {
-    html += `<div style="margin-top:6px"><b>현장에서 확인된 위치</b>`
-      + (k.gps ? `<br>📍 GPS ${k.gps.lat.toFixed(6)}, ${k.gps.lng.toFixed(6)}${k.gps.locAccuracy != null ? ` (±${Math.round(k.gps.locAccuracy)}m)` : ""}` : "")
-      + (k.note ? `<br>🧭 ${esc(k.note.locationNote)}` : "") + `</div>`
-      + (k.photo ? `<img class="loc-photo" src="${esc(photoSrc(k.photo))}" alt="${esc(name)} 사진" loading="lazy">` : "");
-  } else {
-    html += `<div class="hint" style="margin-top:6px">아직 현장에서 확인된 위치가 없습니다. 측정할 때 아래 "위치 남기기"로 남겨 주세요.</div>`;
+
+  if (k.photo) html += `<img class="loc-photo" src="${esc(photoSrc(k.photo))}" alt="${esc(name)} 현장 사진" loading="lazy">`;
+
+  html += `<h4 style="margin:10px 0 4px">찾아가는 방법</h4><ol class="steps">${w.steps.map(x => `<li>${x}</li>`).join("")}</ol>`;
+  if (k.note) html += `<p style="margin:6px 0 0">🧭 <b>현장 메모:</b> ${esc(k.note.locationNote)}</p>`;
+  if (k.gps) html += `<p class="hint" style="margin:4px 0 0">📍 현장에서 기록된 위치 (±${Math.round(k.gps.locAccuracy ?? 0)}m)</p>`;
+
+  html += `<div class="row" style="margin-top:10px">
+    <a class="btn primary" href="https://map.kakao.com/?q=${q}" target="_blank" rel="noopener">카카오맵에서 "${esc(w.query)}" 보기</a>
+    <a class="btn" href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">네이버지도에서 보기</a>
+    ${k.gps ? `<a class="btn" href="https://map.kakao.com/link/to/${encodeURIComponent(name)},${k.gps.lat},${k.gps.lng}" target="_blank" rel="noopener">경사로까지 길찾기</a>` : ""}
+  </div>`;
+  if (!k.gps && !k.note && !k.photo) {
+    html += `<p class="hint" style="margin-top:6px">아직 현장 사진·위치가 없습니다. 측정할 때 아래 "위치 남기기"로 남겨 주시면 다음 사람이 바로 찾을 수 있습니다.</p>`;
   }
   if (center) {
-    html += `<div id="ramp-map" role="img" aria-label="${esc(name)} 주변 지도"></div>`;
-    const dotTxt = (c) => `<span style="color:${c}" aria-hidden="true">●</span>`;
-    html += `<div class="hint">${dotTxt("#2457d6")} 역 위치 · ${dotTxt("#8a919c")} 역 주변 엘리베이터 위치 후보 (서울시 2020년 자료, 출구 번호 정보 없음)`
-      + (k.gps ? ` · ${dotTxt("#c8322f")} 현장에서 기록된 경사로 위치` : "") + `</div>`;
-    const q = encodeURIComponent(name);
-    html += `<div class="links" style="margin-top:6px">
-      <a href="https://map.kakao.com/link/map/${q},${center[0]},${center[1]}" target="_blank" rel="noopener">카카오맵에서 보기</a>
-      <a href="https://map.kakao.com/link/to/${q},${center[0]},${center[1]}" target="_blank" rel="noopener">길찾기</a></div>`;
+    html += `<details id="map-details"${k.gps ? " open" : ""} style="margin-top:8px"><summary class="hint">지도 미리보기</summary>
+      <div id="ramp-map" role="img" aria-label="${esc(name)} 주변 지도"></div>
+      <p class="hint">회색 점(엘리베이터 후보)은 서울시 2020년 자료로, 몇 번 출구 엘리베이터인지는 구분되지 않습니다.</p></details>`;
   }
   box.innerHTML = html; box.hidden = false;
   if (!center) return;
-  if (!navigator.onLine) { $("ramp-map").outerHTML = `<p class="hint">오프라인이라 지도를 표시할 수 없습니다.</p>`; return; }
-  loadLeaflet().then((L) => {
-    const el = $("ramp-map"); if (!el) return;
-    if (rampMap) { rampMap.remove(); rampMap = null; }
-    rampMap = L.map(el, { zoomControl: true, attributionControl: true }).setView(center, 18);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19, attribution: "&copy; OpenStreetMap contributors"
-    }).addTo(rampMap);
-    const dot = (p, color, r, title) => L.circleMarker(p, { radius: r, color, fillColor: color, fillOpacity: .8, weight: 2 }).bindPopup(title).addTo(rampMap);
-    if (st) {
-      dot([st.lat, st.lng], "#2457d6", 8, `${r.station}역`);
-      st.elevators.forEach((p) => dot(p, "#8a919c", 6, "엘리베이터 위치 후보 (2020년 자료)"));
-    }
-    if (k.gps) dot([k.gps.lat, k.gps.lng], "#c8322f", 9, "현장에서 기록된 경사로 위치");
-    if (curLoc) dot([curLoc.lat, curLoc.lng], "#1f8a4c", 7, "내 위치");
-    // 모든 점이 한 화면에 들어오게 (너무 넓으면 경사로·역 중심으로)
-    const pts = [center, ...(st ? [[st.lat, st.lng], ...st.elevators] : []), ...(curLoc ? [[curLoc.lat, curLoc.lng]] : [])];
-    if (pts.length > 1) rampMap.fitBounds(L.latLngBounds(pts).pad(0.25), { maxZoom: 18 });
-  }).catch(() => { const el = $("ramp-map"); if (el) el.outerHTML = `<p class="hint">지도를 불러오지 못했습니다.</p>`; });
+  const draw = () => {
+    if (!navigator.onLine) { const el = $("ramp-map"); if (el) el.outerHTML = `<p class="hint">오프라인이라 지도를 표시할 수 없습니다.</p>`; return; }
+    loadLeaflet().then((L) => {
+      const el = $("ramp-map"); if (!el) return;
+      if (rampMap) { rampMap.remove(); rampMap = null; }
+      rampMap = L.map(el, { zoomControl: true, attributionControl: true }).setView(center, 18);
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19, attribution: "&copy; OpenStreetMap contributors"
+      }).addTo(rampMap);
+      const dot = (p, color, rad, label, perm, dir = "top") => L.circleMarker(p, { radius: rad, color: "#fff", fillColor: color, fillOpacity: 1, weight: 2 })
+        .bindTooltip(label, { permanent: perm, direction: dir, offset: [0, dir === "top" ? -6 : 6] }).addTo(rampMap);
+      if (st) {
+        dot([st.lat, st.lng], "#2457d6", 8, `${r.station}역`, true);
+        st.elevators.forEach((p) => dot(p, "#6b7280", 6, "엘리베이터 후보", false));
+      }
+      if (k.gps) dot([k.gps.lat, k.gps.lng], "#c8322f", 10, "경사로 (현장 확인)", true, "bottom");
+      if (curLoc) dot([curLoc.lat, curLoc.lng], "#1f8a4c", 7, "내 위치", true);
+      const pts = [center, ...(st ? [[st.lat, st.lng], ...st.elevators] : []), ...(curLoc ? [[curLoc.lat, curLoc.lng]] : [])];
+      if (pts.length > 1) rampMap.fitBounds(L.latLngBounds(pts).pad(0.3), { maxZoom: 18 });
+    }).catch(() => { const el = $("ramp-map"); if (el) el.outerHTML = `<p class="hint">지도를 불러오지 못했습니다.</p>`; });
+  };
+  // 접혀 있으면 펼칠 때 그린다 (크기가 0이면 Leaflet이 제대로 못 그림)
+  const det = $("map-details");
+  if (det.open) draw(); else det.addEventListener("toggle", () => { if (det.open) draw(); }, { once: true });
 }
 
 $("gps-btn").addEventListener("click", () => {
