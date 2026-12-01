@@ -150,7 +150,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.7</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.8</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -295,6 +295,23 @@
       </div>
       <p id="invite-status" class="hint" role="status"></p>
     </div>
+    <div class="card" id="ops-card" hidden>
+      <h2>운영팀 전체 보기</h2>
+      <p class="hint">운영팀 코드로만 보이는 화면입니다. 측정자 이름, 그룹, 삭제된 기록, 기기 구분 번호까지 모두 보입니다.
+        <b>측정자 이름이 들어 있으니 외부에 공유하지 마세요.</b></p>
+      <div class="row">
+        <button class="btn primary" id="ops-load">전체 기록 불러오기</button>
+        <button class="btn" id="ops-csv" disabled>전체 CSV 내려받기</button>
+        <span id="ops-status" class="hint" role="status"></span>
+      </div>
+      <div class="row">
+        <div class="grow"><input type="search" id="ops-q" placeholder="역·측정자·메모 검색" aria-label="전체 기록 검색"></div>
+        <div class="grow"><select id="ops-group" aria-label="그룹"><option value="">모든 그룹</option></select></div>
+        <label><input type="checkbox" id="ops-deleted"> 삭제된 기록 포함</label>
+      </div>
+      <div class="stat-grid" id="ops-stats"></div>
+      <div class="table-wrap" id="ops-table" style="margin-top:8px"></div>
+    </div>
     <div class="card">
       <h2>서버 동기화</h2>
       <p class="hint">측정 기록은 서버로 자동 전송되고, 다른 측정자의 기록도 받아 와서 위 현황에 합쳐집니다.
@@ -377,7 +394,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.7";
+const APP_VERSION = "0.8";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -1267,7 +1284,7 @@ async function setInvite(code) {
     if (!label) { $("invite-status").innerHTML = `<span style="color:var(--bad)">올바른 초대 코드가 아닙니다.</span>`; return; }
     inviteCode = code; inviteLabel = label; inviteBad = false;
     store(KEY_INVITE, code); store(KEY_INVITE + "-label", label);
-    renderInvite(); sync();
+    renderInvite(); refreshInviteInfo(); sync();
   } catch {
     // 오프라인이면 일단 저장해 두고, 연결되면 서버가 확인한다
     inviteCode = code; inviteLabel = null; store(KEY_INVITE, code);
@@ -1289,6 +1306,70 @@ $("invite-go").addEventListener("click", () => {
   setInvite(c);
 })();
 renderInvite();
+
+/* ---------- 운영팀 전체 보기 ---------- */
+let opsRows = [], inviteCanViewAll = load(KEY_INVITE + "-all", false);
+async function refreshInviteInfo() {
+  if (!inviteCode || !navigator.onLine) { renderOps(); return; }
+  try {
+    const info = await api("POST", "invite_info", { p_code: inviteCode }, null, RPC_URL);
+    inviteCanViewAll = !!(info && info.can_view_all);
+  } catch { /* 오프라인 등: 이전 값 유지 */ }
+  store(KEY_INVITE + "-all", inviteCanViewAll);
+  renderOps();
+}
+function renderOps() {
+  $("ops-card").hidden = !(inviteCode && inviteCanViewAll && !inviteBad);
+  if ($("ops-card").hidden) return;
+  const q = $("ops-q").value.trim(), g = $("ops-group").value, withDel = $("ops-deleted").checked;
+  const groups = [...new Set(opsRows.map(r => r.invite_label || "(코드 없음)"))].sort();
+  const cur = $("ops-group").value;
+  $("ops-group").innerHTML = `<option value="">모든 그룹</option>` + groups.map(x => `<option${x === cur ? " selected" : ""}>${esc(x)}</option>`).join("");
+  const list = opsRows.filter(r => (withDel || !r.deleted_at)
+    && (!g || (r.invite_label || "(코드 없음)") === g)
+    && (!q || [r.station, r.measured_by, r.memo, r.location_note, r.location].some(v => (v || "").includes(q))));
+  const live = opsRows.filter(r => !r.deleted_at);
+  const devices = new Set(live.map(r => r.device_tag).filter(Boolean)).size;
+  const people = new Set(live.map(r => r.measured_by).filter(Boolean)).size;
+  $("ops-stats").innerHTML = opsRows.length ? [
+    [live.length, "유효 기록"], [opsRows.length - live.length, "삭제된 기록"],
+    [new Set(live.map(r => r.ramp_id)).size, "측정된 경사로"], [people, "이름 남긴 측정자"], [devices, "참여 기기"]
+  ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("") : "";
+  $("ops-table").innerHTML = !opsRows.length ? "" : !list.length ? `<span class="hint">조건에 맞는 기록이 없습니다.</span>`
+    : `<table><thead><tr><th>일시</th><th>역 · 경사로</th><th>최대</th><th>측정자 · 그룹 · 기기</th><th>위치 · 사진 · 메모</th></tr></thead><tbody>${
+      list.map(r => `<tr${r.deleted_at ? ' style="opacity:.55"' : ""}>
+        <td>${new Date(r.measured_at).toLocaleString("ko-KR")}${r.deleted_at ? `<br><span class="chip">삭제됨</span>` : ""}</td>
+        <td>${esc(r.station)} (${esc(r.line)})<br><small>${esc(r.kind)} ${esc(r.location)}</small></td>
+        <td>${(+r.max_pct).toFixed(1)}%<br>${badge(+r.max_pct)}<br><small>${(r.readings || []).length}회 측정</small></td>
+        <td>${esc(r.measured_by || "(이름 없음)")}<br><small>${esc(r.invite_label || "(코드 없음)")} · 기기 ${esc(r.device_tag || "-")}</small></td>
+        <td><small>${r.lat != null ? `<a href="https://map.kakao.com/link/map/${encodeURIComponent(r.station + "역 경사로")},${r.lat},${r.lng}" target="_blank" rel="noopener">GPS ±${Math.round(r.loc_accuracy_m ?? 0)}m</a>` : "GPS 없음"}
+          ${r.photo_path ? ` · <a href="${esc(PHOTO_URL + r.photo_path)}" target="_blank" rel="noopener">사진</a>` : ""}
+          ${r.location_note ? `<br>🧭 ${esc(r.location_note)}` : ""}${r.memo ? `<br>📝 ${esc(r.memo)}` : ""}</small></td></tr>`).join("")
+    }</tbody></table>`;
+}
+$("ops-load").addEventListener("click", async () => {
+  $("ops-status").textContent = "불러오는 중…";
+  try {
+    opsRows = await api("POST", "ops_list_measurements", { p_code: inviteCode }, null, RPC_URL);
+    $("ops-status").textContent = `${opsRows.length}건을 불러왔습니다 (${new Date().toLocaleTimeString("ko-KR")})`;
+    $("ops-csv").disabled = !opsRows.length;
+  } catch (e) {
+    $("ops-status").textContent = e.status === 401 || e.status === 403 ? "이 코드로는 전체 보기 권한이 없습니다." : "불러오지 못했습니다: " + e.message;
+  }
+  renderOps();
+});
+["ops-q", "ops-group", "ops-deleted"].forEach(id => $(id).addEventListener("input", renderOps));
+$("ops-csv").addEventListener("click", () => {
+  const cols = [["measured_at", "측정일시"], ["created_at", "서버 등록일시"], ["deleted_at", "삭제일시"], ["operator", "운영기관"], ["line", "노선"],
+    ["station", "역"], ["kind", "구분"], ["location", "위치"], ["max_pct", "최대기울기(%)"], ["avg_pct", "평균기울기(%)"], ["design_slope", "설계기울기(%)"],
+    ["n", "측정횟수"], ["length_m", "길이(m)"], ["width_m", "폭(m)"], ["handrail", "손잡이"], ["lat", "위도"], ["lng", "경도"],
+    ["loc_accuracy_m", "GPS정확도(m)"], ["location_note", "찾아가는 설명"], ["photo", "사진"], ["memo", "메모"],
+    ["measured_by", "측정자"], ["invite_label", "그룹"], ["device_tag", "기기 구분"], ["ramp_id", "경사로ID"], ["id", "기록ID"]];
+  const q = (v) => { const t = v == null ? "" : String(v); return /[",\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
+  const rows = opsRows.map(r => cols.map(([k]) => k === "n" ? (r.readings || []).length : k === "photo" ? (r.photo_path ? PHOTO_URL + r.photo_path : "") : r[k]).map(q).join(","));
+  download(`ops-all-measurements-${stamp()}.csv`, "\ufeff" + [cols.map(c => c[1]).join(","), ...rows].join("\n"), "text/csv");
+});
+refreshInviteInfo();
 
 /* ---------- 설치 · 오프라인 ---------- */
 const KEY_INSTALL_DISMISS = "sgc-install-dismissed-v1";
