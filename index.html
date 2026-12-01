@@ -150,7 +150,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.8</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.9</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -297,7 +297,8 @@
     </div>
     <div class="card" id="ops-card" hidden>
       <h2>운영팀 전체 보기</h2>
-      <p class="hint">운영팀 코드로만 보이는 화면입니다. 측정자 이름, 그룹, 삭제된 기록, 기기 구분 번호까지 모두 보입니다.
+      <p class="hint">운영팀 코드로만 보이는 화면입니다. 측정자 이름, 그룹, 삭제된 기록, 기기 구분 번호까지 모두 보이고,
+        잘못된 기록 숨기기·되살리기와 장난 기기 막기를 할 수 있습니다.
         <b>측정자 이름이 들어 있으니 외부에 공유하지 마세요.</b></p>
       <div class="row">
         <button class="btn primary" id="ops-load">전체 기록 불러오기</button>
@@ -394,7 +395,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.8";
+const APP_VERSION = "0.9";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -705,7 +706,8 @@ $("save").addEventListener("click", () => {
   sync().then(() => {
     const st = records.find(x => x.id === rec.id);
     $("m-status").textContent += st && st.synced ? " · 서버 전송됨"
-      : !inviteCode ? " · 초대 코드가 없어 이 기기에만 저장됨" : " · 오프라인: 연결되면 자동 전송";
+      : !inviteCode ? " · 초대 코드가 없어 이 기기에만 저장됨"
+      : lastSyncError ? ` · 전송 안 됨: ${lastSyncError}` : " · 오프라인: 연결되면 자동 전송";
   });
 });
 
@@ -947,8 +949,8 @@ const SERVER = {
   url: "https://yabiwwcxmkbgrlxzdhvi.supabase.co/rest/v1/measurements",
   key: "sb_publishable_QN97R0wz-1tHZh7jytcupw_0bFwQHOx"
 };
-const KEY_DEVICE = "sgc-device-v1", KEY_PULL = "sgc-last-pull-v1";
-const PUBLIC_COLS = "id,ramp_id,operator,line,station,kind,location,design_slope,max_pct,avg_pct,readings,length_m,width_m,handrail,memo,custom_ramp,measured_at,app_version,created_at,deleted_at,lat,lng,loc_accuracy_m,location_note,photo_path";
+const KEY_DEVICE = "sgc-device-v1", KEY_PULL = "sgc-last-pull-v2";   // v2: 변경 시각(updated_at) 기준
+const PUBLIC_COLS = "id,ramp_id,operator,line,station,kind,location,design_slope,max_pct,avg_pct,readings,length_m,width_m,handrail,memo,custom_ramp,measured_at,app_version,created_at,updated_at,deleted_at,lat,lng,loc_accuracy_m,location_note,photo_path";
 const KEY_TOMB = "sgc-last-tombstone-v1", KEY_PENDING_DEL = "sgc-pending-deletes-v1";
 let pendingDeletes = load(KEY_PENDING_DEL, []);
 const RPC_URL = SERVER.url.replace(/\/measurements$/, "/rpc/");
@@ -1014,6 +1016,7 @@ async function pushPending() {
     try { await post(batch.map(toRow)); batch.forEach(r => r.synced = true); }
     catch (e) {
       if (/invalid invite code/.test(e.detail || "")) { inviteBad = true; renderInvite(); throw new Error("초대 코드가 유효하지 않습니다"); }
+      if (/device blocked/.test(e.detail || "")) throw new Error("이 기기는 기록 올리기가 막혀 있습니다. 운영팀에 문의하세요");
       if (e.status !== 400) throw e;            // 네트워크·서버 문제: 나중에 다시
       for (const r of batch) {                   // 값 문제: 한 건씩 보내서 문제 기록만 표시
         try { await post([toRow(r)]); r.synced = true; }
@@ -1029,7 +1032,7 @@ async function pushPending() {
 async function pullNew() {
   let since = load(KEY_PULL, "1970-01-01T00:00:00Z"), added = 0;
   for (let page = 0; page < 50; page++) {
-    const rows = await api("GET", `?select=${PUBLIC_COLS}&created_at=gte.${encodeURIComponent(since)}&order=created_at.asc&limit=1000`);
+    const rows = await api("GET", `?select=${PUBLIC_COLS}&updated_at=gte.${encodeURIComponent(since)}&order=updated_at.asc&limit=1000`);
     const byId = new Map(records.map(r => [r.id, r]));
     for (const w of rows) {
       const mine = byId.get(w.id);
@@ -1041,7 +1044,7 @@ async function pullNew() {
       const rec = fromRow(w); records.push(rec); byId.set(rec.id, rec); added++;
       if (rec.customRamp && rec.customRamp.id && !customRamps.some(c => c.id === rec.customRamp.id)) customRamps.push(rec.customRamp);
     }
-    if (rows.length) since = rows[rows.length - 1].created_at;
+    if (rows.length) since = rows[rows.length - 1].updated_at;
     if (rows.length < 1000) break;
   }
   store(KEY_RECORDS, records); store(KEY_CUSTOM, customRamps); store(KEY_PULL, since);
@@ -1308,14 +1311,15 @@ $("invite-go").addEventListener("click", () => {
 renderInvite();
 
 /* ---------- 운영팀 전체 보기 ---------- */
-let opsRows = [], inviteCanViewAll = load(KEY_INVITE + "-all", false);
+let opsRows = [], inviteCanViewAll = load(KEY_INVITE + "-all", false), inviteCanManage = load(KEY_INVITE + "-manage", false);
 async function refreshInviteInfo() {
   if (!inviteCode || !navigator.onLine) { renderOps(); return; }
   try {
     const info = await api("POST", "invite_info", { p_code: inviteCode }, null, RPC_URL);
     inviteCanViewAll = !!(info && info.can_view_all);
+    inviteCanManage = !!(info && info.can_manage);
   } catch { /* 오프라인 등: 이전 값 유지 */ }
-  store(KEY_INVITE + "-all", inviteCanViewAll);
+  store(KEY_INVITE + "-all", inviteCanViewAll); store(KEY_INVITE + "-manage", inviteCanManage);
   renderOps();
 }
 function renderOps() {
@@ -1338,14 +1342,52 @@ function renderOps() {
   $("ops-table").innerHTML = !opsRows.length ? "" : !list.length ? `<span class="hint">조건에 맞는 기록이 없습니다.</span>`
     : `<table><thead><tr><th>일시</th><th>역 · 경사로</th><th>최대</th><th>측정자 · 그룹 · 기기</th><th>위치 · 사진 · 메모</th></tr></thead><tbody>${
       list.map(r => `<tr${r.deleted_at ? ' style="opacity:.55"' : ""}>
-        <td>${new Date(r.measured_at).toLocaleString("ko-KR")}${r.deleted_at ? `<br><span class="chip">삭제됨</span>` : ""}</td>
+        <td>${new Date(r.measured_at).toLocaleString("ko-KR")}${r.deleted_at
+          ? `<br><span class="chip">${r.deleted_by === "ops" ? "운영팀이 숨김" : "본인 삭제"}</span>${r.hidden_reason ? `<br><small>${esc(r.hidden_reason)}</small>` : ""}` : ""}</td>
         <td>${esc(r.station)} (${esc(r.line)})<br><small>${esc(r.kind)} ${esc(r.location)}</small></td>
         <td>${(+r.max_pct).toFixed(1)}%<br>${badge(+r.max_pct)}<br><small>${(r.readings || []).length}회 측정</small></td>
-        <td>${esc(r.measured_by || "(이름 없음)")}<br><small>${esc(r.invite_label || "(코드 없음)")} · 기기 ${esc(r.device_tag || "-")}</small></td>
+        <td>${esc(r.measured_by || "(이름 없음)")}<br><small>${esc(r.invite_label || "(코드 없음)")} · 기기 ${esc(r.device_tag || "-")}</small>
+          ${r.device_blocked ? `<br><span class="badge" style="--c:var(--bad)">막힌 기기</span>` : ""}
+          ${inviteCanManage ? `<div class="row" style="margin:6px 0 0">
+            ${r.deleted_at
+              ? (r.deleted_by === "ops" ? `<button class="btn" data-ops="restore" data-id="${esc(r.id)}">되살리기</button>` : "")
+              : `<button class="btn" data-ops="hide" data-id="${esc(r.id)}">숨기기</button>`}
+            ${r.device_tag ? (r.device_blocked
+              ? `<button class="btn" data-ops="unblock" data-tag="${esc(r.device_tag)}">막기 해제</button>`
+              : `<button class="btn" data-ops="block" data-tag="${esc(r.device_tag)}">기기 막기</button>`) : ""}
+          </div>` : ""}</td>
         <td><small>${r.lat != null ? `<a href="https://map.kakao.com/link/map/${encodeURIComponent(r.station + "역 경사로")},${r.lat},${r.lng}" target="_blank" rel="noopener">GPS ±${Math.round(r.loc_accuracy_m ?? 0)}m</a>` : "GPS 없음"}
           ${r.photo_path ? ` · <a href="${esc(PHOTO_URL + r.photo_path)}" target="_blank" rel="noopener">사진</a>` : ""}
           ${r.location_note ? `<br>🧭 ${esc(r.location_note)}` : ""}${r.memo ? `<br>📝 ${esc(r.memo)}` : ""}</small></td></tr>`).join("")
     }</tbody></table>`;
+  $("ops-table").querySelectorAll("[data-ops]").forEach(b => b.addEventListener("click", () => opsAction(b.dataset.ops, b.dataset.id, b.dataset.tag)));
+}
+async function opsAction(kind, id, tag) {
+  const r = id ? opsRows.find(x => x.id === id) : null;
+  const what = r ? `${r.station} ${r.kind} ${r.location} — ${(+r.max_pct).toFixed(1)}% (${r.measured_by || "이름 없음"})` : `기기 ${tag}`;
+  try {
+    if (kind === "hide") {
+      const reason = prompt(`이 기록을 숨길까요?\n${what}\n\n숨기는 이유 (다른 측정자에게는 보이지 않습니다):`, "잘못된 측정");
+      if (reason === null) return;
+      await api("POST", "ops_set_hidden", { p_code: inviteCode, p_id: id, p_hidden: true, p_reason: reason }, null, RPC_URL);
+    } else if (kind === "restore") {
+      if (!confirm(`이 기록을 되살릴까요?\n${what}`)) return;
+      await api("POST", "ops_set_hidden", { p_code: inviteCode, p_id: id, p_hidden: false }, null, RPC_URL);
+    } else if (kind === "block") {
+      const n = opsRows.filter(x => x.device_tag === tag && !x.deleted_at).length;
+      const reason = prompt(`기기 ${tag}의 새 기록을 막을까요?\n이 기기의 유효 기록: ${n}건\n\n막는 이유:`, "장난 기록");
+      if (reason === null) return;
+      const hideAll = n > 0 && confirm(`이 기기의 기존 기록 ${n}건도 모두 숨길까요?\n(취소를 누르면 기존 기록은 그대로 둡니다)`);
+      await api("POST", "ops_set_device_blocked", { p_code: inviteCode, p_device_tag: tag, p_blocked: true, p_reason: reason, p_hide_all: hideAll }, null, RPC_URL);
+    } else if (kind === "unblock") {
+      if (!confirm(`기기 ${tag}의 막기를 해제할까요?\n(숨긴 기록은 그대로입니다. 필요하면 하나씩 되살리세요.)`)) return;
+      await api("POST", "ops_set_device_blocked", { p_code: inviteCode, p_device_tag: tag, p_blocked: false }, null, RPC_URL);
+    }
+    $("ops-load").click();   // 서버 상태 다시 불러오기
+    sync();                  // 내 화면의 공개 기록에도 반영
+  } catch (e) {
+    $("ops-status").textContent = e.status === 401 || e.status === 403 ? "이 코드로는 관리 권한이 없습니다." : "처리하지 못했습니다: " + e.message;
+  }
 }
 $("ops-load").addEventListener("click", async () => {
   $("ops-status").textContent = "불러오는 중…";
