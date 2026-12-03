@@ -90,8 +90,23 @@ def load_stations():
     return coords, stations
 
 
+def load_official():
+    """서울교통공사 정보공개로 받은 값: {(호선, 역명, 구분, 위치): (상태, 경사%, 출처)}"""
+    out = {}
+    path = DATA / "official_slopes_seoul_metro.csv"
+    if not path.exists():
+        return out
+    with open(path, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            status = {"있음": "ok", "경사로 없음": "none", "관리구간 외": "outside"}[r["공사답변"]]
+            pct = float(r["경사(%)"]) if r["경사(%)"] else None
+            out[(r["호선"], r["역명"], r["구분"], r["위치"])] = (status, pct, r["출처"])
+    return out
+
+
 def main():
     coords, stations = load_stations()
+    official = load_official()
     ramps = []
     seen = Counter()
     no_coord = set()
@@ -115,6 +130,9 @@ def main():
                 "designSlope": None,
                 "source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
             })
+            off = official.get((row["호선"], row["역명"], row["구분"], row["위치"]))
+            if off:
+                ramps[-1].update({"officialStatus": off[0], "officialPct": off[1], "officialSource": off[2]})
 
     with open(DATA / "as_built_ramp_slopes.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -138,6 +156,7 @@ def main():
         header + "window.STATIONS = " + json.dumps(stations, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8")
     with_elev = sum(1 for s in stations.values() if s["elevators"])
+    print(f"{sum(1 for r in ramps if 'officialStatus' in r)} ramps with official answers")
     print(f"{len(ramps)} ramps -> data/ramps.js")
     print(f"{len(stations)} stations ({with_elev} with elevator points) -> data/stations.js")
     if no_coord:

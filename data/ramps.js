@@ -10,7 +10,10 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-서울-외부E/V-#2",
@@ -22,7 +25,10 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 7.78,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-서울-외부E/V-#4",
@@ -34,7 +40,10 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-서울-대합실-화장실",
@@ -46,7 +55,10 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 4.84,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-시청-외부출입구-#6",
@@ -58,7 +70,10 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "1호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-시청-대합실-화장실",
@@ -70,7 +85,10 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-종각-외부E/V-#3",
@@ -106,7 +124,10 @@ window.RAMPS = [
 "desc": "15번 출구 입구의 경사로 (지상)",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-종로3가-대합실-연결통로",
@@ -118,7 +139,10 @@ window.RAMPS = [
 "desc": "대합실, 연결통로 부근 경사로",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 6.27,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-종로3가-대합실-F내부계단",
@@ -130,7 +154,10 @@ window.RAMPS = [
 "desc": "대합실, F내부계단 부근 경사로",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 6.02,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-종로3가-승강장-연결통로",
@@ -142,7 +169,10 @@ window.RAMPS = [
 "desc": "승강장, 연결통로 부근 경사로",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-종로5가-외부E/V-#8",
@@ -178,7 +208,10 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-동대문-대합실-연결통로",
@@ -190,7 +223,10 @@ window.RAMPS = [
 "desc": "대합실, 연결통로 부근 경사로",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 8.0,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-동대문-대합실-화장실",
@@ -202,7 +238,10 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "none",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-동대문-내부E/V-내부E/V",
@@ -214,7 +253,10 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 7.41,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-동묘앞-외부E/V-#1",
@@ -250,7 +292,10 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "outside",
+"officialPct": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-신설동-외부E/V-#2",
@@ -262,7 +307,10 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 12.15,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-신설동-외부E/V-#3",
@@ -274,7 +322,10 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 12.15,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-신설동-외부E/V-#4",
@@ -286,7 +337,10 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 7.04,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-신설동-대합실-화장실",
@@ -298,7 +352,10 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "ok",
+"officialPct": 6.5,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
 "id": "SM-1-제기동-외부E/V-#1",

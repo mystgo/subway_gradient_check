@@ -150,7 +150,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.9</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.9.1</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -395,7 +395,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.9";
+const APP_VERSION = "0.9.1";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -416,6 +416,16 @@ function grade(pct) {
   return { key: "bad", label: "기준 초과", color: "var(--bad)" };
 }
 const ratio = (pct) => pct > 0.05 ? "1:" + (100 / pct).toFixed(1) : "평지";
+// 실측과 비교할 참고값: 공사 정보공개 값이 있으면 우선, 없으면 준공도면 설계값
+function refOf(r) {
+  if (!r) return null;
+  if (r.officialPct != null) return { pct: r.officialPct, label: "공사 자료", short: "공사" };
+  if (r.designSlope != null) return { pct: r.designSlope, label: "도면 설계값", short: "설계" };
+  return null;
+}
+const officialNote = (r) => r && r.officialStatus === "none" ? "공사 답변: 경사로 없음"
+  : r && r.officialStatus === "outside" ? "공사 답변: 관리구간 외" : "";
+const isPriority = (r) => r && r.officialPct != null && r.officialPct > 8.33;
 const pctToDeg = (p) => Math.atan(p / 100) * 180 / Math.PI;
 const degToPct = (d) => Math.tan(d * Math.PI / 180) * 100;
 const badge = (pct) => { const g = grade(pct); return `<span class="badge" style="--c:${g.color}">${g.label}</span>`; };
@@ -464,10 +474,11 @@ function renderRampList() {
     const unsaved = r.id === selectedRampId && readings.length
       ? `<span class="chip" style="color:var(--warn)">저장 전 ${readings.length}회</span> ` : "";
     const status = unsaved + (rec ? `${rec.maxPct.toFixed(1)}% ${badge(rec.maxPct)}` : (unsaved ? "" : `<span class="chip">미측정</span>`));
-    const design = r.designSlope != null ? ` · 설계 ${r.designSlope}%` : "";
+    const ref = refOf(r), note = officialNote(r);
+    const design = (ref ? ` · ${ref.short} ${ref.pct}%` : "") + (note ? ` · ${note}` : "");
     return `<button class="ramp-item" data-id="${esc(r.id)}" aria-pressed="${r.id === selectedRampId}">
       <span><b>${esc(r.desc || (r.kind + " " + r.location))}</b><br><small>${esc(r.station)} · ${esc(lineLabel(lineKey(r)))} · 표기 "${esc(r.kind)} ${esc(r.location)}"${design}</small></span>
-      <span>${status}</span></button>`;
+      <span>${isPriority(r) ? `<span class="badge" style="--c:var(--bad)">우선 측정</span><br>` : ""}${status}</span></button>`;
   }).join("") || `<span class="hint">이 역에 등록된 경사로가 없습니다.</span>`;
   $("ramp-list").querySelectorAll(".ramp-item").forEach(b => b.addEventListener("click", () => selectRamp(b.dataset.id)));
 }
@@ -478,7 +489,10 @@ function selectRamp(id) {
   const r = rampById(id);
   const rec = latestRecord(id);
   $("target-info").innerHTML = `<b>${esc(r.station)}</b> ${esc(lineLabel(lineKey(r)))} · ${esc(r.desc || (r.kind + " " + r.location))}`
-    + (r.designSlope != null ? `<br>도면 설계값: ${r.designSlope}% (${ratio(r.designSlope)})` : "")
+    + (refOf(r) ? `<br>${refOf(r).label}: ${refOf(r).pct}% (${ratio(refOf(r).pct)}) ${badge(refOf(r).pct)}` : "")
+    + (isPriority(r) ? `<br><b style="color:var(--bad)">우선 측정 대상:</b> 공사 자료상 1/12 기준을 넘는 경사로입니다. 실제 기울기를 확인해 주세요.` : "")
+    + (officialNote(r) ? `<br><b style="color:var(--warn)">${officialNote(r)}</b> — 서울교통공사 정보공개(2026-12) 답변입니다.
+        현장에 경사로가 있는지 확인해 주세요. 있으면 평소처럼 측정하고, 없으면 측정하지 않아도 됩니다.` : "")
     + (rec ? `<br>최근 기록: ${rec.maxPct.toFixed(1)}% ${badge(rec.maxPct)} (${new Date(rec.at).toLocaleDateString("ko-KR")})`
       + (isMine(rec) ? ` <button class="btn" id="del-latest" style="padding:2px 10px;font-size:.8rem">이 기록 삭제</button>` : "") : "");
   if ($("del-latest")) $("del-latest").addEventListener("click", () => deleteRecord(rec.id));
@@ -659,9 +673,10 @@ function renderReadings() {
   const max = Math.max(...readings.map(r => r.pct));
   const r = rampById(selectedRampId);
   let cmp = "";
-  if (r && r.designSlope != null) {
-    const d = max - r.designSlope;
-    cmp = `<br>설계값 ${r.designSlope}% 대비 <b>${d >= 0 ? "+" : ""}${d.toFixed(1)}%p</b>` + (d > 1 ? " — 설계보다 가파름" : "");
+  const ref = refOf(r);
+  if (ref) {
+    const d = max - ref.pct;
+    cmp = `<br>${ref.label} ${ref.pct}% 대비 <b>${d >= 0 ? "+" : ""}${d.toFixed(1)}%p</b>` + (d > 1 ? ` — ${ref.label}보다 가파름` : "");
   }
   $("readings").innerHTML = `<table><thead><tr><th>#</th><th>기울기</th><th>방법</th><th></th></tr></thead><tbody>${
     readings.map((x, i) => `<tr><td>${i + 1}</td><td>${x.pct.toFixed(1)}% (${pctToDeg(x.pct).toFixed(1)}°)</td>
@@ -689,7 +704,7 @@ $("save").addEventListener("click", () => {
   const num = (id) => { const v = parseFloat($(id).value); return isNaN(v) ? null : v; };
   const rec = {
     id: uid(), rampId: r.id, operator: r.operator, line: r.line, station: r.station, kind: r.kind, location: r.location,
-    designSlope: r.designSlope, readings: readings.slice(),
+    designSlope: refOf(r) ? refOf(r).pct : null, readings: readings.slice(),
     maxPct: Math.max(...vals), avgPct: vals.reduce((a, b) => a + b, 0) / vals.length,
     lengthM: num("f-length"), widthM: num("f-width"), handrail: $("f-handrail").value || null,
     lat: curLoc ? curLoc.lat : null, lng: curLoc ? curLoc.lng : null, locAccuracy: curLoc ? curLoc.acc : null,
@@ -739,7 +754,7 @@ function renderStatus() {
   $("records").innerHTML = list.length ? `<table><thead><tr><th>일시</th><th>역 · 경사로</th><th>최대</th><th>판정</th><th>측정자</th><th></th></tr></thead><tbody>${
     list.map(x => `<tr><td>${new Date(x.at).toLocaleString("ko-KR")}</td>
       <td>${esc(x.station)} (${esc(x.line)})<br><small>${esc(x.kind)} ${esc(x.location)}</small></td>
-      <td>${x.maxPct.toFixed(1)}%${x.designSlope != null ? `<br><small>설계 ${x.designSlope}%</small>` : ""}</td>
+      <td>${x.maxPct.toFixed(1)}%${x.designSlope != null ? `<br><small>참고 ${x.designSlope}%</small>` : ""}</td>
       <td>${badge(x.maxPct)}</td><td>${esc(x.measuredBy || "")}</td>
       <td>${isMine(x) ? `<button class="btn" data-del-rec="${esc(x.id)}" aria-label="이 기록 삭제">삭제</button>` : ""}</td></tr>`).join("")}</tbody></table>
       <p class="hint">내가 이 기기에서 측정한 기록만 삭제할 수 있습니다.</p>`
