@@ -144,6 +144,34 @@ def load_official():
     return out
 
 
+def load_exits(stations):
+    """OSM 지하철 출구(번호·좌표)를 가장 가까운 역(450m 이내)에 붙인다: {역 이름: {출구번호: (lat, lng)}}
+    출구 자료에는 역 이름이 없어 거리로 연결한다. © OpenStreetMap contributors (ODbL)"""
+    path = DATA / "osm_subway_entrances_seoul.csv"
+    if not path.exists():
+        return {}
+    pos = defaultdict(list)
+    for k, v in stations.items():
+        pos[k.split("|")[1]].append((v["lat"], v["lng"]))
+    out = defaultdict(dict)
+    with open(path, encoding="utf-8") as f:
+        for e in csv.DictReader(f):
+            p = (float(e["lat"]), float(e["lng"]))
+            dist, name = min((min(dist_m(p, q) for q in qs), n) for n, qs in pos.items())
+            if dist >= 450:
+                continue
+            prev = out[name].get(e["ref"])
+            if prev is None or dist < prev[2]:        # 같은 번호가 여럿이면 역에 가까운 쪽
+                out[name][e["ref"]] = (round(p[0], 6), round(p[1], 6), dist)
+    return out
+
+
+def exit_ref(location):
+    """'#3', '#3~4', '#10(기존 #8출구)', '#1, 2번 출구측 경사로' -> '3', '3', '10', '1'"""
+    m = re.match(r"\s*#\s*(\d+(?:-\d+)?)", location)
+    return m.group(1) if m else None
+
+
 def seoul_ramp(line, station, kind, location, coords, no_coord, source):
     key = STATION_ALIAS.get((line, station), (line, norm(station)))
     if key not in coords:
@@ -165,6 +193,7 @@ def seoul_ramp(line, station, kind, location, coords, no_coord, source):
 def main():
     coords, stations = load_stations()
     official = load_official()
+    exits = load_exits(stations)
     ramps = []
     no_coord = set()
 
@@ -186,6 +215,18 @@ def main():
             if all(x["id"] != r["id"] for x in ramps):
                 ramps.append(r); added_public += 1
     print(f"{len(official)} ramps from official table, {added_public} kept from the public list only")
+
+    # 3) 외부 경사로는 출구 좌표를 붙인다 (지도에서 경사로 위치로 이동할 때 사용)
+    placed = 0
+    for r in ramps:
+        if r["kind"] in ("외부출입구", "외부E/V"):
+            ref = exit_ref(r["location"])
+            name = r["stationKey"].split("|")[1]
+            hit = exits.get(name, {}).get(ref) if ref else None
+            if hit:
+                r.update({"exitRef": ref, "exitLat": hit[0], "exitLng": hit[1]})
+                placed += 1
+    print(f"{placed} exterior ramps placed at their exit (OSM)")
 
     with open(DATA / "as_built_ramp_slopes.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):

@@ -15,7 +15,10 @@ window.RAMPS = [
 "officialPct": 7.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.554491,
+"exitLng": 126.969912
 },
 {
 "id": "SM-1-서울-외부출입구-#4",
@@ -49,7 +52,10 @@ window.RAMPS = [
 "officialPct": 7.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "2",
+"exitLat": 37.554536,
+"exitLng": 126.971704
 },
 {
 "id": "SM-1-서울-외부E/V-#3",
@@ -66,7 +72,10 @@ window.RAMPS = [
 "officialPct": 2.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.554491,
+"exitLng": 126.969912
 },
 {
 "id": "SM-1-서울-외부E/V-#4",
@@ -117,7 +126,10 @@ window.RAMPS = [
 "officialPct": 3.57,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.564607,
+"exitLng": 126.976725
 },
 {
 "id": "SM-1-시청-외부출입구-#5",
@@ -236,7 +248,10 @@ window.RAMPS = [
 "officialPct": 9.3,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.570359,
+"exitLng": 126.98388
 },
 {
 "id": "SM-1-종각-대합실-화장실",
@@ -287,7 +302,10 @@ window.RAMPS = [
 "officialPct": 7.87,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.570368,
+"exitLng": 126.982445
 },
 {
 "id": "SM-1-종로3가-외부출입구-#15",
@@ -304,7 +322,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "15",
+"exitLat": 37.570225,
+"exitLng": 126.991404
 },
 {
 "id": "SM-1-종로3가-대합실-F내부계단",
@@ -355,7 +376,10 @@ window.RAMPS = [
 "officialPct": 3.66,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "13",
+"exitLat": 37.57036,
+"exitLng": 126.992514
 },
 {
 "id": "SM-1-종로3가-내부계단-F내부계단",
@@ -494,7 +518,10 @@ window.RAMPS = [
 "officialPct": 7.41,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.570811,
+"exitLng": 127.001606
 },
 {
 "id": "SM-1-종로5가-대합실-남자화장실",
@@ -562,7 +589,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "6",
+"exitLat": 37.571219,
+"exitLng": 127.010487
 },
 {
 "id": "SM-1-동대문-대합실-연결통로",
@@ -630,7 +660,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.573301,
+"exitLng": 127.016187
 },
 {
 "id": "SM-1-동묘앞-외부E/V-#3",
@@ -647,7 +680,10 @@ window.RAMPS = [
 "officialPct": 8.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.573278,
+"exitLng": 127.017254
 },
 {
 "id": "SM-1-신설동-외부E/V-#1",
@@ -664,7 +700,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "1",
+"exitLat": 37.57592,
+"exitLng": 127.023509
 },
 {
 "id": "SM-1-신설동-외부E/V-#2",
@@ -681,7 +720,10 @@ window.RAMPS = [
 "officialPct": 12.15,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "2",
+"exitLat": 37.576205,
+"exitLng": 127.024606
 },
 {
 "id": "SM-1-신설동-외부E/V-#3",
@@ -698,7 +740,10 @@ window.RAMPS = [
 "officialPct": 12.15,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "3",
+"exitLat": 37.576412,
+"exitLng": 127.02537
 },
 {
 "id": "SM-1-신설동-외부E/V-#4",
@@ -715,7 +760,10 @@ window.RAMPS = [
 "officialPct": 7.04,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
+"officialSource": "서울교통공사 정보공개 (2026-12)",
+"exitRef": "4",
+"exitLat": 37.576108,
+"exitLng": 127.025468
 },
 {
 "id": "SM-1-신설동-외부E/V-#5",
@@ -732,7 +780,10 @@ window.RAMPS = [
 "officialPct": 7.04,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.575894,
+"exitLng": 127.024683
 },
 {
 "id": "SM-1-신설동-외부출입구-#6",
@@ -749,7 +800,10 @@ window.RAMPS = [
 "officialPct": 7.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.575544,
+"exitLng": 127.023752
 },
 {
 "id": "SM-1-신설동-대합실-화장실",
@@ -783,7 +837,10 @@ window.RAMPS = [
 "officialPct": 5.51,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.578249,
+"exitLng": 127.033465
 },
 {
 "id": "SM-1-청량리-외부E/V-#2",
@@ -800,7 +857,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.58071,
+"exitLng": 127.045593
 },
 {
 "id": "SM-1-청량리-외부E/V-#6",
@@ -817,7 +877,10 @@ window.RAMPS = [
 "officialPct": 10.77,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.579385,
+"exitLng": 127.043236
 },
 {
 "id": "SM-1-청량리-내부E/V-내부E/V",
@@ -851,7 +914,10 @@ window.RAMPS = [
 "officialPct": 2.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "9",
+"exitLat": 37.562892,
+"exitLng": 126.974053
 },
 {
 "id": "SM-2-시청-대합실-지하 2층 상선 환승통로",
@@ -922,7 +988,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.566406,
+"exitLng": 126.982309
 },
 {
 "id": "SM-2-을지로입구-외부출입구-#5",
@@ -939,7 +1008,10 @@ window.RAMPS = [
 "officialPct": 0.66,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.565761,
+"exitLng": 126.983179
 },
 {
 "id": "SM-2-을지로입구-외부E/V-#1",
@@ -956,7 +1028,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.566273,
+"exitLng": 126.982137
 },
 {
 "id": "SM-2-을지로3가-외부출입구-#2",
@@ -973,7 +1048,10 @@ window.RAMPS = [
 "officialPct": 13.01,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.566306,
+"exitLng": 126.989964
 },
 {
 "id": "SM-2-을지로3가-외부출입구-#11",
@@ -990,7 +1068,10 @@ window.RAMPS = [
 "officialPct": 10.83,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "11",
+"exitLat": 37.566146,
+"exitLng": 126.990028
 },
 {
 "id": "SM-2-을지로3가-대합실-환승통로(내선)",
@@ -1041,7 +1122,10 @@ window.RAMPS = [
 "officialPct": 15.87,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.566748,
+"exitLng": 126.997516
 },
 {
 "id": "SM-2-을지로4가-외부출입구-#10",
@@ -1058,7 +1142,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.566432,
+"exitLng": 126.997373
 },
 {
 "id": "SM-2-을지로4가-외부E/V-#7",
@@ -1075,7 +1162,10 @@ window.RAMPS = [
 "officialPct": 7.06,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.56647,
+"exitLng": 126.998722
 },
 {
 "id": "SM-2-동대문역사문화공원-외부E/V-#1",
@@ -1092,7 +1182,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.565747,
+"exitLng": 127.009184
 },
 {
 "id": "SM-2-동대문역사문화공원-대합실-#1",
@@ -1143,7 +1236,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.56569,
+"exitLng": 127.018577
 },
 {
 "id": "SM-2-신당-외부출입구-#4",
@@ -1160,7 +1256,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.565584,
+"exitLng": 127.01872
 },
 {
 "id": "SM-2-신당-외부E/V-#2",
@@ -1177,7 +1276,10 @@ window.RAMPS = [
 "officialPct": 5.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.565773,
+"exitLng": 127.020583
 },
 {
 "id": "SM-2-신당-대합실-환승통로",
@@ -1214,7 +1316,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.564338,
+"exitLng": 127.030176
 },
 {
 "id": "SM-2-상왕십리-대합실-화장실",
@@ -1299,7 +1404,10 @@ window.RAMPS = [
 "officialPct": 6.47,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.555786,
+"exitLng": 127.043275
 },
 {
 "id": "SM-2-한양대-대합실-주민통로(왕십리측)",
@@ -1370,7 +1478,10 @@ window.RAMPS = [
 "officialPct": 11.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.547127,
+"exitLng": 127.048247
 },
 {
 "id": "SM-2-뚝섬-대합실-화장실",
@@ -1421,7 +1532,10 @@ window.RAMPS = [
 "officialPct": 7.09,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.54504,
+"exitLng": 127.055124
 },
 {
 "id": "SM-2-성수-외부E/V-#4",
@@ -1438,7 +1552,10 @@ window.RAMPS = [
 "officialPct": 6.73,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.544745,
+"exitLng": 127.055007
 },
 {
 "id": "SM-2-건대입구-외부E/V-#6",
@@ -1455,7 +1572,10 @@ window.RAMPS = [
 "officialPct": 6.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.540556,
+"exitLng": 127.068395
 },
 {
 "id": "SM-2-건대입구-대합실-내부E/V(1호기)",
@@ -1489,7 +1609,10 @@ window.RAMPS = [
 "officialPct": 10.96,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.53727,
+"exitLng": 127.087101
 },
 {
 "id": "SM-2-구의-대합실-화장실",
@@ -1523,7 +1646,10 @@ window.RAMPS = [
 "officialPct": 5.29,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.53452,
+"exitLng": 127.094941
 },
 {
 "id": "SM-2-강변-대합실-지상1층 종점",
@@ -1591,7 +1717,10 @@ window.RAMPS = [
 "officialPct": 3.54,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.513282,
+"exitLng": 127.101176
 },
 {
 "id": "SM-2-잠실-외부E/V-#6",
@@ -1608,7 +1737,10 @@ window.RAMPS = [
 "officialPct": 10.06,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.514054,
+"exitLng": 127.099121
 },
 {
 "id": "SM-2-잠실-승강장-6-3",
@@ -1727,7 +1859,10 @@ window.RAMPS = [
 "officialPct": 8.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.511622,
+"exitLng": 127.073216
 },
 {
 "id": "SM-2-종합운동장-대합실-화장실",
@@ -1781,7 +1916,10 @@ window.RAMPS = [
 "officialPct": 7.32,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.50888,
+"exitLng": 127.064
 },
 {
 "id": "SM-2-삼성-외부E/V-#8",
@@ -1798,7 +1936,10 @@ window.RAMPS = [
 "officialPct": 12.31,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.509377,
+"exitLng": 127.063742
 },
 {
 "id": "SM-2-삼성-대합실-화장실",
@@ -1849,7 +1990,10 @@ window.RAMPS = [
 "officialPct": 3.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.504478,
+"exitLng": 127.049941
 },
 {
 "id": "SM-2-선릉-외부E/V-#5",
@@ -1866,7 +2010,10 @@ window.RAMPS = [
 "officialPct": 2.58,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.504382,
+"exitLng": 127.04774
 },
 {
 "id": "SM-2-선릉-외부E/V-#10",
@@ -1883,7 +2030,10 @@ window.RAMPS = [
 "officialPct": 5.37,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.504921,
+"exitLng": 127.049678
 },
 {
 "id": "SM-2-역삼-외부출입구-#7",
@@ -1900,7 +2050,10 @@ window.RAMPS = [
 "officialPct": 8.89,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.501188,
+"exitLng": 127.036903
 },
 {
 "id": "SM-2-역삼-외부출입구-#8",
@@ -1917,7 +2070,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.501051,
+"exitLng": 127.037172
 },
 {
 "id": "SM-2-역삼-외부E/V-#3",
@@ -1934,7 +2090,10 @@ window.RAMPS = [
 "officialPct": 4.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.500116,
+"exitLng": 127.035361
 },
 {
 "id": "SM-2-역삼-외부E/V-#4",
@@ -1951,7 +2110,10 @@ window.RAMPS = [
 "officialPct": 4.37,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.500494,
+"exitLng": 127.035165
 },
 {
 "id": "SM-2-역삼-대합실-화장실",
@@ -1985,7 +2147,10 @@ window.RAMPS = [
 "officialPct": 5.26,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.49805,
+"exitLng": 127.028627
 },
 {
 "id": "SM-2-강남-외부E/V-#6",
@@ -2002,7 +2167,10 @@ window.RAMPS = [
 "officialPct": 9.07,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.496525,
+"exitLng": 127.028046
 },
 {
 "id": "SM-2-강남-대합실-화장실",
@@ -2036,7 +2204,10 @@ window.RAMPS = [
 "officialPct": 7.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.493705,
+"exitLng": 127.014356
 },
 {
 "id": "SM-2-교대-내부E/V-내부E/V",
@@ -2070,7 +2241,10 @@ window.RAMPS = [
 "officialPct": 16.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.491742,
+"exitLng": 127.008215
 },
 {
 "id": "SM-2-서초-대합실-화장실",
@@ -2104,7 +2278,10 @@ window.RAMPS = [
 "officialPct": 8.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.481682,
+"exitLng": 126.997345
 },
 {
 "id": "SM-2-사당-외부출입구-#6",
@@ -2121,7 +2298,10 @@ window.RAMPS = [
 "officialPct": 5.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.476383,
+"exitLng": 126.980863
 },
 {
 "id": "SM-2-사당-외부출입구-#8",
@@ -2138,7 +2318,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.477085,
+"exitLng": 126.981257
 },
 {
 "id": "SM-2-사당-외부E/V-#14",
@@ -2155,7 +2338,10 @@ window.RAMPS = [
 "officialPct": 6.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "14",
+"exitLat": 37.476689,
+"exitLng": 126.982388
 },
 {
 "id": "SM-2-사당-대합실-화장실",
@@ -2189,7 +2375,10 @@ window.RAMPS = [
 "officialPct": 2.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.477262,
+"exitLng": 126.96338
 },
 {
 "id": "SM-2-낙성대-대합실-화장실",
@@ -2223,7 +2412,10 @@ window.RAMPS = [
 "officialPct": 6.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.481639,
+"exitLng": 126.952692
 },
 {
 "id": "SM-2-서울대입구-대합실-화장실",
@@ -2291,7 +2483,10 @@ window.RAMPS = [
 "officialPct": 5.88,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.482897,
+"exitLng": 126.940802
 },
 {
 "id": "SM-2-봉천-대합실-화장실(좌)",
@@ -2342,7 +2537,10 @@ window.RAMPS = [
 "officialPct": 10.34,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.484175,
+"exitLng": 126.930151
 },
 {
 "id": "SM-2-신림-대합실-#7",
@@ -2376,7 +2574,10 @@ window.RAMPS = [
 "officialPct": 6.94,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.487298,
+"exitLng": 126.913186
 },
 {
 "id": "SM-2-신대방-내부E/V-내부E/V",
@@ -2410,7 +2611,10 @@ window.RAMPS = [
 "officialPct": 9.27,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.48498,
+"exitLng": 126.902119
 },
 {
 "id": "SM-2-구로디지털단지-대합실-화장실",
@@ -2444,7 +2648,10 @@ window.RAMPS = [
 "officialPct": 6.3,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.493744,
+"exitLng": 126.894324
 },
 {
 "id": "SM-2-대림-외부E/V-#7",
@@ -2461,7 +2668,10 @@ window.RAMPS = [
 "officialPct": 13.57,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.492861,
+"exitLng": 126.895543
 },
 {
 "id": "SM-2-대림-대합실-화장실",
@@ -2495,7 +2705,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.507898,
+"exitLng": 126.891764
 },
 {
 "id": "SM-2-문래-외부E/V-#5",
@@ -2512,7 +2725,10 @@ window.RAMPS = [
 "officialPct": 9.52,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.517384,
+"exitLng": 126.895104
 },
 {
 "id": "SM-2-영등포구청-외부E/V-#2",
@@ -2529,7 +2745,10 @@ window.RAMPS = [
 "officialPct": 12.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.525918,
+"exitLng": 126.896495
 },
 {
 "id": "SM-2-당산-외부E/V-#4",
@@ -2546,7 +2765,10 @@ window.RAMPS = [
 "officialPct": 10.53,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.535311,
+"exitLng": 126.903193
 },
 {
 "id": "SM-2-당산-대합실-화장실",
@@ -2614,7 +2836,10 @@ window.RAMPS = [
 "officialPct": 7.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.551008,
+"exitLng": 126.915681
 },
 {
 "id": "SM-2-합정-외부E/V-#3",
@@ -2631,7 +2856,10 @@ window.RAMPS = [
 "officialPct": 15.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.550787,
+"exitLng": 126.915912
 },
 {
 "id": "SM-2-합정-대합실-환승통로",
@@ -2665,7 +2893,10 @@ window.RAMPS = [
 "officialPct": 4.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.556889,
+"exitLng": 126.924123
 },
 {
 "id": "SM-2-신촌-외부E/V-#4",
@@ -2682,7 +2913,10 @@ window.RAMPS = [
 "officialPct": 7.69,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.555455,
+"exitLng": 126.937286
 },
 {
 "id": "SM-2-신촌-외부E/L-#6",
@@ -2716,7 +2950,10 @@ window.RAMPS = [
 "officialPct": 5.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.556846,
+"exitLng": 126.945614
 },
 {
 "id": "SM-2-이대-외부E/V-#6",
@@ -2733,7 +2970,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.556647,
+"exitLng": 126.945472
 },
 {
 "id": "SM-2-이대-대합실-화장실",
@@ -2784,7 +3024,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.557592,
+"exitLng": 126.955943
 },
 {
 "id": "SM-2-아현-외부E/V-#3",
@@ -2801,7 +3044,10 @@ window.RAMPS = [
 "officialPct": 10.53,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.556975,
+"exitLng": 126.956136
 },
 {
 "id": "SM-2-아현-외부E/V-#2",
@@ -2818,7 +3064,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.557581,
+"exitLng": 126.956453
 },
 {
 "id": "SM-2-아현-대합실-#3",
@@ -2886,7 +3135,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.559372,
+"exitLng": 126.962992
 },
 {
 "id": "SM-2-충정로-외부E/V-#5",
@@ -2903,7 +3155,10 @@ window.RAMPS = [
 "officialPct": 3.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.559021,
+"exitLng": 126.963789
 },
 {
 "id": "SM-2-충정로-대합실-#1",
@@ -2988,7 +3243,10 @@ window.RAMPS = [
 "officialPct": 6.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.562449,
+"exitLng": 127.051417
 },
 {
 "id": "SM-2-신답-승강장-역무실 옆",
@@ -3022,7 +3280,10 @@ window.RAMPS = [
 "officialPct": 3.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.574154,
+"exitLng": 127.038646
 },
 {
 "id": "SM-2-용두-외부E/V-#4",
@@ -3039,7 +3300,10 @@ window.RAMPS = [
 "officialPct": 4.17,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.573632,
+"exitLng": 127.038285
 },
 {
 "id": "SM-2-신설동-외부출입구-#10",
@@ -3056,7 +3320,10 @@ window.RAMPS = [
 "officialPct": 9.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.574972,
+"exitLng": 127.024143
 },
 {
 "id": "SM-2-도림천-외부출입구-#1",
@@ -3073,7 +3340,10 @@ window.RAMPS = [
 "officialPct": 9.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.514335,
+"exitLng": 126.882895
 },
 {
 "id": "SM-2-양천구청-외부E/V-#1",
@@ -3090,7 +3360,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.512595,
+"exitLng": 126.865938
 },
 {
 "id": "SM-2-신정네거리-외부E/V-#2",
@@ -3107,7 +3380,10 @@ window.RAMPS = [
 "officialPct": 6.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.520944,
+"exitLng": 126.85243
 },
 {
 "id": "SM-3-지축-외부출입구-#1",
@@ -3124,7 +3400,10 @@ window.RAMPS = [
 "officialPct": 8.46,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.648084,
+"exitLng": 126.914109
 },
 {
 "id": "SM-3-연신내-외부출입구-#3",
@@ -3141,7 +3420,10 @@ window.RAMPS = [
 "officialPct": 8.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.618652,
+"exitLng": 126.92171
 },
 {
 "id": "SM-3-연신내-화장실-화장실",
@@ -3175,7 +3457,10 @@ window.RAMPS = [
 "officialPct": 4.12,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.61015,
+"exitLng": 126.930049
 },
 {
 "id": "SM-3-불광-외부E/V-#1",
@@ -3192,7 +3477,10 @@ window.RAMPS = [
 "officialPct": 10.88,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.610254,
+"exitLng": 126.930286
 },
 {
 "id": "SM-3-녹번-외부E/V-#3",
@@ -3209,7 +3497,10 @@ window.RAMPS = [
 "officialPct": 12.57,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.600793,
+"exitLng": 126.935412
 },
 {
 "id": "SM-3-녹번-외부E/V-외부1호기",
@@ -3243,7 +3534,10 @@ window.RAMPS = [
 "officialPct": 8.52,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.589191,
+"exitLng": 126.94339
 },
 {
 "id": "SM-3-홍제-대합실-화장실",
@@ -3294,7 +3588,10 @@ window.RAMPS = [
 "officialPct": 13.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.582492,
+"exitLng": 126.950479
 },
 {
 "id": "SM-3-무악재-대합실-화장실",
@@ -3328,7 +3625,10 @@ window.RAMPS = [
 "officialPct": 7.58,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.575077,
+"exitLng": 126.957296
 },
 {
 "id": "SM-3-독립문-외부E/V-#4",
@@ -3345,7 +3645,10 @@ window.RAMPS = [
 "officialPct": 4.83,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.573624,
+"exitLng": 126.958684
 },
 {
 "id": "SM-3-경복궁-외부E/V-#4",
@@ -3362,7 +3665,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.575969,
+"exitLng": 126.973147
 },
 {
 "id": "SM-3-안국-외부E/V-#5",
@@ -3379,7 +3685,10 @@ window.RAMPS = [
 "officialPct": 3.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.5765,
+"exitLng": 126.986046
 },
 {
 "id": "SM-3-종로3가-외부출입구-#7",
@@ -3396,7 +3705,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.572623,
+"exitLng": 126.991731
 },
 {
 "id": "SM-3-종로3가-외부E/V-#7",
@@ -3413,7 +3725,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.572623,
+"exitLng": 126.991731
 },
 {
 "id": "SM-3-종로3가-대합실-M/V 1호기(종점)",
@@ -3515,7 +3830,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.565192,
+"exitLng": 126.992879
 },
 {
 "id": "SM-3-을지로3가-외부E/V-#10",
@@ -3532,7 +3850,10 @@ window.RAMPS = [
 "officialPct": 13.1,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.566248,
+"exitLng": 126.992338
 },
 {
 "id": "SM-3-을지로3가-대합실-",
@@ -3566,7 +3887,10 @@ window.RAMPS = [
 "officialPct": 4.41,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.558866,
+"exitLng": 127.005019
 },
 {
 "id": "SM-3-동대입구-내부E/V-#3,4기둥",
@@ -3600,7 +3924,10 @@ window.RAMPS = [
 "officialPct": 9.42,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.554843,
+"exitLng": 127.010849
 },
 {
 "id": "SM-3-금호-외부E/V-#2",
@@ -3617,7 +3944,10 @@ window.RAMPS = [
 "officialPct": 5.21,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.548207,
+"exitLng": 127.016037
 },
 {
 "id": "SM-3-금호-대합실-화장실",
@@ -3651,7 +3981,10 @@ window.RAMPS = [
 "officialPct": 7.19,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.541573,
+"exitLng": 127.017081
 },
 {
 "id": "SM-3-압구정-외부E/V-#2",
@@ -3668,7 +4001,10 @@ window.RAMPS = [
 "officialPct": 8.48,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.526996,
+"exitLng": 127.028714
 },
 {
 "id": "SM-3-압구정-외부E/V-#3",
@@ -3685,7 +4021,10 @@ window.RAMPS = [
 "officialPct": 5.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.525881,
+"exitLng": 127.028859
 },
 {
 "id": "SM-3-신사-외부E/V-#1",
@@ -3702,7 +4041,10 @@ window.RAMPS = [
 "officialPct": 4.48,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.516357,
+"exitLng": 127.020987
 },
 {
 "id": "SM-3-잠원-외부E/V-#3",
@@ -3719,7 +4061,10 @@ window.RAMPS = [
 "officialPct": 8.04,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.512807,
+"exitLng": 127.010994
 },
 {
 "id": "SM-3-고속터미널-외부E/V-#2",
@@ -3736,7 +4081,10 @@ window.RAMPS = [
 "officialPct": 9.73,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.503914,
+"exitLng": 127.005546
 },
 {
 "id": "SM-3-남부터미널-외부출입구-#5",
@@ -3753,7 +4101,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.484857,
+"exitLng": 127.015964
 },
 {
 "id": "SM-3-남부터미널-외부E/V-#5",
@@ -3770,7 +4121,10 @@ window.RAMPS = [
 "officialPct": 5.42,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.484857,
+"exitLng": 127.015964
 },
 {
 "id": "SM-3-양재-외부E/V-#4",
@@ -3787,7 +4141,10 @@ window.RAMPS = [
 "officialPct": 7.44,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.484817,
+"exitLng": 127.034508
 },
 {
 "id": "SM-3-양재-외부E/V-#7",
@@ -3804,7 +4161,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.483903,
+"exitLng": 127.034936
 },
 {
 "id": "SM-3-양재-외부E/V-#11",
@@ -3821,7 +4181,10 @@ window.RAMPS = [
 "officialPct": 2.89,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "11",
+"exitLat": 37.484163,
+"exitLng": 127.033974
 },
 {
 "id": "SM-3-매봉-외부E/V-#1",
@@ -3838,7 +4201,10 @@ window.RAMPS = [
 "officialPct": 7.35,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.486753,
+"exitLng": 127.045825
 },
 {
 "id": "SM-3-대치-외부E/V-#7",
@@ -3855,7 +4221,10 @@ window.RAMPS = [
 "officialPct": 7.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.494058,
+"exitLng": 127.062742
 },
 {
 "id": "SM-3-대치-대합실-#1",
@@ -3923,7 +4292,10 @@ window.RAMPS = [
 "officialPct": 8.29,
 "officialSegments": null,
 "officialCheck": "비고와 수치가 다름",
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.496384,
+"exitLng": 127.070615
 },
 {
 "id": "SM-3-대청-외부E/V-#8",
@@ -3940,7 +4312,10 @@ window.RAMPS = [
 "officialPct": 8.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.493941,
+"exitLng": 127.0792
 },
 {
 "id": "SM-3-일원-외부E/V-#1",
@@ -3957,7 +4332,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.484332,
+"exitLng": 127.083713
 },
 {
 "id": "SM-3-수서-외부출입구-#5",
@@ -3974,7 +4352,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.487164,
+"exitLng": 127.10216
 },
 {
 "id": "SM-3-수서-외부E/V-#1-1",
@@ -3991,7 +4372,10 @@ window.RAMPS = [
 "officialPct": 7.42,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1-1",
+"exitLat": 37.487461,
+"exitLng": 127.10096
 },
 {
 "id": "SM-3-수서-외부E/V-#5",
@@ -4008,7 +4392,10 @@ window.RAMPS = [
 "officialPct": 8.01,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.487164,
+"exitLng": 127.10216
 },
 {
 "id": "SM-3-가락시장-외부E/V-#7",
@@ -4025,7 +4412,10 @@ window.RAMPS = [
 "officialPct": 5.13,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.492106,
+"exitLng": 127.118845
 },
 {
 "id": "SM-3-경찰병원-외부E/V-#1",
@@ -4042,7 +4432,10 @@ window.RAMPS = [
 "officialPct": 7.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.495362,
+"exitLng": 127.123614
 },
 {
 "id": "SM-3-경찰병원-외부E/V-#3",
@@ -4059,7 +4452,10 @@ window.RAMPS = [
 "officialPct": 8.79,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.495386,
+"exitLng": 127.124094
 },
 {
 "id": "SM-3-오금-외부E/V-#1",
@@ -4076,7 +4472,10 @@ window.RAMPS = [
 "officialPct": 8.48,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.502595,
+"exitLng": 127.128529
 },
 {
 "id": "SM-4-상계-내부E/V-내부E/V",
@@ -4113,7 +4512,10 @@ window.RAMPS = [
 "officialPct": 7.48,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.656045,
+"exitLng": 127.062662
 },
 {
 "id": "SM-4-노원-외부E/V-#9",
@@ -4130,7 +4532,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "9",
+"exitLat": 37.656238,
+"exitLng": 127.0626
 },
 {
 "id": "SM-4-노원-대합실-화장실",
@@ -4198,7 +4603,10 @@ window.RAMPS = [
 "officialPct": 5.97,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.653482,
+"exitLng": 127.04884
 },
 {
 "id": "SM-4-창동-외부E/V-#2",
@@ -4215,7 +4623,10 @@ window.RAMPS = [
 "officialPct": 7.39,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.652947,
+"exitLng": 127.046597
 },
 {
 "id": "SM-4-창동-대합실-화장실",
@@ -4249,7 +4660,10 @@ window.RAMPS = [
 "officialPct": 5.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.648859,
+"exitLng": 127.035025
 },
 {
 "id": "SM-4-수유-외부E/V-#2",
@@ -4266,7 +4680,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.638062,
+"exitLng": 127.025953
 },
 {
 "id": "SM-4-미아-외부E/V-#1",
@@ -4283,7 +4700,10 @@ window.RAMPS = [
 "officialPct": 1.87,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.627361,
+"exitLng": 127.025954
 },
 {
 "id": "SM-4-길음-외부E/V-#1",
@@ -4300,7 +4720,10 @@ window.RAMPS = [
 "officialPct": 7.48,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.60305,
+"exitLng": 127.025032
 },
 {
 "id": "SM-4-성신여대입구-외부E/V-#2",
@@ -4317,7 +4740,10 @@ window.RAMPS = [
 "officialPct": 4.74,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.592412,
+"exitLng": 127.016639
 },
 {
 "id": "SM-4-성신여대입구-외부E/V-#3",
@@ -4334,7 +4760,10 @@ window.RAMPS = [
 "officialPct": 9.27,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.592392,
+"exitLng": 127.016192
 },
 {
 "id": "SM-4-성신여대입구-내부E/V-#3",
@@ -4368,7 +4797,10 @@ window.RAMPS = [
 "officialPct": 8.21,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.588136,
+"exitLng": 127.006318
 },
 {
 "id": "SM-4-혜화-외부E/V-#2",
@@ -4385,7 +4817,10 @@ window.RAMPS = [
 "officialPct": 17.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.581392,
+"exitLng": 127.002232
 },
 {
 "id": "SM-4-혜화-외부E/V-#3(2호기)",
@@ -4402,7 +4837,10 @@ window.RAMPS = [
 "officialPct": 2.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.58137,
+"exitLng": 127.001837
 },
 {
 "id": "SM-4-동대문-외부출입구-#2",
@@ -4419,7 +4857,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.572034,
+"exitLng": 127.011745
 },
 {
 "id": "SM-4-동대문-대합실-#7",
@@ -4470,7 +4911,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.561257,
+"exitLng": 126.994941
 },
 {
 "id": "SM-4-충무로-외부출입구-#8",
@@ -4487,7 +4931,10 @@ window.RAMPS = [
 "officialPct": 6.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.561691,
+"exitLng": 126.995607
 },
 {
 "id": "SM-4-충무로-외부E/V-#7",
@@ -4504,7 +4951,10 @@ window.RAMPS = [
 "officialPct": 3.01,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.561291,
+"exitLng": 126.993239
 },
 {
 "id": "SM-4-충무로-대합실-장애인화장실입구",
@@ -4555,7 +5005,10 @@ window.RAMPS = [
 "officialPct": 3.64,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.560862,
+"exitLng": 126.987262
 },
 {
 "id": "SM-4-명동-대합실-화장실",
@@ -4589,7 +5042,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.558017,
+"exitLng": 126.97789
 },
 {
 "id": "SM-4-서울-외부출입구-#9-1",
@@ -4606,7 +5062,10 @@ window.RAMPS = [
 "officialPct": 9.37,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "9-1",
+"exitLat": 37.554947,
+"exitLng": 126.97277
 },
 {
 "id": "SM-4-서울-대합실-환승통로(#9-1번 출구 측)",
@@ -4683,7 +5142,10 @@ window.RAMPS = [
 "officialPct": 7.72,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.54537,
+"exitLng": 126.971703
 },
 {
 "id": "SM-4-삼각지-외부E/V-#1",
@@ -4700,7 +5162,10 @@ window.RAMPS = [
 "officialPct": 3.12,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.534594,
+"exitLng": 126.973395
 },
 {
 "id": "SM-4-삼각지-외부E/V-#3",
@@ -4717,7 +5182,10 @@ window.RAMPS = [
 "officialPct": 7.14,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.533333,
+"exitLng": 126.972118
 },
 {
 "id": "SM-4-삼각지-외부E/V-#5",
@@ -4734,7 +5202,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.534458,
+"exitLng": 126.972664
 },
 {
 "id": "SM-4-신용산-외부출입구-#2",
@@ -4751,7 +5222,10 @@ window.RAMPS = [
 "officialPct": 7.3,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.528446,
+"exitLng": 126.96752
 },
 {
 "id": "SM-4-이촌-외부E/V-#1",
@@ -4768,7 +5242,10 @@ window.RAMPS = [
 "officialPct": 4.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.522863,
+"exitLng": 126.973328
 },
 {
 "id": "SM-4-이촌-외부E/V-#2",
@@ -4785,7 +5262,10 @@ window.RAMPS = [
 "officialPct": 5.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.52215,
+"exitLng": 126.975636
 },
 {
 "id": "SM-4-이촌-대합실-화장실",
@@ -4819,7 +5299,10 @@ window.RAMPS = [
 "officialPct": 6.31,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.502933,
+"exitLng": 126.980771
 },
 {
 "id": "SM-4-총신대입구-외부E/V-#1",
@@ -4836,7 +5319,10 @@ window.RAMPS = [
 "officialPct": 9.14,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.488296,
+"exitLng": 126.982505
 },
 {
 "id": "SM-4-총신대입구-외부E/V-#14",
@@ -4853,7 +5339,10 @@ window.RAMPS = [
 "officialPct": 17.19,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "14",
+"exitLat": 37.488301,
+"exitLng": 126.982018
 },
 {
 "id": "SM-4-총신대입구-대합실-화장실",
@@ -4887,7 +5376,10 @@ window.RAMPS = [
 "officialPct": 6.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.478274,
+"exitLng": 126.981541
 },
 {
 "id": "SM-4-남태령-외부E/V-#2",
@@ -4904,7 +5396,10 @@ window.RAMPS = [
 "officialPct": 6.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.464397,
+"exitLng": 126.988502
 },
 {
 "id": "SM-4-남태령-내부E/V-#2",
@@ -4955,7 +5450,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.577129,
+"exitLng": 126.812775
 },
 {
 "id": "SM-5-개화산-외부출입구-#1",
@@ -4972,7 +5470,10 @@ window.RAMPS = [
 "officialPct": 8.64,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.572093,
+"exitLng": 126.806272
 },
 {
 "id": "SM-5-개화산-외부출입구-#2",
@@ -4989,7 +5490,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.572392,
+"exitLng": 126.806104
 },
 {
 "id": "SM-5-송정-외부출입구-#4",
@@ -5006,7 +5510,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.561164,
+"exitLng": 126.811091
 },
 {
 "id": "SM-5-송정-외부E/V-#2",
@@ -5023,7 +5530,10 @@ window.RAMPS = [
 "officialPct": 4.49,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.56146,
+"exitLng": 126.81163
 },
 {
 "id": "SM-5-송정-외부E/V-#3",
@@ -5040,7 +5550,10 @@ window.RAMPS = [
 "officialPct": 2.96,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.561109,
+"exitLng": 126.811555
 },
 {
 "id": "SM-5-마곡-외부E/V-#1",
@@ -5057,7 +5570,10 @@ window.RAMPS = [
 "officialPct": 9.35,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.56018,
+"exitLng": 126.824543
 },
 {
 "id": "SM-5-마곡-대합실-B1",
@@ -5108,7 +5624,10 @@ window.RAMPS = [
 "officialPct": 6.82,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.548966,
+"exitLng": 126.836549
 },
 {
 "id": "SM-5-화곡-외부E/V-#2",
@@ -5125,7 +5644,10 @@ window.RAMPS = [
 "officialPct": 9.09,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.541923,
+"exitLng": 126.840821
 },
 {
 "id": "SM-5-까치산-외부출입구-#2",
@@ -5142,7 +5664,10 @@ window.RAMPS = [
 "officialPct": 8.75,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.531925,
+"exitLng": 126.84686
 },
 {
 "id": "SM-5-까치산-대합실-중3층",
@@ -5176,7 +5701,10 @@ window.RAMPS = [
 "officialPct": 4.4,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.531925,
+"exitLng": 126.84686
 },
 {
 "id": "SM-5-신정-대합실-B1#2출구방면",
@@ -5210,7 +5738,10 @@ window.RAMPS = [
 "officialPct": 3.75,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.525813,
+"exitLng": 126.864916
 },
 {
 "id": "SM-5-오목교-외부E/V-#7",
@@ -5227,7 +5758,10 @@ window.RAMPS = [
 "officialPct": 4.19,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.524113,
+"exitLng": 126.875703
 },
 {
 "id": "SM-5-양평-외부E/V-#2",
@@ -5244,7 +5778,10 @@ window.RAMPS = [
 "officialPct": 8.53,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.525411,
+"exitLng": 126.886095
 },
 {
 "id": "SM-5-영등포시장-외부E/V-#2",
@@ -5261,7 +5798,10 @@ window.RAMPS = [
 "officialPct": 2.27,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.522966,
+"exitLng": 126.905247
 },
 {
 "id": "SM-5-신길-외부E/V-#3",
@@ -5278,7 +5818,10 @@ window.RAMPS = [
 "officialPct": 11.76,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.517739,
+"exitLng": 126.914405
 },
 {
 "id": "SM-5-신길-환승통로E/V-B3",
@@ -5332,7 +5875,10 @@ window.RAMPS = [
 "officialPct": 3.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.526572,
+"exitLng": 126.932758
 },
 {
 "id": "SM-5-여의나루-대합실-B1",
@@ -5366,7 +5912,10 @@ window.RAMPS = [
 "officialPct": 50.0,
 "officialSegments": null,
 "officialCheck": "수치 확인 필요",
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.540005,
+"exitLng": 126.946118
 },
 {
 "id": "SM-5-마포-외부출입구-#4",
@@ -5383,7 +5932,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.539264,
+"exitLng": 126.945781
 },
 {
 "id": "SM-5-마포-외부E/V-#2",
@@ -5400,7 +5952,10 @@ window.RAMPS = [
 "officialPct": 14.29,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.540005,
+"exitLng": 126.946118
 },
 {
 "id": "SM-5-공덕-외부출입구-#2",
@@ -5417,7 +5972,10 @@ window.RAMPS = [
 "officialPct": 81.82,
 "officialSegments": null,
 "officialCheck": "수치 확인 필요",
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.544261,
+"exitLng": 126.950774
 },
 {
 "id": "SM-5-공덕-외부E/V-#5",
@@ -5434,7 +5992,10 @@ window.RAMPS = [
 "officialPct": 5.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.544227,
+"exitLng": 126.951684
 },
 {
 "id": "SM-5-애오개-외부E/V-#1~2",
@@ -5451,7 +6012,10 @@ window.RAMPS = [
 "officialPct": 6.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.553295,
+"exitLng": 126.956395
 },
 {
 "id": "SM-5-애오개-외부E/V-#3",
@@ -5468,7 +6032,10 @@ window.RAMPS = [
 "officialPct": 6.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.553252,
+"exitLng": 126.956788
 },
 {
 "id": "SM-5-애오개-대합실-B3",
@@ -5502,7 +6069,10 @@ window.RAMPS = [
 "officialPct": 8.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.560635,
+"exitLng": 126.962895
 },
 {
 "id": "SM-5-서대문-외부E/V-#5~6",
@@ -5519,7 +6089,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.565981,
+"exitLng": 126.967197
 },
 {
 "id": "SM-5-광화문-외부E/V-#1~8",
@@ -5536,7 +6109,10 @@ window.RAMPS = [
 "officialPct": 5.88,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.571876,
+"exitLng": 126.974894
 },
 {
 "id": "SM-5-광화문-대합실-B1종점",
@@ -5573,7 +6149,10 @@ window.RAMPS = [
 "officialPct": 12.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.572499,
+"exitLng": 126.991202
 },
 {
 "id": "SM-5-동대문역사문화공원-외부출입구-#7",
@@ -5590,7 +6169,10 @@ window.RAMPS = [
 "officialPct": 6.98,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.564831,
+"exitLng": 127.00426
 },
 {
 "id": "SM-5-동대문역사문화공원-내부 E/V-B5 환승통로",
@@ -5624,7 +6206,10 @@ window.RAMPS = [
 "officialPct": 7.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.55482,
+"exitLng": 127.020113
 },
 {
 "id": "SM-5-신금호-외부E/V-#2",
@@ -5641,7 +6226,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.554939,
+"exitLng": 127.01993
 },
 {
 "id": "SM-5-행당-외부E/V-#3(우측)",
@@ -5658,7 +6246,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.557081,
+"exitLng": 127.02923
 },
 {
 "id": "SM-5-행당-외부E/V-#3(좌측)",
@@ -5675,7 +6266,10 @@ window.RAMPS = [
 "officialPct": 7.93,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.557081,
+"exitLng": 127.02923
 },
 {
 "id": "SM-5-왕십리-외부E/V-#5",
@@ -5692,7 +6286,10 @@ window.RAMPS = [
 "officialPct": 2.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.561402,
+"exitLng": 127.037448
 },
 {
 "id": "SM-5-왕십리-대합실-B1 2호선 연결통로",
@@ -5726,7 +6323,10 @@ window.RAMPS = [
 "officialPct": 9.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.565809,
+"exitLng": 127.04218
 },
 {
 "id": "SM-5-마장-외부E/V-#2",
@@ -5743,7 +6343,10 @@ window.RAMPS = [
 "officialPct": 3.29,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.566173,
+"exitLng": 127.042783
 },
 {
 "id": "SM-5-답십리-외부E/V-#2",
@@ -5760,7 +6363,10 @@ window.RAMPS = [
 "officialPct": 8.95,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.567437,
+"exitLng": 127.052256
 },
 {
 "id": "SM-5-답십리-외부E/V-#6",
@@ -5777,7 +6383,10 @@ window.RAMPS = [
 "officialPct": 12.08,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.566483,
+"exitLng": 127.052774
 },
 {
 "id": "SM-5-장한평-외부E/V-#1~2",
@@ -5794,7 +6403,10 @@ window.RAMPS = [
 "officialPct": 1.69,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.561827,
+"exitLng": 127.064233
 },
 {
 "id": "SM-5-장한평-외부E/V-#7~8",
@@ -5811,7 +6423,10 @@ window.RAMPS = [
 "officialPct": 10.36,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.561004,
+"exitLng": 127.064185
 },
 {
 "id": "SM-5-군자-외부E/V-#4",
@@ -5828,7 +6443,10 @@ window.RAMPS = [
 "officialPct": 4.65,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.557124,
+"exitLng": 127.080061
 },
 {
 "id": "SM-5-아차산-외부E/V-#5",
@@ -5845,7 +6463,10 @@ window.RAMPS = [
 "officialPct": 4.79,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.552148,
+"exitLng": 127.089199
 },
 {
 "id": "SM-5-광나루-외부E/V-#1",
@@ -5862,7 +6483,10 @@ window.RAMPS = [
 "officialPct": 9.9,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.545462,
+"exitLng": 127.103645
 },
 {
 "id": "SM-5-광나루-외부E/V-#3",
@@ -5879,7 +6503,10 @@ window.RAMPS = [
 "officialPct": 3.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.544696,
+"exitLng": 127.104292
 },
 {
 "id": "SM-5-천호-외부E/V-#6~7",
@@ -5896,7 +6523,10 @@ window.RAMPS = [
 "officialPct": 4.41,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.537995,
+"exitLng": 127.124822
 },
 {
 "id": "SM-5-천호-대합실-B1",
@@ -5930,7 +6560,10 @@ window.RAMPS = [
 "officialPct": 9.9,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.535585,
+"exitLng": 127.132621
 },
 {
 "id": "SM-5-강동-외부E/V-#1",
@@ -5947,7 +6580,10 @@ window.RAMPS = [
 "officialPct": 7.61,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.53616,
+"exitLng": 127.132211
 },
 {
 "id": "SM-5-길동-대합실-B2",
@@ -5981,7 +6617,10 @@ window.RAMPS = [
 "officialPct": 12.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.545488,
+"exitLng": 127.142761
 },
 {
 "id": "SM-5-명일-외부E/V-#3",
@@ -5998,7 +6637,10 @@ window.RAMPS = [
 "officialPct": 1.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.551533,
+"exitLng": 127.144135
 },
 {
 "id": "SM-5-고덕-외부E/V-#2",
@@ -6015,7 +6657,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.555082,
+"exitLng": 127.153627
 },
 {
 "id": "SM-5-고덕-외부E/V-#4",
@@ -6032,7 +6677,10 @@ window.RAMPS = [
 "officialPct": 6.81,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.554981,
+"exitLng": 127.154366
 },
 {
 "id": "SM-5-상일동-외부E/V-#1,2출구측",
@@ -6049,7 +6697,10 @@ window.RAMPS = [
 "officialPct": 10.31,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.556682,
+"exitLng": 127.16474
 },
 {
 "id": "SM-5-상일동-외부E/V-#3,4출구측",
@@ -6066,7 +6717,10 @@ window.RAMPS = [
 "officialPct": 7.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.557022,
+"exitLng": 127.167615
 },
 {
 "id": "SM-5-상일동-외부E/V-#5,6출구측",
@@ -6083,7 +6737,10 @@ window.RAMPS = [
 "officialPct": 7.72,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.556869,
+"exitLng": 127.168345
 },
 {
 "id": "SM-5-상일동-외부E/V-#7,8출구측",
@@ -6100,7 +6757,10 @@ window.RAMPS = [
 "officialPct": 5.7,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.556371,
+"exitLng": 127.165374
 },
 {
 "id": "SM-5-강일-외부E/V-#1",
@@ -6117,7 +6777,10 @@ window.RAMPS = [
 "officialPct": 0.91,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.557442,
+"exitLng": 127.174349
 },
 {
 "id": "SM-5-강일-외부E/V-#3",
@@ -6134,7 +6797,10 @@ window.RAMPS = [
 "officialPct": 3.41,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.55745,
+"exitLng": 127.176714
 },
 {
 "id": "SM-5-강일-외부E/V-#4",
@@ -6151,7 +6817,10 @@ window.RAMPS = [
 "officialPct": 3.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.556984,
+"exitLng": 127.174477
 },
 {
 "id": "SM-5-미사-외부E/V-#1",
@@ -6168,7 +6837,10 @@ window.RAMPS = [
 "officialPct": 8.1,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.563174,
+"exitLng": 127.192519
 },
 {
 "id": "SM-5-미사-외부E/V-#6",
@@ -6185,7 +6857,10 @@ window.RAMPS = [
 "officialPct": 4.77,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.563041,
+"exitLng": 127.193368
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#1",
@@ -6474,7 +7149,10 @@ window.RAMPS = [
 "officialPct": 9.13,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.52753,
+"exitLng": 127.135832
 },
 {
 "id": "SM-5-올림픽공원-외부E/V-#2",
@@ -6491,7 +7169,10 @@ window.RAMPS = [
 "officialPct": 5.29,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.516093,
+"exitLng": 127.131227
 },
 {
 "id": "SM-5-올림픽공원-외부E/V-#3",
@@ -6508,7 +7189,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.516172,
+"exitLng": 127.130716
 },
 {
 "id": "SM-5-방이-외부E/V-#1",
@@ -6525,7 +7209,10 @@ window.RAMPS = [
 "officialPct": 4.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.508818,
+"exitLng": 127.126355
 },
 {
 "id": "SM-5-방이-외부E/V-#3",
@@ -6542,7 +7229,10 @@ window.RAMPS = [
 "officialPct": 6.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.508445,
+"exitLng": 127.12573
 },
 {
 "id": "SM-5-오금-외부E/V-#5",
@@ -6559,7 +7249,10 @@ window.RAMPS = [
 "officialPct": 1.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.501706,
+"exitLng": 127.127655
 },
 {
 "id": "SM-5-오금-외부E/V-#7",
@@ -6576,7 +7269,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.502559,
+"exitLng": 127.127472
 },
 {
 "id": "SM-5-개롱-외부출입구-#1",
@@ -6593,7 +7289,10 @@ window.RAMPS = [
 "officialPct": 7.21,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.498497,
+"exitLng": 127.134555
 },
 {
 "id": "SM-5-개롱-외부E/V-#3",
@@ -6610,7 +7309,10 @@ window.RAMPS = [
 "officialPct": 8.89,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.497893,
+"exitLng": 127.134963
 },
 {
 "id": "SM-5-거여-외부E/V-#1",
@@ -6627,7 +7329,10 @@ window.RAMPS = [
 "officialPct": 6.36,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.493568,
+"exitLng": 127.143668
 },
 {
 "id": "SM-5-마천-외부출입구-#1",
@@ -6644,7 +7349,10 @@ window.RAMPS = [
 "officialPct": 6.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.49466,
+"exitLng": 127.152194
 },
 {
 "id": "SM-6-응암-외부출입구-#3",
@@ -6661,7 +7369,10 @@ window.RAMPS = [
 "officialPct": 7.51,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.59932,
+"exitLng": 126.915933
 },
 {
 "id": "SM-6-응암-외부E/V-#4",
@@ -6678,7 +7389,10 @@ window.RAMPS = [
 "officialPct": 3.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.598837,
+"exitLng": 126.915816
 },
 {
 "id": "SM-6-역촌-외부E/V-#4 (전면유효폭 2.7×1.5)",
@@ -6695,7 +7409,10 @@ window.RAMPS = [
 "officialPct": 8.94,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.605726,
+"exitLng": 126.922898
 },
 {
 "id": "SM-6-역촌-승강장-승강장E/V앞",
@@ -6729,7 +7446,10 @@ window.RAMPS = [
 "officialPct": 8.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.610853,
+"exitLng": 126.929052
 },
 {
 "id": "SM-6-불광-외부E/V-#8",
@@ -6746,7 +7466,10 @@ window.RAMPS = [
 "officialPct": 5.05,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.611212,
+"exitLng": 126.929478
 },
 {
 "id": "SM-6-독바위-외부출입구-#1",
@@ -6763,7 +7486,10 @@ window.RAMPS = [
 "officialPct": 6.61,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.618398,
+"exitLng": 126.932843
 },
 {
 "id": "SM-6-독바위-외부E/V-#1",
@@ -6780,7 +7506,10 @@ window.RAMPS = [
 "officialPct": 4.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.618398,
+"exitLng": 126.932843
 },
 {
 "id": "SM-6-연신내-외부E/V-#6",
@@ -6797,7 +7526,10 @@ window.RAMPS = [
 "officialPct": 8.99,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.619262,
+"exitLng": 126.920468
 },
 {
 "id": "SM-6-구산-외부출입구-#4",
@@ -6814,7 +7546,10 @@ window.RAMPS = [
 "officialPct": 10.59,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.611745,
+"exitLng": 126.917148
 },
 {
 "id": "SM-6-구산-외부E/V-#4",
@@ -6831,7 +7566,10 @@ window.RAMPS = [
 "officialPct": 5.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.611745,
+"exitLng": 126.917148
 },
 {
 "id": "SM-6-새절-외부출입구-#1",
@@ -6848,7 +7586,10 @@ window.RAMPS = [
 "officialPct": 10.99,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.591866,
+"exitLng": 126.91396
 },
 {
 "id": "SM-6-새절-외부E/V-#1 (전면유효폭 2.9×1.2)",
@@ -6865,7 +7606,10 @@ window.RAMPS = [
 "officialPct": 12.09,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.591866,
+"exitLng": 126.91396
 },
 {
 "id": "SM-6-증산-외부출입구-#2",
@@ -6882,7 +7626,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.58388,
+"exitLng": 126.909813
 },
 {
 "id": "SM-6-증산-외부E/V-#2",
@@ -6899,7 +7646,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.58388,
+"exitLng": 126.909813
 },
 {
 "id": "SM-6-디지털미디어시티-외부출입구-#3",
@@ -6916,7 +7666,10 @@ window.RAMPS = [
 "officialPct": 5.53,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.575544,
+"exitLng": 126.900245
 },
 {
 "id": "SM-6-디지털미디어시티-외부E/V-#4",
@@ -6933,7 +7686,10 @@ window.RAMPS = [
 "officialPct": 9.85,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.577485,
+"exitLng": 126.902236
 },
 {
 "id": "SM-6-디지털미디어시티-대합실-",
@@ -6967,7 +7723,10 @@ window.RAMPS = [
 "officialPct": 9.32,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.562663,
+"exitLng": 126.903363
 },
 {
 "id": "SM-6-마포구청-외부E/V-#2",
@@ -6984,7 +7743,10 @@ window.RAMPS = [
 "officialPct": 9.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.564273,
+"exitLng": 126.902879
 },
 {
 "id": "SM-6-마포구청-외부E/V-#8",
@@ -7001,7 +7763,10 @@ window.RAMPS = [
 "officialPct": 7.75,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.564429,
+"exitLng": 126.902291
 },
 {
 "id": "SM-6-망원-외부E/V-#2",
@@ -7018,7 +7783,10 @@ window.RAMPS = [
 "officialPct": 12.12,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.555942,
+"exitLng": 126.910103
 },
 {
 "id": "SM-6-망원-승강장-B2",
@@ -7052,7 +7820,10 @@ window.RAMPS = [
 "officialPct": 9.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.549043,
+"exitLng": 126.913995
 },
 {
 "id": "SM-6-상수-외부출입구-#4",
@@ -7069,7 +7840,10 @@ window.RAMPS = [
 "officialPct": 9.73,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.547613,
+"exitLng": 126.922818
 },
 {
 "id": "SM-6-상수-외부E/V-#3",
@@ -7086,7 +7860,10 @@ window.RAMPS = [
 "officialPct": 5.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.547632,
+"exitLng": 126.92313
 },
 {
 "id": "SM-6-상수-대합실-내부E/V",
@@ -7137,7 +7914,10 @@ window.RAMPS = [
 "officialPct": 11.64,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.547326,
+"exitLng": 126.933237
 },
 {
 "id": "SM-6-광흥창-외부E/V-#1",
@@ -7154,7 +7934,10 @@ window.RAMPS = [
 "officialPct": 11.51,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.547725,
+"exitLng": 126.931245
 },
 {
 "id": "SM-6-대흥-외부출입구-#2",
@@ -7171,7 +7954,10 @@ window.RAMPS = [
 "officialPct": 6.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.547815,
+"exitLng": 126.942288
 },
 {
 "id": "SM-6-공덕-승강장-B2 환승통로(상선)",
@@ -7256,7 +8042,10 @@ window.RAMPS = [
 "officialPct": 8.7,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.539478,
+"exitLng": 126.961304
 },
 {
 "id": "SM-6-효창공원앞-외부출입구-#2",
@@ -7273,7 +8062,10 @@ window.RAMPS = [
 "officialPct": 10.7,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.539319,
+"exitLng": 126.961594
 },
 {
 "id": "SM-6-효창공원앞-외부출입구-#3",
@@ -7290,7 +8082,10 @@ window.RAMPS = [
 "officialPct": 12.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.539069,
+"exitLng": 126.961624
 },
 {
 "id": "SM-6-효창공원앞-대합실-B2 E/V앞 (전면유효폭 2.2×2.1)",
@@ -7358,7 +8153,10 @@ window.RAMPS = [
 "officialPct": 5.5,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.535647,
+"exitLng": 126.973388
 },
 {
 "id": "SM-6-삼각지-외부E/V-#12",
@@ -7375,7 +8173,10 @@ window.RAMPS = [
 "officialPct": 6.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "12",
+"exitLat": 37.535395,
+"exitLng": 126.974837
 },
 {
 "id": "SM-6-녹사평-외부출입구-#4",
@@ -7392,7 +8193,10 @@ window.RAMPS = [
 "officialPct": 7.03,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.534689,
+"exitLng": 126.986131
 },
 {
 "id": "SM-6-녹사평-외부E/V-#1",
@@ -7409,7 +8213,10 @@ window.RAMPS = [
 "officialPct": 10.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.535273,
+"exitLng": 126.986382
 },
 {
 "id": "SM-6-이태원-외부E/V-#2",
@@ -7426,7 +8233,10 @@ window.RAMPS = [
 "officialPct": 6.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.534526,
+"exitLng": 126.994128
 },
 {
 "id": "SM-6-한강진-외부출입구-#3",
@@ -7443,7 +8253,10 @@ window.RAMPS = [
 "officialPct": 8.18,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.540215,
+"exitLng": 127.001925
 },
 {
 "id": "SM-6-한강진-외부E/V-#3",
@@ -7460,7 +8273,10 @@ window.RAMPS = [
 "officialPct": 10.27,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.540215,
+"exitLng": 127.001925
 },
 {
 "id": "SM-6-버티고개-외부출입구-#3",
@@ -7477,7 +8293,10 @@ window.RAMPS = [
 "officialPct": 4.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.547859,
+"exitLng": 127.007076
 },
 {
 "id": "SM-6-버티고개-외부E/V-#2",
@@ -7494,7 +8313,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.548296,
+"exitLng": 127.007398
 },
 {
 "id": "SM-6-버티고개-대합실-B2 E/V앞 (전면유효폭 2.9×2.5)",
@@ -7528,7 +8350,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.554335,
+"exitLng": 127.010552
 },
 {
 "id": "SM-6-청구-외부E/V-#1",
@@ -7545,7 +8370,10 @@ window.RAMPS = [
 "officialPct": 7.94,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.560471,
+"exitLng": 127.013637
 },
 {
 "id": "SM-6-청구-외부E/V-#3",
@@ -7562,7 +8390,10 @@ window.RAMPS = [
 "officialPct": 4.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.560108,
+"exitLng": 127.013861
 },
 {
 "id": "SM-6-신당-외부출입구-#9",
@@ -7579,7 +8410,10 @@ window.RAMPS = [
 "officialPct": 9.37,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "9",
+"exitLat": 37.565427,
+"exitLng": 127.01594
 },
 {
 "id": "SM-6-동묘앞-외부출입구-#5",
@@ -7596,7 +8430,10 @@ window.RAMPS = [
 "officialPct": 5.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.571663,
+"exitLng": 127.015797
 },
 {
 "id": "SM-6-창신-외부E/V-#3~4",
@@ -7613,7 +8450,10 @@ window.RAMPS = [
 "officialPct": 9.85,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.579946,
+"exitLng": 127.015395
 },
 {
 "id": "SM-6-보문-외부출입구-#3",
@@ -7630,7 +8470,10 @@ window.RAMPS = [
 "officialPct": 9.79,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.585591,
+"exitLng": 127.019317
 },
 {
 "id": "SM-6-보문-외부출입구-#8",
@@ -7647,7 +8490,10 @@ window.RAMPS = [
 "officialPct": 9.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.585066,
+"exitLng": 127.019107
 },
 {
 "id": "SM-6-안암-외부E/V-#1",
@@ -7664,7 +8510,10 @@ window.RAMPS = [
 "officialPct": 8.29,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.586381,
+"exitLng": 127.028763
 },
 {
 "id": "SM-6-고려대-외부E/V-#4",
@@ -7681,7 +8530,10 @@ window.RAMPS = [
 "officialPct": 8.95,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.589754,
+"exitLng": 127.036614
 },
 {
 "id": "SM-6-월곡-외부출입구-#5",
@@ -7698,7 +8550,10 @@ window.RAMPS = [
 "officialPct": 6.28,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.601879,
+"exitLng": 127.041692
 },
 {
 "id": "SM-6-월곡-외부E/V-#5",
@@ -7715,7 +8570,10 @@ window.RAMPS = [
 "officialPct": 11.92,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.601879,
+"exitLng": 127.041692
 },
 {
 "id": "SM-6-상월곡-외부E/V-#4",
@@ -7732,7 +8590,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.605554,
+"exitLng": 127.047381
 },
 {
 "id": "SM-6-돌곶이-외부E/V-#4",
@@ -7749,7 +8610,10 @@ window.RAMPS = [
 "officialPct": 5.91,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.611137,
+"exitLng": 127.057218
 },
 {
 "id": "SM-6-석계-외부E/V-#4",
@@ -7766,7 +8630,10 @@ window.RAMPS = [
 "officialPct": 9.68,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.614772,
+"exitLng": 127.066717
 },
 {
 "id": "SM-6-태릉입구-외부E/V-#8",
@@ -7783,7 +8650,10 @@ window.RAMPS = [
 "officialPct": 6.43,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.617389,
+"exitLng": 127.075318
 },
 {
 "id": "SM-6-화랑대-외부E/V-#1",
@@ -7800,7 +8670,10 @@ window.RAMPS = [
 "officialPct": 5.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.620038,
+"exitLng": 127.083941
 },
 {
 "id": "SM-6-화랑대-외부E/V-#7",
@@ -7817,7 +8690,10 @@ window.RAMPS = [
 "officialPct": 5.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.619672,
+"exitLng": 127.084801
 },
 {
 "id": "SM-6-봉화산-외부출입구-#4",
@@ -7834,7 +8710,10 @@ window.RAMPS = [
 "officialPct": 2.63,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.617346,
+"exitLng": 127.090538
 },
 {
 "id": "SM-6-봉화산-외부E/V-#2",
@@ -7851,7 +8730,10 @@ window.RAMPS = [
 "officialPct": 8.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.61682,
+"exitLng": 127.092914
 },
 {
 "id": "SM-6-봉화산-외부E/V-#4",
@@ -7868,7 +8750,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.617346,
+"exitLng": 127.090538
 },
 {
 "id": "SM-7-도봉산-외부출입구-#2",
@@ -7885,7 +8770,10 @@ window.RAMPS = [
 "officialPct": 8.04,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.689152,
+"exitLng": 127.046588
 },
 {
 "id": "SM-7-도봉산-외부출입구-#1-1",
@@ -7902,7 +8790,10 @@ window.RAMPS = [
 "officialPct": 5.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1-1",
+"exitLat": 37.690422,
+"exitLng": 127.046351
 },
 {
 "id": "SM-7-도봉산-대합실-1F",
@@ -7936,7 +8827,10 @@ window.RAMPS = [
 "officialPct": 7.14,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.677923,
+"exitLng": 127.055492
 },
 {
 "id": "SM-7-수락산-외부E/V-#1",
@@ -7953,7 +8847,10 @@ window.RAMPS = [
 "officialPct": 13.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.678803,
+"exitLng": 127.055529
 },
 {
 "id": "SM-7-마들-외부E/V-#2",
@@ -7970,7 +8867,10 @@ window.RAMPS = [
 "officialPct": 14.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.665795,
+"exitLng": 127.057675
 },
 {
 "id": "SM-7-마들-외부E/V-#5",
@@ -7987,7 +8887,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.664251,
+"exitLng": 127.057743
 },
 {
 "id": "SM-7-마들-외부E/V-#3",
@@ -8004,7 +8907,10 @@ window.RAMPS = [
 "officialPct": 1.43,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.664877,
+"exitLng": 127.057905
 },
 {
 "id": "SM-7-마들-외부E/V-#4",
@@ -8021,7 +8927,10 @@ window.RAMPS = [
 "officialPct": 2.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.66429,
+"exitLng": 127.058099
 },
 {
 "id": "SM-7-노원-외부E/V-#3",
@@ -8038,7 +8947,10 @@ window.RAMPS = [
 "officialPct": 6.9,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.655118,
+"exitLng": 127.060551
 },
 {
 "id": "SM-7-노원-외부E/V-#6",
@@ -8055,7 +8967,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.653778,
+"exitLng": 127.06054
 },
 {
 "id": "SM-7-노원-대합실-B1",
@@ -8092,7 +9007,10 @@ window.RAMPS = [
 "officialPct": 6.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.653848,
+"exitLng": 127.060852
 },
 {
 "id": "SM-7-중계-외부출입구-#2",
@@ -8109,7 +9027,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.645597,
+"exitLng": 127.064565
 },
 {
 "id": "SM-7-중계-외부출입구-#5",
@@ -8126,7 +9047,10 @@ window.RAMPS = [
 "officialPct": 11.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.645282,
+"exitLng": 127.063397
 },
 {
 "id": "SM-7-중계-외부E/V-#3",
@@ -8143,7 +9067,10 @@ window.RAMPS = [
 "officialPct": 1.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.644101,
+"exitLng": 127.064685
 },
 {
 "id": "SM-7-중계-외부E/V-#5",
@@ -8160,7 +9087,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.645282,
+"exitLng": 127.063397
 },
 {
 "id": "SM-7-중계-대합실-B1",
@@ -8197,7 +9127,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.637351,
+"exitLng": 127.067269
 },
 {
 "id": "SM-7-하계-외부E/V-#1",
@@ -8214,7 +9147,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.637421,
+"exitLng": 127.067703
 },
 {
 "id": "SM-7-하계-외부E/V-#6",
@@ -8231,7 +9167,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.637351,
+"exitLng": 127.067269
 },
 {
 "id": "SM-7-하계-외부E/V-#4",
@@ -8248,7 +9187,10 @@ window.RAMPS = [
 "officialPct": 7.86,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.635425,
+"exitLng": 127.067719
 },
 {
 "id": "SM-7-하계-외부E/V-#3",
@@ -8265,7 +9207,10 @@ window.RAMPS = [
 "officialPct": 12.9,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.636042,
+"exitLng": 127.068753
 },
 {
 "id": "SM-7-공릉-외부E/V-#2",
@@ -8282,7 +9227,10 @@ window.RAMPS = [
 "officialPct": 5.56,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.625376,
+"exitLng": 127.073281
 },
 {
 "id": "SM-7-공릉-대합실-B1",
@@ -8316,7 +9264,10 @@ window.RAMPS = [
 "officialPct": 8.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.618392,
+"exitLng": 127.075214
 },
 {
 "id": "SM-7-태릉입구-대합실-B1",
@@ -8350,7 +9301,10 @@ window.RAMPS = [
 "officialPct": 25.83,
 "officialSegments": null,
 "officialCheck": "수치 확인 필요",
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.611157,
+"exitLng": 127.077841
 },
 {
 "id": "SM-7-중화-외부E/V-#3",
@@ -8367,7 +9321,10 @@ window.RAMPS = [
 "officialPct": 14.79,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.60171,
+"exitLng": 127.079332
 },
 {
 "id": "SM-7-상봉-외부E/V-#2",
@@ -8384,7 +9341,10 @@ window.RAMPS = [
 "officialPct": 10.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.596317,
+"exitLng": 127.085966
 },
 {
 "id": "SM-7-면목-외부E/V-#3",
@@ -8401,7 +9361,10 @@ window.RAMPS = [
 "officialPct": 9.38,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.588634,
+"exitLng": 127.087309
 },
 {
 "id": "SM-7-사가정-외부출입구-#1",
@@ -8418,7 +9381,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.581607,
+"exitLng": 127.088497
 },
 {
 "id": "SM-7-사가정-외부E/V-#3",
@@ -8435,7 +9401,10 @@ window.RAMPS = [
 "officialPct": 5.26,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.580626,
+"exitLng": 127.08804
 },
 {
 "id": "SM-7-사가정-대합실-B1",
@@ -8469,7 +9438,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.574243,
+"exitLng": 127.086865
 },
 {
 "id": "SM-7-용마산-외부E/V-#1(2F)",
@@ -8486,7 +9458,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.574243,
+"exitLng": 127.086865
 },
 {
 "id": "SM-7-중곡-외부E/V-#1",
@@ -8503,7 +9478,10 @@ window.RAMPS = [
 "officialPct": 3.49,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.566126,
+"exitLng": 127.084565
 },
 {
 "id": "SM-7-군자-외부E/V-#7",
@@ -8520,7 +9498,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.556852,
+"exitLng": 127.079158
 },
 {
 "id": "SM-7-어린이대공원-외부출입구-#5",
@@ -8537,7 +9518,10 @@ window.RAMPS = [
 "officialPct": 15.34,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.547792,
+"exitLng": 127.074323
 },
 {
 "id": "SM-7-어린이대공원-외부E/V-#1",
@@ -8554,7 +9538,10 @@ window.RAMPS = [
 "officialPct": 6.45,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.548943,
+"exitLng": 127.075407
 },
 {
 "id": "SM-7-뚝섬유원지-외부E/V-#1",
@@ -8571,7 +9558,10 @@ window.RAMPS = [
 "officialPct": 8.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.531934,
+"exitLng": 127.067115
 },
 {
 "id": "SM-7-뚝섬유원지-대합실-2F(화장실)",
@@ -8605,7 +9595,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.519114,
+"exitLng": 127.049932
 },
 {
 "id": "SM-7-청담-외부출입구-#13",
@@ -8622,7 +9615,10 @@ window.RAMPS = [
 "officialPct": 11.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "13",
+"exitLat": 37.520345,
+"exitLng": 127.056575
 },
 {
 "id": "SM-7-청담-외부출입구-#14",
@@ -8656,7 +9652,10 @@ window.RAMPS = [
 "officialPct": 8.97,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.518951,
+"exitLng": 127.051635
 },
 {
 "id": "SM-7-청담-외부E/V-#10",
@@ -8673,7 +9672,10 @@ window.RAMPS = [
 "officialPct": 11.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.519195,
+"exitLng": 127.051558
 },
 {
 "id": "SM-7-강남구청-외부출입구-#2",
@@ -8690,7 +9692,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.516864,
+"exitLng": 127.04072
 },
 {
 "id": "SM-7-학동-외부출입구-#2",
@@ -8707,7 +9712,10 @@ window.RAMPS = [
 "officialPct": 12.44,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.514294,
+"exitLng": 127.032403
 },
 {
 "id": "SM-7-학동-외부E/V-#3",
@@ -8724,7 +9732,10 @@ window.RAMPS = [
 "officialPct": 10.68,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.51368,
+"exitLng": 127.031022
 },
 {
 "id": "SM-7-논현-외부출입구-#6(기존 #4출구)",
@@ -8741,7 +9752,10 @@ window.RAMPS = [
 "officialPct": 9.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.510858,
+"exitLng": 127.021081
 },
 {
 "id": "SM-7-논현-외부E/V-#10(기존 #8출구)",
@@ -8758,7 +9772,10 @@ window.RAMPS = [
 "officialPct": 6.55,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.511291,
+"exitLng": 127.021455
 },
 {
 "id": "SM-7-반포-외부E/V-#1",
@@ -8775,7 +9792,10 @@ window.RAMPS = [
 "officialPct": 12.8,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.508111,
+"exitLng": 127.012107
 },
 {
 "id": "SM-7-반포-외부E/V-#6",
@@ -8792,7 +9812,10 @@ window.RAMPS = [
 "officialPct": 5.29,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.508622,
+"exitLng": 127.011564
 },
 {
 "id": "SM-7-반포-대합실-B1",
@@ -8826,7 +9849,10 @@ window.RAMPS = [
 "officialPct": 10.26,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.487728,
+"exitLng": 126.994228
 },
 {
 "id": "SM-7-내방-외부출입구-#3",
@@ -8843,7 +9869,10 @@ window.RAMPS = [
 "officialPct": 14.59,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.48722,
+"exitLng": 126.993809
 },
 {
 "id": "SM-7-내방-외부출입구-#8",
@@ -8860,7 +9889,10 @@ window.RAMPS = [
 "officialPct": 6.93,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.487943,
+"exitLng": 126.993971
 },
 {
 "id": "SM-7-내방-외부E/V-#3",
@@ -8880,7 +9912,10 @@ window.RAMPS = [
 5.68
 ],
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.48722,
+"exitLng": 126.993809
 },
 {
 "id": "SM-7-내방-외부E/V-#4",
@@ -8897,7 +9932,10 @@ window.RAMPS = [
 "officialPct": null,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.487417,
+"exitLng": 126.993259
 },
 {
 "id": "SM-7-내방-외부E/V-#5",
@@ -8914,7 +9952,10 @@ window.RAMPS = [
 "officialPct": 8.94,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.487658,
+"exitLng": 126.993054
 },
 {
 "id": "SM-7-이수-외부출입구-#4",
@@ -8931,7 +9972,10 @@ window.RAMPS = [
 "officialPct": 7.42,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.485787,
+"exitLng": 126.982444
 },
 {
 "id": "SM-7-이수-외부출입구-#5",
@@ -8948,7 +9992,10 @@ window.RAMPS = [
 "officialPct": 9.4,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.485255,
+"exitLng": 126.982555
 },
 {
 "id": "SM-7-이수-외부출입구-#8",
@@ -8965,7 +10012,10 @@ window.RAMPS = [
 "officialPct": 10.97,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "8",
+"exitLat": 37.485022,
+"exitLng": 126.981727
 },
 {
 "id": "SM-7-이수-외부출입구-#11",
@@ -8982,7 +10032,10 @@ window.RAMPS = [
 "officialPct": 8.75,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "11",
+"exitLat": 37.485531,
+"exitLng": 126.98173
 },
 {
 "id": "SM-7-이수-외부E/V-#10",
@@ -8999,7 +10052,10 @@ window.RAMPS = [
 "officialPct": 13.33,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.484977,
+"exitLng": 126.980376
 },
 {
 "id": "SM-7-이수-대합실-B1",
@@ -9036,7 +10092,10 @@ window.RAMPS = [
 "officialPct": 2.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.484508,
+"exitLng": 126.971284
 },
 {
 "id": "SM-7-남성-외부E/V-#3",
@@ -9053,7 +10112,10 @@ window.RAMPS = [
 "officialPct": 4.71,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.484777,
+"exitLng": 126.971176
 },
 {
 "id": "SM-7-숭실대입구-외부E/V-#2",
@@ -9070,7 +10132,10 @@ window.RAMPS = [
 "officialPct": 13.18,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.495653,
+"exitLng": 126.953948
 },
 {
 "id": "SM-7-숭실대입구-외부E/V-#3",
@@ -9087,7 +10152,10 @@ window.RAMPS = [
 "officialPct": 8.0,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.495959,
+"exitLng": 126.954119
 },
 {
 "id": "SM-7-상도-외부출입구-#2",
@@ -9104,7 +10172,10 @@ window.RAMPS = [
 "officialPct": 5.68,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.503267,
+"exitLng": 126.947444
 },
 {
 "id": "SM-7-상도-외부출입구-#3",
@@ -9121,7 +10192,10 @@ window.RAMPS = [
 "officialPct": 11.48,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.503441,
+"exitLng": 126.947814
 },
 {
 "id": "SM-7-상도-외부출입구-#4",
@@ -9138,7 +10212,10 @@ window.RAMPS = [
 "officialPct": 10.91,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.503582,
+"exitLng": 126.948174
 },
 {
 "id": "SM-7-상도-외부E/V-#5",
@@ -9155,7 +10232,10 @@ window.RAMPS = [
 "officialPct": 14.37,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.503019,
+"exitLng": 126.948128
 },
 {
 "id": "SM-7-장승배기-외부출입구-#2",
@@ -9172,7 +10252,10 @@ window.RAMPS = [
 "officialPct": 9.9,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.50447,
+"exitLng": 126.939007
 },
 {
 "id": "SM-7-장승배기-외부출입구-#5",
@@ -9189,7 +10272,10 @@ window.RAMPS = [
 "officialPct": 11.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.505504,
+"exitLng": 126.939347
 },
 {
 "id": "SM-7-장승배기-외부E/V-#2",
@@ -9206,7 +10292,10 @@ window.RAMPS = [
 "officialPct": 11.93,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.50447,
+"exitLng": 126.939007
 },
 {
 "id": "SM-7-장승배기-대합실-B1 #1,2출구하부",
@@ -9240,7 +10329,10 @@ window.RAMPS = [
 "officialPct": 11.88,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.499805,
+"exitLng": 126.929212
 },
 {
 "id": "SM-7-신대방삼거리-외부E/V-#2",
@@ -9257,7 +10349,10 @@ window.RAMPS = [
 "officialPct": 15.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.499592,
+"exitLng": 126.928414
 },
 {
 "id": "SM-7-보라매-외부출입구-#7",
@@ -9274,7 +10369,10 @@ window.RAMPS = [
 "officialPct": 11.76,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "7",
+"exitLat": 37.500287,
+"exitLng": 126.920571
 },
 {
 "id": "SM-7-보라매-외부E/V-#6",
@@ -9291,7 +10389,10 @@ window.RAMPS = [
 "officialPct": 9.6,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.500238,
+"exitLng": 126.920286
 },
 {
 "id": "SM-7-신풍-외부E/V-#4",
@@ -9308,7 +10409,10 @@ window.RAMPS = [
 "officialPct": 7.28,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.500211,
+"exitLng": 126.90858
 },
 {
 "id": "SM-7-신풍-외부E/V-#5",
@@ -9325,7 +10429,10 @@ window.RAMPS = [
 "officialPct": 8.24,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "5",
+"exitLat": 37.500196,
+"exitLng": 126.909342
 },
 {
 "id": "SM-7-대림-외부E/V-#10",
@@ -9342,7 +10449,10 @@ window.RAMPS = [
 "officialPct": 14.06,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "10",
+"exitLat": 37.493535,
+"exitLng": 126.897655
 },
 {
 "id": "SM-7-남구로-외부출입구-#1",
@@ -9359,7 +10469,10 @@ window.RAMPS = [
 "officialPct": 11.11,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.487477,
+"exitLng": 126.888628
 },
 {
 "id": "SM-7-남구로-외부출입구-#4",
@@ -9376,7 +10489,10 @@ window.RAMPS = [
 "officialPct": 7.87,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.48502,
+"exitLng": 126.885959
 },
 {
 "id": "SM-7-가산디지털단지-외부E/V-#6",
@@ -9393,7 +10509,10 @@ window.RAMPS = [
 "officialPct": 5.52,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.480268,
+"exitLng": 126.88365
 },
 {
 "id": "SM-7-철산-외부E/V-#1",
@@ -9410,7 +10529,10 @@ window.RAMPS = [
 "officialPct": 6.76,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.476106,
+"exitLng": 126.868624
 },
 {
 "id": "SM-7-철산-외부출입구-#4(경사로 추가)",
@@ -9427,7 +10549,10 @@ window.RAMPS = [
 "officialPct": 3.64,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.476394,
+"exitLng": 126.868411
 },
 {
 "id": "SM-7-광명사거리-외부E/V-#2",
@@ -9444,7 +10569,10 @@ window.RAMPS = [
 "officialPct": 5.85,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.479241,
+"exitLng": 126.854788
 },
 {
 "id": "SM-7-천왕-외부출입구-#2,#3(위치수정)",
@@ -9461,7 +10589,10 @@ window.RAMPS = [
 "officialPct": 6.92,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.486429,
+"exitLng": 126.838387
 },
 {
 "id": "SM-7-온수-외부출입구-#4",
@@ -9478,7 +10609,10 @@ window.RAMPS = [
 "officialPct": 8.25,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.491934,
+"exitLng": 126.82298
 },
 {
 "id": "SM-7-온수-외부출입구-#6",
@@ -9495,7 +10629,10 @@ window.RAMPS = [
 "officialPct": 12.35,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "6",
+"exitLat": 37.492466,
+"exitLng": 126.82335
 },
 {
 "id": "SM-7-온수-외부E/V-#2",
@@ -9512,7 +10649,10 @@ window.RAMPS = [
 "officialPct": 6.02,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.492003,
+"exitLng": 126.824315
 },
 {
 "id": "SM-8-암사-외부출입구-#2",
@@ -9529,7 +10669,10 @@ window.RAMPS = [
 "officialPct": 25.1,
 "officialSegments": null,
 "officialCheck": "수치 확인 필요",
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.549868,
+"exitLng": 127.127538
 },
 {
 "id": "SM-8-암사-외부E/V-#3",
@@ -9546,7 +10689,10 @@ window.RAMPS = [
 "officialPct": 5.72,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.549918,
+"exitLng": 127.127327
 },
 {
 "id": "SM-8-강동구청-외부출입구-#1",
@@ -9563,7 +10709,10 @@ window.RAMPS = [
 "officialPct": 16.12,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.530987,
+"exitLng": 127.120856
 },
 {
 "id": "SM-8-강동구청-외부E/V-#4",
@@ -9580,7 +10729,10 @@ window.RAMPS = [
 "officialPct": 8.77,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.530449,
+"exitLng": 127.120433
 },
 {
 "id": "SM-8-몽촌토성-외부출입구-#1",
@@ -9597,7 +10749,10 @@ window.RAMPS = [
 "officialPct": 14.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.517706,
+"exitLng": 127.113286
 },
 {
 "id": "SM-8-몽촌토성-외부E/V-#4",
@@ -9614,7 +10769,10 @@ window.RAMPS = [
 "officialPct": 6.39,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.517585,
+"exitLng": 127.112233
 },
 {
 "id": "SM-8-몽촌토성-대합실-B1",
@@ -9651,7 +10809,10 @@ window.RAMPS = [
 "officialPct": 5.17,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "9",
+"exitLat": 37.514794,
+"exitLng": 127.104306
 },
 {
 "id": "SM-8-석촌-외부E/V-#1",
@@ -9668,7 +10829,10 @@ window.RAMPS = [
 "officialPct": 11.9,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.505646,
+"exitLng": 127.107193
 },
 {
 "id": "SM-8-석촌-대합실-B1",
@@ -9702,7 +10866,10 @@ window.RAMPS = [
 "officialPct": 4.19,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.499794,
+"exitLng": 127.112509
 },
 {
 "id": "SM-8-송파-외부E/V-#3~4",
@@ -9719,7 +10886,10 @@ window.RAMPS = [
 "officialPct": 7.22,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.499105,
+"exitLng": 127.112426
 },
 {
 "id": "SM-8-가락시장-외부출입구-#3",
@@ -9736,7 +10906,10 @@ window.RAMPS = [
 "officialPct": 8.62,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.493086,
+"exitLng": 127.118694
 },
 {
 "id": "SM-8-문정-외부E/V-#2",
@@ -9753,7 +10926,10 @@ window.RAMPS = [
 "officialPct": 5.28,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "2",
+"exitLat": 37.486237,
+"exitLng": 127.122619
 },
 {
 "id": "SM-8-장지-외부E/V-#1",
@@ -9770,7 +10946,10 @@ window.RAMPS = [
 "officialPct": 2.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.478764,
+"exitLng": 127.126419
 },
 {
 "id": "SM-8-장지-외부E/V-#3",
@@ -9787,7 +10966,10 @@ window.RAMPS = [
 "officialPct": 9.78,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.478332,
+"exitLng": 127.126066
 },
 {
 "id": "SM-8-복정-외부출입구-#4",
@@ -9804,7 +10986,10 @@ window.RAMPS = [
 "officialPct": 9.04,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.471443,
+"exitLng": 127.126482
 },
 {
 "id": "SM-8-산성-외부E/V-#3",
@@ -9821,7 +11006,10 @@ window.RAMPS = [
 "officialPct": 5.76,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.455566,
+"exitLng": 127.149738
 },
 {
 "id": "SM-8-남한산성입구-외부출입구-#4",
@@ -9838,7 +11026,10 @@ window.RAMPS = [
 "officialPct": 9.81,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "4",
+"exitLat": 37.452347,
+"exitLng": 127.159978
 },
 {
 "id": "SM-8-남한산성입구-대합실-B1(출구통로)",
@@ -9872,7 +11063,10 @@ window.RAMPS = [
 "officialPct": 6.23,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "3",
+"exitLat": 37.45188,
+"exitLng": 127.159684
 },
 {
 "id": "SM-8-단대오거리-외부출입구-#1",
@@ -9889,7 +11083,10 @@ window.RAMPS = [
 "officialPct": 13.08,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "1",
+"exitLat": 37.445414,
+"exitLng": 127.157422
 },
 {
 "id": "SM-8-모란-외부출입구-#12",
@@ -9906,7 +11103,10 @@ window.RAMPS = [
 "officialPct": 8.06,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "12",
+"exitLat": 37.433428,
+"exitLng": 127.129517
 },
 {
 "id": "SM-8-모란-외부E/V-#11",
@@ -9923,7 +11123,10 @@ window.RAMPS = [
 "officialPct": 11.67,
 "officialSegments": null,
 "officialCheck": null,
-"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)",
+"exitRef": "11",
+"exitLat": 37.434008,
+"exitLng": 127.129636
 },
 {
 "id": "SM-2-당산-외부E/V-#3",
@@ -9936,7 +11139,10 @@ window.RAMPS = [
 "stationKey": "2호선|당산",
 "designSlope": null,
 "source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
-"officialStatus": "notlisted"
+"officialStatus": "notlisted",
+"exitRef": "3",
+"exitLat": 37.535429,
+"exitLng": 126.902845
 },
 {
 "id": "SM-3-독립문-외부출입구-#3",
@@ -9949,7 +11155,10 @@ window.RAMPS = [
 "stationKey": "3호선|독립문",
 "designSlope": null,
 "source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
-"officialStatus": "notlisted"
+"officialStatus": "notlisted",
+"exitRef": "3",
+"exitLat": 37.573792,
+"exitLng": 126.958918
 },
 {
 "id": "SM-4-동대문-대합실-환승통로",
