@@ -1,6 +1,23 @@
 // 자동 생성 파일: scripts/build_ramps.py 로 다시 만든다. 직접 수정하지 말 것.
 window.RAMPS = [
 {
+"id": "SM-1-서울-외부출입구-#3",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "서울",
+"kind": "외부출입구",
+"location": "#3",
+"desc": "3번 출구 입구의 경사로 (지상)",
+"stationKey": "1호선|서울",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
 "id": "SM-1-서울-외부출입구-#4",
 "operator": "서울교통공사",
 "line": "1호선",
@@ -10,9 +27,11 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -25,10 +44,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 7.78,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
+},
+{
+"id": "SM-1-서울-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "서울",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "1호선|서울",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-서울-외부E/V-#4",
@@ -40,9 +78,11 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 7.69,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -55,10 +95,46 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 4.84,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
+},
+{
+"id": "SM-1-시청-외부출입구-#1",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "시청",
+"kind": "외부출입구",
+"location": "#1",
+"desc": "1번 출구 입구의 경사로 (지상)",
+"stationKey": "1호선|시청",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.57,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-시청-외부출입구-#5",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "시청",
+"kind": "외부출입구",
+"location": "#5",
+"desc": "5번 출구 입구의 경사로 (지상)",
+"stationKey": "1호선|시청",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-시청-외부출입구-#6",
@@ -70,9 +146,11 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "1호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -85,10 +163,63 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
+},
+{
+"id": "SM-1-시청-대합실-#2,3번 출구 앞",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "시청",
+"kind": "대합실",
+"location": "#2,3번 출구 앞",
+"desc": "대합실, #2,3번 출구 앞 부근 경사로",
+"stationKey": "1호선|시청",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-시청-대합실-#4,5번 출구 앞",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "시청",
+"kind": "대합실",
+"location": "#4,5번 출구 앞",
+"desc": "대합실, #4,5번 출구 앞 부근 경사로",
+"stationKey": "1호선|시청",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-시청-대합실-#6,7번 출구 앞",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "시청",
+"kind": "대합실",
+"location": "#6,7번 출구 앞",
+"desc": "대합실, #6,7번 출구 앞 부근 경사로",
+"stationKey": "1호선|시청",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.88,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-종각-외부E/V-#3",
@@ -100,7 +231,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|종각",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.3,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-종각-대합실-화장실",
@@ -112,7 +248,46 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|종각",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종각-대합실-지하상가 연결통로",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종각",
+"kind": "대합실",
+"location": "지하상가 연결통로",
+"desc": "대합실, 지하상가 연결통로 부근 경사로",
+"stationKey": "1호선|종각",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.72,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종각-외부E/V-#1",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종각",
+"kind": "외부E/V",
+"location": "#1",
+"desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "1호선|종각",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.87,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-종로3가-외부출입구-#15",
@@ -124,24 +299,11 @@ window.RAMPS = [
 "desc": "15번 출구 입구의 경사로 (지상)",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
-"officialSource": "서울교통공사 정보공개 (2026-12)"
-},
-{
-"id": "SM-1-종로3가-대합실-연결통로",
-"operator": "서울교통공사",
-"line": "1호선",
-"station": "종로3가",
-"kind": "대합실",
-"location": "연결통로",
-"desc": "대합실, 연결통로 부근 경사로",
-"stationKey": "1호선|종로3가",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
-"officialStatus": "ok",
-"officialPct": 6.27,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -154,9 +316,11 @@ window.RAMPS = [
 "desc": "대합실, F내부계단 부근 경사로",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 6.02,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -169,9 +333,150 @@ window.RAMPS = [
 "desc": "승강장, 연결통로 부근 경사로",
 "stationKey": "1호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 정보공개 (2026-12)"
+},
+{
+"id": "SM-1-종로3가-외부E/V-#13",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "외부E/V",
+"location": "#13",
+"desc": "13번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.66,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-내부계단-F내부계단",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "내부계단",
+"location": "F내부계단",
+"desc": "내부계단 F내부계단",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.02,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-승강장(하선)-25-4기둥",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "승강장(하선)",
+"location": "25-4기둥",
+"desc": "승강장(하선) 25-4기둥",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-승강장(하선)-24-4기둥",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "승강장(하선)",
+"location": "24-4기둥",
+"desc": "승강장(하선) 24-4기둥",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-승강장(하선)-23-4기둥",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "승강장(하선)",
+"location": "23-4기둥",
+"desc": "승강장(하선) 23-4기둥",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-승강장(하선)-22-4기둥",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "승강장(하선)",
+"location": "22-4기둥",
+"desc": "승강장(하선) 22-4기둥",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-승강장(하선)-21-4기둥",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "승강장(하선)",
+"location": "21-4기둥",
+"desc": "승강장(하선) 21-4기둥",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.78,
+"officialSegments": [
+4.78,
+4.78
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로3가-대합실-연결통로",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로3가",
+"kind": "대합실",
+"location": "연결통로",
+"desc": "대합실, 연결통로 부근 경사로",
+"stationKey": "1호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.27,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -184,19 +489,63 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|종로5가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.41,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-1-종로5가-대합실-화장실",
+"id": "SM-1-종로5가-대합실-남자화장실",
 "operator": "서울교통공사",
 "line": "1호선",
 "station": "종로5가",
 "kind": "대합실",
-"location": "화장실",
-"desc": "대합실, 화장실 부근 경사로",
+"location": "남자화장실",
+"desc": "대합실, 남자화장실 부근 경사로",
 "stationKey": "1호선|종로5가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로5가-대합실-여자화장실",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로5가",
+"kind": "대합실",
+"location": "여자화장실",
+"desc": "대합실, 여자화장실 부근 경사로",
+"stationKey": "1호선|종로5가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-종로5가-대합실-상가 연결통로",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "종로5가",
+"kind": "대합실",
+"location": "상가 연결통로",
+"desc": "대합실, 상가 연결통로 부근 경사로",
+"stationKey": "1호선|종로5가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.41,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-동대문-외부E/V-#6",
@@ -208,9 +557,11 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -223,9 +574,11 @@ window.RAMPS = [
 "desc": "대합실, 연결통로 부근 경사로",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 8.0,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -238,9 +591,11 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "none",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -253,9 +608,11 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "1호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 7.41,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -268,7 +625,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|동묘앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-동묘앞-외부E/V-#3",
@@ -280,7 +642,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|동묘앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-신설동-외부E/V-#1",
@@ -292,9 +659,11 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "outside",
 "officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -307,9 +676,11 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 12.15,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -322,9 +693,11 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 12.15,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -337,10 +710,46 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 7.04,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
+},
+{
+"id": "SM-1-신설동-외부E/V-#5",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "신설동",
+"kind": "외부E/V",
+"location": "#5",
+"desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "1호선|신설동",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.04,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-신설동-외부출입구-#6",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "신설동",
+"kind": "외부출입구",
+"location": "#6",
+"desc": "6번 출구 입구의 경사로 (지상)",
+"stationKey": "1호선|신설동",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-신설동-대합실-화장실",
@@ -352,9 +761,11 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "1호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"source": "서울교통공사 경사로 세부현황",
 "officialStatus": "ok",
 "officialPct": 6.5,
+"officialSegments": null,
+"officialCheck": null,
 "officialSource": "서울교통공사 정보공개 (2026-12)"
 },
 {
@@ -367,7 +778,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|제기동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.51,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-청량리-외부E/V-#2",
@@ -379,7 +795,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "1호선|청량리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-1-청량리-외부E/V-#6",
+"operator": "서울교통공사",
+"line": "1호선",
+"station": "청량리",
+"kind": "외부E/V",
+"location": "#6",
+"desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "1호선|청량리",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.77,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-1-청량리-내부E/V-내부E/V",
@@ -391,7 +829,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "1호선|청량리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.09,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-시청-외부E/V-#9",
@@ -403,31 +846,49 @@ window.RAMPS = [
 "desc": "9번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-시청-대합실-환승통로",
+"id": "SM-2-시청-대합실-지하 2층 상선 환승통로",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "시청",
 "kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
+"location": "지하 2층 상선 환승통로",
+"desc": "대합실, 지하 2층 상선 환승통로 부근 경사로",
 "stationKey": "2호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.5,
+"officialSegments": [
+12.5,
+9.35
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-시청-대합실-환승통로-2",
+"id": "SM-2-시청-대합실-지하 2층 하선 E/S 환승통로",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "시청",
 "kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
+"location": "지하 2층 하선 E/S 환승통로",
+"desc": "대합실, 지하 2층 하선 E/S 환승통로 부근 경사로",
 "stationKey": "2호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.59,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-시청-대합실-화장실",
@@ -439,7 +900,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로입구-외부출입구-#2",
@@ -451,7 +917,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|을지로입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로입구-외부출입구-#5",
@@ -463,7 +934,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|을지로입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 0.66,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로입구-외부E/V-#1",
@@ -475,7 +951,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|을지로입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로3가-외부출입구-#2",
@@ -487,7 +968,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|을지로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.01,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로3가-외부출입구-#11",
@@ -499,31 +985,46 @@ window.RAMPS = [
 "desc": "11번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|을지로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.83,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-을지로3가-대합실-환승통로",
+"id": "SM-2-을지로3가-대합실-환승통로(내선)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "을지로3가",
 "kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
+"location": "환승통로(내선)",
+"desc": "대합실, 환승통로(내선) 부근 경사로",
 "stationKey": "2호선|을지로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-을지로3가-대합실-환승통로-2",
+"id": "SM-2-을지로3가-대합실-환승통로(외선)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "을지로3가",
 "kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
+"location": "환승통로(외선)",
+"desc": "대합실, 환승통로(외선) 부근 경사로",
 "stationKey": "2호선|을지로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로4가-외부출입구-#1",
@@ -535,7 +1036,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|을지로4가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 15.87,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로4가-외부출입구-#10",
@@ -547,7 +1053,12 @@ window.RAMPS = [
 "desc": "10번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|을지로4가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-을지로4가-외부E/V-#7",
@@ -559,7 +1070,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|을지로4가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.06,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-동대문역사문화공원-외부E/V-#1",
@@ -571,7 +1087,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|동대문역사문화공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-동대문역사문화공원-대합실-#1",
@@ -583,7 +1104,12 @@ window.RAMPS = [
 "desc": "대합실, 1번 출구 방향 통로의 경사로",
 "stationKey": "2호선|동대문역사문화공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-동대문역사문화공원-대합실-별관연결",
@@ -595,7 +1121,12 @@ window.RAMPS = [
 "desc": "대합실, 별관연결 부근 경사로",
 "stationKey": "2호선|동대문역사문화공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "outside",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신당-외부출입구-#1",
@@ -607,7 +1138,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|신당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신당-외부출입구-#4",
@@ -619,7 +1155,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|신당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신당-외부E/V-#2",
@@ -631,7 +1172,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|신당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신당-대합실-환승통로",
@@ -643,19 +1189,15 @@ window.RAMPS = [
 "desc": "대합실, 환승통로 부근 경사로",
 "stationKey": "2호선|신당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-2-신당-대합실-환승통로-2",
-"operator": "서울교통공사",
-"line": "2호선",
-"station": "신당",
-"kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
-"stationKey": "2호선|신당",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.17,
+"officialSegments": [
+7.17,
+3.78
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-상왕십리-외부E/V-#2",
@@ -667,7 +1209,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|상왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-상왕십리-대합실-화장실",
@@ -679,7 +1226,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|상왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-왕십리-대합실-화장실",
@@ -691,7 +1243,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.14,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-왕십리-대합실-#6",
@@ -703,7 +1260,12 @@ window.RAMPS = [
 "desc": "대합실, 6번 출구 방향 통로의 경사로",
 "stationKey": "2호선|왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.17,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-왕십리-대합실-43번 기둥",
@@ -715,7 +1277,12 @@ window.RAMPS = [
 "desc": "대합실, 43번 기둥 부근 경사로",
 "stationKey": "2호선|왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.64,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-한양대-외부E/V-#4",
@@ -727,31 +1294,49 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|한양대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.47,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-한양대-대합실-주민통로",
+"id": "SM-2-한양대-대합실-주민통로(왕십리측)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "한양대",
 "kind": "대합실",
-"location": "주민통로",
-"desc": "대합실, 주민통로 부근 경사로",
+"location": "주민통로(왕십리측)",
+"desc": "대합실, 주민통로(왕십리측) 부근 경사로",
 "stationKey": "2호선|한양대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.33,
+"officialSegments": [
+9.33,
+6.25
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-한양대-대합실-주민통로-2",
+"id": "SM-2-한양대-대합실-주민통로(뚝섬측)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "한양대",
 "kind": "대합실",
-"location": "주민통로",
-"desc": "대합실, 주민통로 부근 경사로",
+"location": "주민통로(뚝섬측)",
+"desc": "대합실, 주민통로(뚝섬측) 부근 경사로",
 "stationKey": "2호선|한양대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-한양대-내부E/V-내부E/V",
@@ -763,7 +1348,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|한양대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.84,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-뚝섬-외부E/V-#3",
@@ -775,7 +1365,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|뚝섬",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-뚝섬-대합실-화장실",
@@ -787,7 +1382,29 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|뚝섬",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-뚝섬-외부E/V-6번 출구",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "뚝섬",
+"kind": "외부E/V",
+"location": "6번 출구",
+"desc": "6번 출구 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|뚝섬",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.53,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-성수-외부E/V-#1",
@@ -799,7 +1416,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|성수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.09,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-성수-외부E/V-#4",
@@ -811,7 +1433,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|성수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.73,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-건대입구-외부E/V-#6",
@@ -823,7 +1450,29 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|건대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-건대입구-대합실-내부E/V(1호기)",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "건대입구",
+"kind": "대합실",
+"location": "내부E/V(1호기)",
+"desc": "대합실, 내부E/V(1호기) 부근 경사로",
+"stationKey": "2호선|건대입구",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-구의-외부E/V-#3",
@@ -835,7 +1484,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|구의",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.96,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-구의-대합실-화장실",
@@ -847,7 +1501,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|구의",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.03,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-강변-외부출입구-#3",
@@ -859,7 +1518,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|강변",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-강변-대합실-지상1층 종점",
@@ -871,7 +1535,12 @@ window.RAMPS = [
 "desc": "대합실, 지상1층 종점 부근 경사로",
 "stationKey": "2호선|강변",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.04,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-강변-내부E/V-내부E/V",
@@ -883,7 +1552,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|강변",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.64,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-잠실나루-외부E/V-한강공원",
@@ -895,7 +1569,12 @@ window.RAMPS = [
 "desc": "한강공원 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|잠실나루",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-잠실-외부출입구-#1",
@@ -907,7 +1586,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|잠실",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.54,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-잠실-외부E/V-#6",
@@ -919,31 +1603,80 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|잠실",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.06,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-잠실-승강장-06월 03일",
+"id": "SM-2-잠실-승강장-6-3",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "잠실",
 "kind": "승강장",
-"location": "06월 03일",
-"desc": "승강장, 06월 03일 부근 경사로",
+"location": "6-3",
+"desc": "승강장, 6-3 부근 경사로",
 "stationKey": "2호선|잠실",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.93,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-잠실-승강장-내부계단",
+"id": "SM-2-잠실-승강장-내부계단(1)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "잠실",
 "kind": "승강장",
-"location": "내부계단",
-"desc": "승강장, 내부계단 부근 경사로",
+"location": "내부계단(1)",
+"desc": "승강장, 내부계단(1) 부근 경사로",
 "stationKey": "2호선|잠실",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-잠실-승강장-내부계단(2)",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "잠실",
+"kind": "승강장",
+"location": "내부계단(2)",
+"desc": "승강장, 내부계단(2) 부근 경사로",
+"stationKey": "2호선|잠실",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.98,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-잠실-승강장-내부계단(3)",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "잠실",
+"kind": "승강장",
+"location": "내부계단(3)",
+"desc": "승강장, 내부계단(3) 부근 경사로",
+"stationKey": "2호선|잠실",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-잠실새내-외부E/V-#2",
@@ -955,7 +1688,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|잠실새내",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.51,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-잠실새내-외부E/V-#7",
@@ -967,7 +1705,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|잠실새내",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.94,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-종합운동장-외부E/V-#6",
@@ -979,7 +1722,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|종합운동장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-종합운동장-대합실-화장실",
@@ -991,19 +1739,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|종합운동장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-2-종합운동장-대합실-화장실-2",
-"operator": "서울교통공사",
-"line": "2호선",
-"station": "종합운동장",
-"kind": "대합실",
-"location": "화장실",
-"desc": "대합실, 화장실 부근 경사로",
-"stationKey": "2호선|종합운동장",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-종합운동장-내부E/V-내부E/V",
@@ -1015,19 +1756,15 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|종합운동장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-2-종합운동장-내부E/V-내부E/V-2",
-"operator": "서울교통공사",
-"line": "2호선",
-"station": "종합운동장",
-"kind": "내부E/V",
-"location": "내부E/V",
-"desc": "역 안 엘리베이터 앞 경사로",
-"stationKey": "2호선|종합운동장",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.5,
+"officialSegments": [
+7.5,
+7.0
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-삼성-외부E/V-#1",
@@ -1039,7 +1776,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|삼성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.32,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-삼성-외부E/V-#8",
@@ -1051,7 +1793,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|삼성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.31,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-삼성-대합실-화장실",
@@ -1063,7 +1810,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|삼성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-삼성-대합실-#7",
@@ -1075,7 +1827,12 @@ window.RAMPS = [
 "desc": "대합실, 7번 출구 방향 통로의 경사로",
 "stationKey": "2호선|삼성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.21,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-선릉-외부E/V-#1",
@@ -1087,7 +1844,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|선릉",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-선릉-외부E/V-#5",
@@ -1099,7 +1861,29 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|선릉",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.58,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-선릉-외부E/V-#10",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "선릉",
+"kind": "외부E/V",
+"location": "#10",
+"desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|선릉",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.37,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-역삼-외부출입구-#7",
@@ -1111,7 +1895,12 @@ window.RAMPS = [
 "desc": "7번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|역삼",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.89,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-역삼-외부출입구-#8",
@@ -1123,7 +1912,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|역삼",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-역삼-외부E/V-#3",
@@ -1135,7 +1929,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|역삼",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-역삼-외부E/V-#4",
@@ -1147,7 +1946,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|역삼",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.37,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-역삼-대합실-화장실",
@@ -1159,7 +1963,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|역삼",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.01,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-강남-외부E/V-#1",
@@ -1171,7 +1980,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|강남",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.26,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-강남-외부E/V-#6",
@@ -1183,7 +1997,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|강남",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.07,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-강남-대합실-화장실",
@@ -1195,7 +2014,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|강남",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 15.51,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-교대-외부E/V-#5",
@@ -1207,7 +2031,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|교대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-교대-내부E/V-내부E/V",
@@ -1219,7 +2048,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|교대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-서초-외부출입구-#1",
@@ -1231,7 +2065,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|서초",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 16.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-서초-대합실-화장실",
@@ -1243,7 +2082,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|서초",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-방배-외부E/V-#3",
@@ -1255,7 +2099,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|방배",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-사당-외부출입구-#6",
@@ -1267,7 +2116,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|사당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-사당-외부출입구-#8",
@@ -1279,7 +2133,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|사당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-사당-외부E/V-#14",
@@ -1291,7 +2150,12 @@ window.RAMPS = [
 "desc": "14번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|사당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-사당-대합실-화장실",
@@ -1303,7 +2167,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|사당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-낙성대-외부E/V-#6",
@@ -1315,7 +2184,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|낙성대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-낙성대-대합실-화장실",
@@ -1327,7 +2201,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|낙성대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.7,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-서울대입구-외부E/V-#6",
@@ -1339,7 +2218,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|서울대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-서울대입구-대합실-화장실",
@@ -1351,19 +2235,46 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|서울대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.72,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-서울대입구-대합실-#5",
+"id": "SM-2-서울대입구-대합실-#5(하단)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "서울대입구",
 "kind": "대합실",
-"location": "#5",
-"desc": "대합실, 5번 출구 방향 통로의 경사로",
+"location": "#5(하단)",
+"desc": "대합실, 5번 출구 (하단) 방향 통로의 경사로",
 "stationKey": "2호선|서울대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-서울대입구-대합실-#5(상단)",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "서울대입구",
+"kind": "대합실",
+"location": "#5(상단)",
+"desc": "대합실, 5번 출구 (상단) 방향 통로의 경사로",
+"stationKey": "2호선|서울대입구",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.17,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-봉천-외부E/V-#4",
@@ -1375,19 +2286,46 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|봉천",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.88,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-봉천-대합실-화장실",
+"id": "SM-2-봉천-대합실-화장실(좌)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "봉천",
 "kind": "대합실",
-"location": "화장실",
-"desc": "대합실, 화장실 부근 경사로",
+"location": "화장실(좌)",
+"desc": "대합실, 화장실(좌) 부근 경사로",
 "stationKey": "2호선|봉천",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.89,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-봉천-대합실-화장실(우)",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "봉천",
+"kind": "대합실",
+"location": "화장실(우)",
+"desc": "대합실, 화장실(우) 부근 경사로",
+"stationKey": "2호선|봉천",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신림-외부E/V-#1",
@@ -1399,7 +2337,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|신림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.34,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신림-대합실-#7",
@@ -1411,7 +2354,12 @@ window.RAMPS = [
 "desc": "대합실, 7번 출구 방향 통로의 경사로",
 "stationKey": "2호선|신림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신대방-외부E/V-#1",
@@ -1423,7 +2371,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|신대방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.94,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신대방-내부E/V-내부E/V",
@@ -1435,7 +2388,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|신대방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-구로디지털단지-외부E/V-#1",
@@ -1447,7 +2405,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|구로디지털단지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.27,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-구로디지털단지-대합실-화장실",
@@ -1459,7 +2422,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|구로디지털단지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-대림-외부E/V-#3",
@@ -1471,7 +2439,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|대림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.3,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-대림-외부E/V-#7",
@@ -1483,7 +2456,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|대림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.57,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-대림-대합실-화장실",
@@ -1495,7 +2473,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|대림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신도림-외부출입구-#2",
@@ -1507,7 +2490,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|신도림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-문래-외부E/V-#5",
@@ -1519,7 +2507,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|문래",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.52,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-영등포구청-외부E/V-#2",
@@ -1531,19 +2524,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|영등포구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-당산-외부E/V-#3",
+"id": "SM-2-당산-외부E/V-#4",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "당산",
 "kind": "외부E/V",
-"location": "#3",
-"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"location": "#4",
+"desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|당산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.53,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-당산-대합실-화장실",
@@ -1555,31 +2558,63 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|당산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.96,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-당산-내부E/V-내부E/V",
+"id": "SM-2-당산-내부E/V-내부E/V(내선)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "당산",
 "kind": "내부E/V",
-"location": "내부E/V",
-"desc": "역 안 엘리베이터 앞 경사로",
+"location": "내부E/V(내선)",
+"desc": "역 안 엘리베이터 앞 경사로 (내부E/V(내선))",
 "stationKey": "2호선|당산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.23,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-2-당산-내부E/V-내부E/V-2",
+"id": "SM-2-당산-내부E/V-내부E/V(외선)",
 "operator": "서울교통공사",
 "line": "2호선",
 "station": "당산",
 "kind": "내부E/V",
-"location": "내부E/V",
-"desc": "역 안 엘리베이터 앞 경사로",
+"location": "내부E/V(외선)",
+"desc": "역 안 엘리베이터 앞 경사로 (내부E/V(외선))",
 "stationKey": "2호선|당산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.68,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-합정-외부E/V-#2",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "합정",
+"kind": "외부E/V",
+"location": "#2",
+"desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|합정",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-합정-외부E/V-#3",
@@ -1591,7 +2626,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|합정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 15.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-합정-대합실-환승통로",
@@ -1603,7 +2643,12 @@ window.RAMPS = [
 "desc": "대합실, 환승통로 부근 경사로",
 "stationKey": "2호선|합정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.58,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-홍대입구-외부E/V-#8",
@@ -1615,7 +2660,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|홍대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신촌-외부E/V-#4",
@@ -1627,7 +2677,46 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|신촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-신촌-외부E/L-#6",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "신촌",
+"kind": "외부E/L",
+"location": "#6",
+"desc": "외부E/L #6",
+"stationKey": "2호선|신촌",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-이대-외부E/V-#1",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "이대",
+"kind": "외부E/V",
+"location": "#1",
+"desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|이대",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-이대-외부E/V-#6",
@@ -1639,7 +2728,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|이대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-이대-대합실-화장실",
@@ -1651,7 +2745,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|이대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-이대-대합실-#6",
@@ -1663,7 +2762,46 @@ window.RAMPS = [
 "desc": "대합실, 6번 출구 방향 통로의 경사로",
 "stationKey": "2호선|이대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-아현-외부E/V-#1",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "아현",
+"kind": "외부E/V",
+"location": "#1",
+"desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|아현",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-아현-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "아현",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|아현",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.53,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-아현-외부E/V-#2",
@@ -1675,7 +2813,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|아현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-아현-대합실-#3",
@@ -1687,7 +2830,12 @@ window.RAMPS = [
 "desc": "대합실, 3번 출구 방향 통로의 경사로",
 "stationKey": "2호선|아현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.46,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-아현-대합실-#4",
@@ -1699,7 +2847,12 @@ window.RAMPS = [
 "desc": "대합실, 4번 출구 방향 통로의 경사로",
 "stationKey": "2호선|아현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.57,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-아현-내부E/V-내부E/V",
@@ -1711,7 +2864,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|아현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-충정로-외부출입구-#1",
@@ -1723,7 +2881,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|충정로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-충정로-외부E/V-#5",
@@ -1735,7 +2898,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|충정로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-충정로-대합실-#1",
@@ -1747,7 +2915,12 @@ window.RAMPS = [
 "desc": "대합실, 1번 출구 방향 통로의 경사로",
 "stationKey": "2호선|충정로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-용답-대합실-화장실",
@@ -1759,7 +2932,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "2호선|용답",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-용답-대합실-#1",
@@ -1771,7 +2949,12 @@ window.RAMPS = [
 "desc": "대합실, 1번 출구 방향 통로의 경사로",
 "stationKey": "2호선|용답",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-용답-내부E/V-내부E/V",
@@ -1783,7 +2966,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "2호선|용답",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신답-외부출입구-#1",
@@ -1795,7 +2983,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|신답",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신답-승강장-역무실 옆",
@@ -1807,7 +3000,29 @@ window.RAMPS = [
 "desc": "승강장, 역무실 옆 부근 경사로",
 "stationKey": "2호선|신답",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.77,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-용두-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "용두",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|용두",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-용두-외부E/V-#4",
@@ -1819,7 +3034,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|용두",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.17,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신설동-외부출입구-#10",
@@ -1831,7 +3051,12 @@ window.RAMPS = [
 "desc": "10번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|신설동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-도림천-외부출입구-#1",
@@ -1843,7 +3068,29 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "2호선|도림천",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-양천구청-외부E/V-#1",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "양천구청",
+"kind": "외부E/V",
+"location": "#1",
+"desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|양천구청",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-2-신정네거리-외부E/V-#2",
@@ -1855,7 +3102,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "2호선|신정네거리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-지축-외부출입구-#1",
@@ -1867,7 +3119,46 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "3호선|지축",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.46,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-연신내-외부출입구-#3",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "연신내",
+"kind": "외부출입구",
+"location": "#3",
+"desc": "3번 출구 입구의 경사로 (지상)",
+"stationKey": "3호선|연신내",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-연신내-화장실-화장실",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "연신내",
+"kind": "화장실",
+"location": "화장실",
+"desc": "화장실 화장실",
+"stationKey": "3호선|연신내",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.12,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-불광-외부출입구-#4",
@@ -1879,7 +3170,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "3호선|불광",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.12,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-불광-외부E/V-#1",
@@ -1891,7 +3187,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|불광",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.88,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-녹번-외부E/V-#3",
@@ -1903,7 +3204,29 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|녹번",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.57,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-녹번-외부E/V-외부1호기",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "녹번",
+"kind": "외부E/V",
+"location": "외부1호기",
+"desc": "외부1호기 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "3호선|녹번",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-홍제-외부E/V-#4",
@@ -1915,7 +3238,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|홍제",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.52,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-홍제-대합실-화장실",
@@ -1927,7 +3255,29 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "3호선|홍제",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.82,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-홍제-외부 E/V-외부2호기",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "홍제",
+"kind": "외부 E/V",
+"location": "외부2호기",
+"desc": "외부 E/V 외부2호기",
+"stationKey": "3호선|홍제",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-무악재-외부E/V-#1",
@@ -1939,7 +3289,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|무악재",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-무악재-대합실-화장실",
@@ -1951,19 +3306,29 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "3호선|무악재",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.8,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-3-독립문-외부출입구-#3",
+"id": "SM-3-독립문-외부출입구-#1, 2번 출구측 경사로",
 "operator": "서울교통공사",
 "line": "3호선",
 "station": "독립문",
 "kind": "외부출입구",
-"location": "#3",
-"desc": "3번 출구 입구의 경사로 (지상)",
+"location": "#1, 2번 출구측 경사로",
+"desc": "#1, 2번 출구측 경사로 출입구 경사로 (지상)",
 "stationKey": "3호선|독립문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.58,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-독립문-외부E/V-#4",
@@ -1975,7 +3340,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|독립문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.83,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-경복궁-외부E/V-#4",
@@ -1987,7 +3357,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|경복궁",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-안국-외부E/V-#5",
@@ -1999,7 +3374,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|안국",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-종로3가-외부출입구-#7",
@@ -2011,7 +3391,12 @@ window.RAMPS = [
 "desc": "7번 출구 입구의 경사로 (지상)",
 "stationKey": "3호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-종로3가-외부E/V-#7",
@@ -2023,7 +3408,97 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-종로3가-대합실-M/V 1호기(종점)",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "종로3가",
+"kind": "대합실",
+"location": "M/V 1호기(종점)",
+"desc": "대합실, M/V 1호기(종점) 부근 경사로",
+"stationKey": "3호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-종로3가-대합실-M/V 2호기(시점)",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "종로3가",
+"kind": "대합실",
+"location": "M/V 2호기(시점)",
+"desc": "대합실, M/V 2호기(시점) 부근 경사로",
+"stationKey": "3호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.44,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-종로3가-대합실-M/V 2호기(종점)",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "종로3가",
+"kind": "대합실",
+"location": "M/V 2호기(종점)",
+"desc": "대합실, M/V 2호기(종점) 부근 경사로",
+"stationKey": "3호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-종로3가-대합실-M/V 1호기(시점)",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "종로3가",
+"kind": "대합실",
+"location": "M/V 1호기(시점)",
+"desc": "대합실, M/V 1호기(시점) 부근 경사로",
+"stationKey": "3호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.58,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-종로3가-대합실-환승통로",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "종로3가",
+"kind": "대합실",
+"location": "환승통로",
+"desc": "대합실, 환승통로 부근 경사로",
+"stationKey": "3호선|종로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.7,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-을지로3가-외부출입구-#8",
@@ -2035,7 +3510,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "3호선|을지로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-을지로3가-외부E/V-#10",
@@ -2047,7 +3527,29 @@ window.RAMPS = [
 "desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|을지로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.1,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-을지로3가-대합실-",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "을지로3가",
+"kind": "대합실",
+"location": "",
+"desc": "대합실,  부근 경사로",
+"stationKey": "3호선|을지로3가",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-동대입구-외부E/V-#6",
@@ -2059,7 +3561,29 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|동대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.41,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-동대입구-내부E/V-#3,4기둥",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "동대입구",
+"kind": "내부E/V",
+"location": "#3,4기둥",
+"desc": "역 안 엘리베이터 앞 경사로 (#3,4기둥)",
+"stationKey": "3호선|동대입구",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.7,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-약수-외부E/V-#3",
@@ -2071,7 +3595,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|약수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.42,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-금호-외부E/V-#2",
@@ -2083,7 +3612,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|금호",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.21,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-금호-대합실-화장실",
@@ -2095,7 +3629,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "3호선|금호",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.89,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-옥수-외부E/V-#5",
@@ -2107,7 +3646,29 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|옥수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.19,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-압구정-외부E/V-#2",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "압구정",
+"kind": "외부E/V",
+"location": "#2",
+"desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "3호선|압구정",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-압구정-외부E/V-#3",
@@ -2119,7 +3680,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|압구정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-신사-외부E/V-#1",
@@ -2131,7 +3697,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|신사",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-잠원-외부E/V-#3",
@@ -2143,7 +3714,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|잠원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.04,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-고속터미널-외부E/V-#2",
@@ -2155,7 +3731,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|고속터미널",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.73,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-남부터미널-외부출입구-#5",
@@ -2167,7 +3748,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "3호선|남부터미널",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-남부터미널-외부E/V-#5",
@@ -2179,7 +3765,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|남부터미널",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.42,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-양재-외부E/V-#4",
@@ -2191,7 +3782,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|양재",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.44,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-양재-외부E/V-#7",
@@ -2203,7 +3799,29 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|양재",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-3-양재-외부E/V-#11",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "양재",
+"kind": "외부E/V",
+"location": "#11",
+"desc": "11번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "3호선|양재",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.89,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-매봉-외부E/V-#1",
@@ -2215,7 +3833,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|매봉",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.35,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-대치-외부E/V-#7",
@@ -2227,7 +3850,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|대치",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-대치-대합실-#1",
@@ -2239,7 +3867,12 @@ window.RAMPS = [
 "desc": "대합실, 1번 출구 방향 통로의 경사로",
 "stationKey": "3호선|대치",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.14,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-대치-대합실-#3",
@@ -2251,7 +3884,12 @@ window.RAMPS = [
 "desc": "대합실, 3번 출구 방향 통로의 경사로",
 "stationKey": "3호선|대치",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-대치-대합실-#7",
@@ -2263,7 +3901,12 @@ window.RAMPS = [
 "desc": "대합실, 7번 출구 방향 통로의 경사로",
 "stationKey": "3호선|대치",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.28,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-학여울-외부E/V-#1",
@@ -2275,7 +3918,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|학여울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.29,
+"officialSegments": null,
+"officialCheck": "비고와 수치가 다름",
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-대청-외부E/V-#8",
@@ -2287,7 +3935,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|대청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-일원-외부E/V-#1",
@@ -2299,7 +3952,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|일원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-수서-외부출입구-#5",
@@ -2311,7 +3969,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "3호선|수서",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-수서-외부E/V-#1-1",
@@ -2323,7 +3986,12 @@ window.RAMPS = [
 "desc": "1~1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|수서",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.42,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-수서-외부E/V-#5",
@@ -2335,7 +4003,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|수서",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.01,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-가락시장-외부E/V-#7",
@@ -2347,7 +4020,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|가락시장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.13,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-경찰병원-외부E/V-#1",
@@ -2359,7 +4037,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|경찰병원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-경찰병원-외부E/V-#3",
@@ -2371,7 +4054,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|경찰병원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.79,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-3-오금-외부E/V-#1",
@@ -2383,7 +4071,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "3호선|오금",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-상계-내부E/V-내부E/V",
@@ -2395,19 +4088,15 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로",
 "stationKey": "4호선|상계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-4-상계-내부E/V-내부E/V-2",
-"operator": "서울교통공사",
-"line": "4호선",
-"station": "상계",
-"kind": "내부E/V",
-"location": "내부E/V",
-"desc": "역 안 엘리베이터 앞 경사로",
-"stationKey": "4호선|상계",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.88,
+"officialSegments": [
+11.88,
+11.25
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-노원-외부E/V-#2",
@@ -2419,7 +4108,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|노원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-노원-외부E/V-#9",
@@ -2431,7 +4125,12 @@ window.RAMPS = [
 "desc": "9번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|노원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-노원-대합실-화장실",
@@ -2443,7 +4142,46 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "4호선|노원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-노원-대합실-가게이트측 경사로",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "노원",
+"kind": "대합실",
+"location": "가게이트측 경사로",
+"desc": "대합실, 가게이트측 경사로 부근 경사로",
+"stationKey": "4호선|노원",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.83,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-노원-대합실-나게이트측 경사로",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "노원",
+"kind": "대합실",
+"location": "나게이트측 경사로",
+"desc": "대합실, 나게이트측 경사로 부근 경사로",
+"stationKey": "4호선|노원",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-창동-외부E/V-#1",
@@ -2455,7 +4193,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|창동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.97,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-창동-외부E/V-#2",
@@ -2467,7 +4210,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|창동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.39,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-창동-대합실-화장실",
@@ -2479,7 +4227,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "4호선|창동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-쌍문-외부E/V-#1",
@@ -2491,7 +4244,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|쌍문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-수유-외부E/V-#2",
@@ -2503,7 +4261,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|수유",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-미아-외부E/V-#1",
@@ -2515,7 +4278,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|미아",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.87,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-길음-외부E/V-#1",
@@ -2527,7 +4295,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|길음",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-성신여대입구-외부E/V-#2",
@@ -2539,7 +4312,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|성신여대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.74,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-성신여대입구-외부E/V-#3",
@@ -2551,7 +4329,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|성신여대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.27,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-성신여대입구-내부E/V-#3",
@@ -2563,7 +4346,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로 (3번 출구 쪽)",
 "stationKey": "4호선|성신여대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.79,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-한성대입구-외부E/V-#3",
@@ -2575,7 +4363,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|한성대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.21,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-혜화-외부E/V-#2",
@@ -2587,7 +4380,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|혜화",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 17.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-혜화-외부E/V-#3(2호기)",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "혜화",
+"kind": "외부E/V",
+"location": "#3(2호기)",
+"desc": "3번 출구 (2호기) 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "4호선|혜화",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-동대문-외부출입구-#2",
@@ -2599,7 +4414,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-동대문-대합실-#7",
@@ -2611,19 +4431,12 @@ window.RAMPS = [
 "desc": "대합실, 7번 출구 방향 통로의 경사로",
 "stationKey": "4호선|동대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-4-동대문-대합실-환승통로",
-"operator": "서울교통공사",
-"line": "4호선",
-"station": "동대문",
-"kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
-"stationKey": "4호선|동대문",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-동대문역사문화공원-대합실-환승통로",
@@ -2635,7 +4448,12 @@ window.RAMPS = [
 "desc": "대합실, 환승통로 부근 경사로",
 "stationKey": "4호선|동대문역사문화공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-충무로-외부출입구-#2",
@@ -2647,7 +4465,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|충무로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-충무로-외부출입구-#8",
@@ -2659,7 +4482,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|충무로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-충무로-외부E/V-#7",
@@ -2671,7 +4499,46 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|충무로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.01,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-충무로-대합실-장애인화장실입구",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "충무로",
+"kind": "대합실",
+"location": "장애인화장실입구",
+"desc": "대합실, 장애인화장실입구 부근 경사로",
+"stationKey": "4호선|충무로",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.43,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-충무로-대합실-외부출입구",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "충무로",
+"kind": "대합실",
+"location": "외부출입구",
+"desc": "대합실, 외부출입구 부근 경사로",
+"stationKey": "4호선|충무로",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.51,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-명동-외부출입구-#1",
@@ -2683,7 +4550,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|명동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.64,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-명동-대합실-화장실",
@@ -2695,7 +4567,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "4호선|명동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-회현-외부출입구-#3",
@@ -2707,7 +4584,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|회현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-서울-외부출입구-#9-1",
@@ -2719,19 +4601,55 @@ window.RAMPS = [
 "desc": "9~1번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.37,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-4-서울-대합실-환승통로",
+"id": "SM-4-서울-대합실-환승통로(#9-1번 출구 측)",
 "operator": "서울교통공사",
 "line": "4호선",
 "station": "서울",
 "kind": "대합실",
-"location": "환승통로",
-"desc": "대합실, 환승통로 부근 경사로",
+"location": "환승통로(#9-1번 출구 측)",
+"desc": "대합실, 환승통로(#9-1번 출구 측) 부근 경사로",
 "stationKey": "4호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.42,
+"officialSegments": [
+7.58,
+8.62,
+10.42,
+8.73
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-서울-대합실-환승통로(#10번 출구 측)",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "서울",
+"kind": "대합실",
+"location": "환승통로(#10번 출구 측)",
+"desc": "대합실, 환승통로(#10번 출구 측) 부근 경사로",
+"stationKey": "4호선|서울",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 28.07,
+"officialSegments": [
+14.04,
+28.07,
+25.4
+],
+"officialCheck": "수치 확인 필요",
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-서울-내부E/V-#12",
@@ -2743,7 +4661,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로 (12번 출구 쪽)",
 "stationKey": "4호선|서울",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-숙대입구-외부E/V-#10",
@@ -2755,7 +4678,12 @@ window.RAMPS = [
 "desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|숙대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.72,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-삼각지-외부E/V-#1",
@@ -2767,7 +4695,29 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|삼각지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.12,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-삼각지-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "삼각지",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "4호선|삼각지",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.14,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-삼각지-외부E/V-#5",
@@ -2779,7 +4729,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|삼각지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-신용산-외부출입구-#2",
@@ -2791,7 +4746,29 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "4호선|신용산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.3,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-이촌-외부E/V-#1",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "이촌",
+"kind": "외부E/V",
+"location": "#1",
+"desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "4호선|이촌",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-이촌-외부E/V-#2",
@@ -2803,7 +4780,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|이촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-이촌-대합실-화장실",
@@ -2815,7 +4797,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "4호선|이촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-동작-외부E/V-#1",
@@ -2827,7 +4814,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|동작",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.31,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-총신대입구-외부E/V-#1",
@@ -2839,7 +4831,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.14,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-총신대입구-외부E/V-#14",
@@ -2851,7 +4848,29 @@ window.RAMPS = [
 "desc": "14번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 17.19,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-총신대입구-대합실-화장실",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "총신대입구",
+"kind": "대합실",
+"location": "화장실",
+"desc": "대합실, 화장실 부근 경사로",
+"stationKey": "4호선|총신대입구",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-사당-외부E/V-#10",
@@ -2863,7 +4882,12 @@ window.RAMPS = [
 "desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|사당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-남태령-외부E/V-#2",
@@ -2875,7 +4899,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "4호선|남태령",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-4-남태령-내부E/V-#2",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "남태령",
+"kind": "내부E/V",
+"location": "#2",
+"desc": "역 안 엘리베이터 앞 경사로 (2번 출구 쪽)",
+"stationKey": "4호선|남태령",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-4-남태령-대합실-화장실",
@@ -2887,7 +4933,12 @@ window.RAMPS = [
 "desc": "대합실, 화장실 부근 경사로",
 "stationKey": "4호선|남태령",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-방화-외부E/V-#2",
@@ -2899,7 +4950,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|방화",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "construction",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-개화산-외부출입구-#1",
@@ -2911,7 +4967,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|개화산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.64,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-개화산-외부출입구-#2",
@@ -2923,7 +4984,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|개화산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-송정-외부출입구-#4",
@@ -2935,7 +5001,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|송정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-송정-외부E/V-#2",
@@ -2947,7 +5018,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|송정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.49,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-송정-외부E/V-#3",
@@ -2959,7 +5035,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|송정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.96,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마곡-외부E/V-#1",
@@ -2971,7 +5052,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|마곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.35,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마곡-대합실-B1",
@@ -2983,7 +5069,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "5호선|마곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.85,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-발산-외부E/V-#7",
@@ -2995,7 +5086,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|발산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-우장산-외부E/V-#1",
@@ -3007,7 +5103,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|우장산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.82,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-화곡-외부E/V-#2",
@@ -3019,7 +5120,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|화곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.09,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-까치산-외부출입구-#2",
@@ -3031,7 +5137,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|까치산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.75,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-까치산-대합실-중3층",
@@ -3043,7 +5154,29 @@ window.RAMPS = [
 "desc": "대합실, 중3층 부근 경사로",
 "stationKey": "5호선|까치산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.94,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-까치산-외부E/V-#2출구",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "까치산",
+"kind": "외부E/V",
+"location": "#2출구",
+"desc": "#2출구 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|까치산",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.4,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-신정-대합실-B1#2출구방면",
@@ -3055,7 +5188,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층 #2출구방면의 경사로",
 "stationKey": "5호선|신정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.32,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-목동-외부E/V-#5",
@@ -3067,7 +5205,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|목동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.75,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-오목교-외부E/V-#7",
@@ -3079,7 +5222,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|오목교",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.19,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-양평-외부E/V-#2",
@@ -3091,7 +5239,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|양평",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.53,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-영등포시장-외부E/V-#2",
@@ -3103,7 +5256,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|영등포시장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.27,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-신길-외부E/V-#3",
@@ -3115,7 +5273,29 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|신길",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-신길-환승통로E/V-B3",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "신길",
+"kind": "환승통로E/V",
+"location": "B3",
+"desc": "환승통로E/V B3",
+"stationKey": "5호선|신길",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-여의도-대합실-B1",
@@ -3127,19 +5307,15 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "5호선|여의도",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-5-여의도-대합실-B1-2",
-"operator": "서울교통공사",
-"line": "5호선",
-"station": "여의도",
-"kind": "대합실",
-"location": "B1",
-"desc": "대합실 지하 1층의 경사로",
-"stationKey": "5호선|여의도",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.84,
+"officialSegments": [
+9.52,
+9.84
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-여의나루-외부E/V-#4",
@@ -3151,7 +5327,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|여의나루",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-여의나루-대합실-B1",
@@ -3163,7 +5344,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "5호선|여의나루",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마포-외부출입구-#2",
@@ -3175,7 +5361,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|마포",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 50.0,
+"officialSegments": null,
+"officialCheck": "수치 확인 필요",
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마포-외부출입구-#4",
@@ -3187,7 +5378,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|마포",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마포-외부E/V-#2",
@@ -3199,7 +5395,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|마포",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-공덕-외부출입구-#2",
@@ -3211,7 +5412,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|공덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 81.82,
+"officialSegments": null,
+"officialCheck": "수치 확인 필요",
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-공덕-외부E/V-#5",
@@ -3223,7 +5429,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|공덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-애오개-외부E/V-#1~2",
@@ -3235,7 +5446,12 @@ window.RAMPS = [
 "desc": "1~2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|애오개",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-애오개-외부E/V-#3",
@@ -3247,7 +5463,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|애오개",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-애오개-대합실-B3",
@@ -3259,7 +5480,12 @@ window.RAMPS = [
 "desc": "대합실 지하 3층의 경사로",
 "stationKey": "5호선|애오개",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.04,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-충정로-외부E/V-#8",
@@ -3271,7 +5497,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|충정로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-서대문-외부E/V-#5~6",
@@ -3283,7 +5514,12 @@ window.RAMPS = [
 "desc": "5~6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|서대문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-광화문-외부E/V-#1~8",
@@ -3295,7 +5531,12 @@ window.RAMPS = [
 "desc": "1~8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|광화문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.88,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-광화문-대합실-B1종점",
@@ -3307,19 +5548,15 @@ window.RAMPS = [
 "desc": "대합실 지하 1층 종점의 경사로",
 "stationKey": "5호선|광화문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-5-광화문-대합실-B1종점-2",
-"operator": "서울교통공사",
-"line": "5호선",
-"station": "광화문",
-"kind": "대합실",
-"location": "B1종점",
-"desc": "대합실 지하 1층 종점의 경사로",
-"stationKey": "5호선|광화문",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.45,
+"officialSegments": [
+10.0,
+10.45
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-종로3가-외부출입구-#3",
@@ -3331,7 +5568,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|종로3가",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-동대문역사문화공원-외부출입구-#7",
@@ -3343,7 +5585,46 @@ window.RAMPS = [
 "desc": "7번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|동대문역사문화공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.98,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-동대문역사문화공원-내부 E/V-B5 환승통로",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "동대문역사문화공원",
+"kind": "내부 E/V",
+"location": "B5 환승통로",
+"desc": "내부 E/V B5 환승통로",
+"stationKey": "5호선|동대문역사문화공원",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.46,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-신금호-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "신금호",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|신금호",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-신금호-외부E/V-#2",
@@ -3355,19 +5636,46 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|신금호",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-5-행당-외부E/V-#3",
+"id": "SM-5-행당-외부E/V-#3(우측)",
 "operator": "서울교통공사",
 "line": "5호선",
 "station": "행당",
 "kind": "외부E/V",
-"location": "#3",
-"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"location": "#3(우측)",
+"desc": "3번 출구 (우측) 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|행당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-행당-외부E/V-#3(좌측)",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "행당",
+"kind": "외부E/V",
+"location": "#3(좌측)",
+"desc": "3번 출구 (좌측) 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|행당",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.93,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-왕십리-외부E/V-#5",
@@ -3379,7 +5687,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-왕십리-대합실-B1 2호선 연결통로",
@@ -3391,7 +5704,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층 2호선 연결통로의 경사로",
 "stationKey": "5호선|왕십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.08,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마장-외부출입구-#1",
@@ -3403,7 +5721,29 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|마장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-마장-외부E/V-#2",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "마장",
+"kind": "외부E/V",
+"location": "#2",
+"desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|마장",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-답십리-외부E/V-#2",
@@ -3415,7 +5755,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|답십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.95,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-답십리-외부E/V-#6",
@@ -3427,7 +5772,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|답십리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.08,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-장한평-외부E/V-#1~2",
@@ -3439,7 +5789,12 @@ window.RAMPS = [
 "desc": "1~2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|장한평",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.69,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-장한평-외부E/V-#7~8",
@@ -3451,7 +5806,12 @@ window.RAMPS = [
 "desc": "7~8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|장한평",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.36,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-군자-외부E/V-#4",
@@ -3463,7 +5823,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|군자",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.65,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-아차산-외부E/V-#5",
@@ -3475,7 +5840,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|아차산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.79,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-광나루-외부E/V-#1",
@@ -3487,7 +5857,29 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|광나루",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-광나루-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "광나루",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|광나루",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-천호-외부E/V-#6~7",
@@ -3499,7 +5891,12 @@ window.RAMPS = [
 "desc": "6~7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|천호",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.41,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-천호-대합실-B1",
@@ -3511,7 +5908,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "5호선|천호",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.95,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-강동-외부출입구-#3",
@@ -3523,7 +5925,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|강동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-강동-외부E/V-#1",
@@ -3535,7 +5942,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|강동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.61,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-길동-대합실-B2",
@@ -3547,7 +5959,12 @@ window.RAMPS = [
 "desc": "대합실 지하 2층의 경사로",
 "stationKey": "5호선|길동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.73,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-굽은다리-외부E/V-#1",
@@ -3559,7 +5976,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|굽은다리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-명일-외부E/V-#3",
@@ -3571,7 +5993,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|명일",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-고덕-외부E/V-#2",
@@ -3583,7 +6010,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|고덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-고덕-외부E/V-#4",
@@ -3595,7 +6027,80 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|고덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.81,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-상일동-외부E/V-#1,2출구측",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "상일동",
+"kind": "외부E/V",
+"location": "#1,2출구측",
+"desc": "#1,2출구측 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|상일동",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.31,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-상일동-외부E/V-#3,4출구측",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "상일동",
+"kind": "외부E/V",
+"location": "#3,4출구측",
+"desc": "#3,4출구측 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|상일동",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-상일동-외부E/V-#5,6출구측",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "상일동",
+"kind": "외부E/V",
+"location": "#5,6출구측",
+"desc": "#5,6출구측 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|상일동",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.72,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-5-상일동-외부E/V-#7,8출구측",
+"operator": "서울교통공사",
+"line": "5호선",
+"station": "상일동",
+"kind": "외부E/V",
+"location": "#7,8출구측",
+"desc": "#7,8출구측 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "5호선|상일동",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.7,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-강일-외부E/V-#1",
@@ -3607,7 +6112,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|강일",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 0.91,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-강일-외부E/V-#3",
@@ -3619,7 +6129,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|강일",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.41,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-강일-외부E/V-#4",
@@ -3631,7 +6146,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|강일",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-미사-외부E/V-#1",
@@ -3643,7 +6163,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|미사",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.1,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-미사-외부E/V-#6",
@@ -3655,7 +6180,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|미사",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.77,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#1",
@@ -3667,7 +6197,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#2",
@@ -3679,7 +6214,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.2,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#3",
@@ -3691,7 +6231,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#4",
@@ -3703,7 +6248,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.54,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#5",
@@ -3715,7 +6265,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#6",
@@ -3727,7 +6282,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#7",
@@ -3739,7 +6299,12 @@ window.RAMPS = [
 "desc": "7번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.05,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부출입구-#8",
@@ -3751,7 +6316,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.95,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부E/V-#1",
@@ -3763,7 +6333,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.85,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부E/V-#5",
@@ -3775,7 +6350,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-외부E/V-#7",
@@ -3787,7 +6367,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 0.86,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남풍산-내부E/V-B1썬큰",
@@ -3799,7 +6384,12 @@ window.RAMPS = [
 "desc": "역 안 엘리베이터 앞 경사로 (B1썬큰)",
 "stationKey": "5호선|하남풍산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.83,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남시청-외부E/V-#3",
@@ -3811,7 +6401,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남시청-외부E/V-#5",
@@ -3823,7 +6418,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남시청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.65,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남검단산-외부E/V-#2",
@@ -3835,7 +6435,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남검단산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.02,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-하남검단산-외부E/V-#4",
@@ -3847,7 +6452,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|하남검단산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.89,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-둔촌동-외부E/V-#3",
@@ -3859,7 +6469,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|둔촌동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.13,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-올림픽공원-외부E/V-#2",
@@ -3871,7 +6486,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|올림픽공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-올림픽공원-외부E/V-#3",
@@ -3883,7 +6503,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|올림픽공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-방이-외부E/V-#1",
@@ -3895,7 +6520,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|방이",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-방이-외부E/V-#3",
@@ -3907,7 +6537,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|방이",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-오금-외부E/V-#5",
@@ -3919,7 +6554,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|오금",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-오금-외부E/V-#7",
@@ -3931,7 +6571,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|오금",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-개롱-외부출입구-#1",
@@ -3943,7 +6588,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|개롱",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.21,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-개롱-외부E/V-#3",
@@ -3955,7 +6605,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|개롱",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.89,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-거여-외부E/V-#1",
@@ -3967,7 +6622,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "5호선|거여",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.36,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-5-마천-외부출입구-#1",
@@ -3979,7 +6639,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "5호선|마천",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-응암-외부출입구-#3",
@@ -3991,7 +6656,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|응암",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.51,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-응암-외부E/V-#4",
@@ -4003,19 +6673,29 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|응암",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-역촌-외부E/V-#4",
+"id": "SM-6-역촌-외부E/V-#4 (전면유효폭 2.7×1.5)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "역촌",
 "kind": "외부E/V",
-"location": "#4",
-"desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"location": "#4 (전면유효폭 2.7×1.5)",
+"desc": "#4 (전면유효폭 2.7×1.5) 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|역촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.94,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-역촌-승강장-승강장E/V앞",
@@ -4027,7 +6707,12 @@ window.RAMPS = [
 "desc": "승강장, 승강장E/V앞 부근 경사로",
 "stationKey": "6호선|역촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-불광-외부출입구-#7",
@@ -4039,7 +6724,12 @@ window.RAMPS = [
 "desc": "7번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|불광",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-불광-외부E/V-#8",
@@ -4051,7 +6741,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|불광",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.05,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-독바위-외부출입구-#1",
@@ -4063,7 +6758,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|독바위",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.61,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-독바위-외부E/V-#1",
@@ -4075,7 +6775,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|독바위",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-연신내-외부E/V-#6",
@@ -4087,7 +6792,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|연신내",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.99,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-구산-외부출입구-#4",
@@ -4099,7 +6809,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|구산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.59,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-구산-외부E/V-#4",
@@ -4111,7 +6826,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|구산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-새절-외부출입구-#1",
@@ -4123,19 +6843,29 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|새절",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.99,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-새절-외부E/V-#1",
+"id": "SM-6-새절-외부E/V-#1 (전면유효폭 2.9×1.2)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "새절",
 "kind": "외부E/V",
-"location": "#1",
-"desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"location": "#1 (전면유효폭 2.9×1.2)",
+"desc": "#1 (전면유효폭 2.9×1.2) 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|새절",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.09,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-증산-외부출입구-#2",
@@ -4147,7 +6877,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|증산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-증산-외부E/V-#2",
@@ -4159,7 +6894,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|증산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-디지털미디어시티-외부출입구-#3",
@@ -4171,7 +6911,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|디지털미디어시티",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.53,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-디지털미디어시티-외부E/V-#4",
@@ -4183,7 +6928,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|디지털미디어시티",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.85,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-디지털미디어시티-대합실-",
@@ -4195,7 +6945,12 @@ window.RAMPS = [
 "desc": "대합실,  부근 경사로",
 "stationKey": "6호선|디지털미디어시티",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.14,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-마포구청-외부출입구-#6",
@@ -4207,7 +6962,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|마포구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.32,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-마포구청-외부E/V-#2",
@@ -4219,7 +6979,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|마포구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-마포구청-외부E/V-#8",
@@ -4231,7 +6996,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|마포구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.75,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-망원-외부E/V-#2",
@@ -4243,7 +7013,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|망원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.12,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-망원-승강장-B2",
@@ -4255,19 +7030,29 @@ window.RAMPS = [
 "desc": "승강장 지하 2층의 경사로",
 "stationKey": "6호선|망원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.46,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-합정-외부E/V-#6",
+"id": "SM-6-합정-외부E/V-#6 (전면유효폭 2.1×3.0)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "합정",
 "kind": "외부E/V",
-"location": "#6",
-"desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"location": "#6 (전면유효폭 2.1×3.0)",
+"desc": "#6 (전면유효폭 2.1×3.0) 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|합정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-상수-외부출입구-#4",
@@ -4279,7 +7064,63 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|상수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.73,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-6-상수-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "6호선",
+"station": "상수",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "6호선|상수",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-6-상수-대합실-내부E/V",
+"operator": "서울교통공사",
+"line": "6호선",
+"station": "상수",
+"kind": "대합실",
+"location": "내부E/V",
+"desc": "대합실, 내부E/V 부근 경사로",
+"stationKey": "6호선|상수",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.4,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-6-상수-대합실-#3 출구 E/L 하부 통로",
+"operator": "서울교통공사",
+"line": "6호선",
+"station": "상수",
+"kind": "대합실",
+"location": "#3 출구 E/L 하부 통로",
+"desc": "대합실, #3 출구 E/L 하부 통로 부근 경사로",
+"stationKey": "6호선|상수",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-광흥창-외부출입구-#4",
@@ -4291,7 +7132,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|광흥창",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.64,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-광흥창-외부E/V-#1",
@@ -4303,7 +7149,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|광흥창",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.51,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-대흥-외부출입구-#2",
@@ -4315,55 +7166,80 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|대흥",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-공덕-승강장-B2(상,하)",
+"id": "SM-6-공덕-승강장-B2 환승통로(상선)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "공덕",
 "kind": "승강장",
-"location": "B2(상,하)",
-"desc": "승강장 지하 2층 (상,하)의 경사로",
+"location": "B2 환승통로(상선)",
+"desc": "승강장 지하 2층 환승통로(상선)의 경사로",
 "stationKey": "6호선|공덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.87,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-공덕-승강장-B2(상,하)-2",
+"id": "SM-6-공덕-승강장-B2 환승통로(하선)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "공덕",
 "kind": "승강장",
-"location": "B2(상,하)",
-"desc": "승강장 지하 2층 (상,하)의 경사로",
+"location": "B2 환승통로(하선)",
+"desc": "승강장 지하 2층 환승통로(하선)의 경사로",
 "stationKey": "6호선|공덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.36,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-공덕-승강장-B2(상,하)-3",
+"id": "SM-6-공덕-승강장-B3 공항철도 환승통로(상선)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "공덕",
 "kind": "승강장",
-"location": "B2(상,하)",
-"desc": "승강장 지하 2층 (상,하)의 경사로",
+"location": "B3 공항철도 환승통로(상선)",
+"desc": "승강장 지하 3층 공항철도 환승통로(상선)의 경사로",
 "stationKey": "6호선|공덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.39,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-공덕-승강장-B2(상,하)-4",
+"id": "SM-6-공덕-승강장-B3 공항철도 환승통로(하선)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "공덕",
 "kind": "승강장",
-"location": "B2(상,하)",
-"desc": "승강장 지하 2층 (상,하)의 경사로",
+"location": "B3 공항철도 환승통로(하선)",
+"desc": "승강장 지하 3층 공항철도 환승통로(하선)의 경사로",
 "stationKey": "6호선|공덕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-효창공원앞-외부출입구-#1",
@@ -4375,7 +7251,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|효창공원앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.7,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-효창공원앞-외부출입구-#2",
@@ -4387,7 +7268,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|효창공원앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.7,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-효창공원앞-외부출입구-#3",
@@ -4399,19 +7285,63 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|효창공원앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-효창공원앞-대합실-B2 E/V앞",
+"id": "SM-6-효창공원앞-대합실-B2 E/V앞 (전면유효폭 2.2×2.1)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "효창공원앞",
 "kind": "대합실",
-"location": "B2 E/V앞",
-"desc": "대합실 지하 2층 E/V앞의 경사로",
+"location": "B2 E/V앞 (전면유효폭 2.2×2.1)",
+"desc": "대합실 지하 2층 E/V앞 (전면유효폭 2.2×2.1)의 경사로",
 "stationKey": "6호선|효창공원앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-6-효창공원앞-승강장-B3",
+"operator": "서울교통공사",
+"line": "6호선",
+"station": "효창공원앞",
+"kind": "승강장",
+"location": "B3",
+"desc": "승강장 지하 3층의 경사로",
+"stationKey": "6호선|효창공원앞",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-6-효창공원앞-승강장-B2",
+"operator": "서울교통공사",
+"line": "6호선",
+"station": "효창공원앞",
+"kind": "승강장",
+"location": "B2",
+"desc": "승강장 지하 2층의 경사로",
+"stationKey": "6호선|효창공원앞",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-삼각지-외부E/V-#8",
@@ -4423,7 +7353,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|삼각지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.5,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-삼각지-외부E/V-#12",
@@ -4435,7 +7370,12 @@ window.RAMPS = [
 "desc": "12번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|삼각지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-녹사평-외부출입구-#4",
@@ -4447,7 +7387,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|녹사평",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.03,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-녹사평-외부E/V-#1",
@@ -4459,7 +7404,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|녹사평",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-이태원-외부E/V-#2",
@@ -4471,7 +7421,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|이태원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-한강진-외부출입구-#3",
@@ -4483,7 +7438,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|한강진",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.18,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-한강진-외부E/V-#3",
@@ -4495,7 +7455,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|한강진",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.27,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-버티고개-외부출입구-#3",
@@ -4507,7 +7472,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|버티고개",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-버티고개-외부E/V-#2",
@@ -4519,19 +7489,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|버티고개",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-6-버티고개-대합실-B2 E/V앞",
+"id": "SM-6-버티고개-대합실-B2 E/V앞 (전면유효폭 2.9×2.5)",
 "operator": "서울교통공사",
 "line": "6호선",
 "station": "버티고개",
 "kind": "대합실",
-"location": "B2 E/V앞",
-"desc": "대합실 지하 2층 E/V앞의 경사로",
+"location": "B2 E/V앞 (전면유효폭 2.9×2.5)",
+"desc": "대합실 지하 2층 E/V앞 (전면유효폭 2.9×2.5)의 경사로",
 "stationKey": "6호선|버티고개",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-약수-외부출입구-#6",
@@ -4543,7 +7523,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|약수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-청구-외부E/V-#1",
@@ -4555,7 +7540,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|청구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.94,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-청구-외부E/V-#3",
@@ -4567,7 +7557,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|청구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-신당-외부출입구-#9",
@@ -4579,7 +7574,12 @@ window.RAMPS = [
 "desc": "9번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|신당",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.37,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-동묘앞-외부출입구-#5",
@@ -4591,7 +7591,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|동묘앞",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-창신-외부E/V-#3~4",
@@ -4603,7 +7608,12 @@ window.RAMPS = [
 "desc": "3~4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|창신",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.85,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-보문-외부출입구-#3",
@@ -4615,7 +7625,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|보문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.79,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-보문-외부출입구-#8",
@@ -4627,7 +7642,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|보문",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-안암-외부E/V-#1",
@@ -4639,7 +7659,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|안암",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-고려대-외부E/V-#4",
@@ -4651,7 +7676,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|고려대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.95,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-월곡-외부출입구-#5",
@@ -4663,7 +7693,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|월곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.28,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-월곡-외부E/V-#5",
@@ -4675,7 +7710,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|월곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.92,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-상월곡-외부E/V-#4",
@@ -4687,7 +7727,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|상월곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-돌곶이-외부E/V-#4",
@@ -4699,7 +7744,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|돌곶이",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.91,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-석계-외부E/V-#4",
@@ -4711,7 +7761,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|석계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.68,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-태릉입구-외부E/V-#8",
@@ -4723,7 +7778,12 @@ window.RAMPS = [
 "desc": "8번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|태릉입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.43,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-화랑대-외부E/V-#1",
@@ -4735,7 +7795,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|화랑대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-화랑대-외부E/V-#7",
@@ -4747,7 +7812,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|화랑대",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-봉화산-외부출입구-#4",
@@ -4759,7 +7829,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "6호선|봉화산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.63,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-봉화산-외부E/V-#2",
@@ -4771,7 +7846,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|봉화산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-6-봉화산-외부E/V-#4",
@@ -4783,7 +7863,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "6호선|봉화산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-도봉산-외부출입구-#2",
@@ -4795,7 +7880,29 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|도봉산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.04,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-도봉산-외부출입구-#1-1",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "도봉산",
+"kind": "외부출입구",
+"location": "#1-1",
+"desc": "1~1번 출구 입구의 경사로 (지상)",
+"stationKey": "7호선|도봉산",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-도봉산-대합실-1F",
@@ -4807,7 +7914,12 @@ window.RAMPS = [
 "desc": "대합실, 1F 부근 경사로",
 "stationKey": "7호선|도봉산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-수락산-외부출입구-#2",
@@ -4819,7 +7931,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|수락산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.14,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-수락산-외부E/V-#1",
@@ -4831,7 +7948,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|수락산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-마들-외부E/V-#2",
@@ -4843,7 +7965,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|마들",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-마들-외부E/V-#5",
@@ -4855,7 +7982,46 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|마들",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-마들-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "마들",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|마들",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.43,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-마들-외부E/V-#4",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "마들",
+"kind": "외부E/V",
+"location": "#4",
+"desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|마들",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-노원-외부E/V-#3",
@@ -4867,7 +8033,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|노원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-노원-외부E/V-#6",
@@ -4879,7 +8050,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|노원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-노원-대합실-B1",
@@ -4891,7 +8067,32 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|노원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.69,
+"officialSegments": [
+7.69,
+6.67
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-노원-외부E/V-#5",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "노원",
+"kind": "외부E/V",
+"location": "#5",
+"desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|노원",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중계-외부출입구-#2",
@@ -4903,7 +8104,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|중계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중계-외부출입구-#5",
@@ -4915,7 +8121,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|중계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중계-외부E/V-#3",
@@ -4927,7 +8138,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|중계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 1.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중계-외부E/V-#5",
@@ -4939,7 +8155,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|중계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중계-대합실-B1",
@@ -4951,19 +8172,15 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|중계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-7-중계-대합실-B1-2",
-"operator": "서울교통공사",
-"line": "7호선",
-"station": "중계",
-"kind": "대합실",
-"location": "B1",
-"desc": "대합실 지하 1층의 경사로",
-"stationKey": "7호선|중계",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.49,
+"officialSegments": [
+10.68,
+11.49
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-하계-외부출입구-#6",
@@ -4975,7 +8192,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|하계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-하계-외부E/V-#1",
@@ -4987,7 +8209,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|하계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-하계-외부E/V-#6",
@@ -4999,7 +8226,46 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|하계",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-하계-외부E/V-#4",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "하계",
+"kind": "외부E/V",
+"location": "#4",
+"desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|하계",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.86,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-하계-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "하계",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|하계",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-공릉-외부E/V-#2",
@@ -5011,7 +8277,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|공릉",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.56,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-공릉-대합실-B1",
@@ -5023,7 +8294,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|공릉",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.37,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-태릉입구-외부E/V-#2",
@@ -5035,7 +8311,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|태릉입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-태릉입구-대합실-B1",
@@ -5047,7 +8328,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|태릉입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.87,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-먹골-외부E/V-#2",
@@ -5059,7 +8345,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|먹골",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 25.83,
+"officialSegments": null,
+"officialCheck": "수치 확인 필요",
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중화-외부E/V-#3",
@@ -5071,7 +8362,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|중화",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.79,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-상봉-외부E/V-#2",
@@ -5083,7 +8379,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|상봉",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-면목-외부E/V-#3",
@@ -5095,7 +8396,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|면목",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.38,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-사가정-외부출입구-#1",
@@ -5107,7 +8413,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|사가정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-사가정-외부E/V-#3",
@@ -5119,7 +8430,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|사가정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.26,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-사가정-대합실-B1",
@@ -5131,7 +8447,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|사가정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.98,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-용마산-외부E/V-#1(1F)",
@@ -5143,7 +8464,12 @@ window.RAMPS = [
 "desc": "1번 출구 (1F) 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|용마산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-용마산-외부E/V-#1(2F)",
@@ -5155,7 +8481,12 @@ window.RAMPS = [
 "desc": "1번 출구 (2F) 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|용마산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-중곡-외부E/V-#1",
@@ -5167,7 +8498,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|중곡",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.49,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-군자-외부E/V-#7",
@@ -5179,7 +8515,12 @@ window.RAMPS = [
 "desc": "7번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|군자",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "nodata",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-어린이대공원-외부출입구-#5",
@@ -5191,7 +8532,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|어린이대공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 15.34,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-어린이대공원-외부E/V-#1",
@@ -5203,7 +8549,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|어린이대공원",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.45,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-뚝섬유원지-외부E/V-#1",
@@ -5215,7 +8566,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|뚝섬유원지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-뚝섬유원지-대합실-2F(화장실)",
@@ -5227,7 +8583,12 @@ window.RAMPS = [
 "desc": "대합실, 2F(화장실) 부근 경사로",
 "stationKey": "7호선|뚝섬유원지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.84,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-청담-외부출입구-#8",
@@ -5239,7 +8600,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|청담",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-청담-외부출입구-#13",
@@ -5251,7 +8617,12 @@ window.RAMPS = [
 "desc": "13번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|청담",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-청담-외부출입구-#14",
@@ -5263,7 +8634,12 @@ window.RAMPS = [
 "desc": "14번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|청담",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.47,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-청담-외부E/V-#5",
@@ -5275,7 +8651,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|청담",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.97,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-청담-외부E/V-#10",
@@ -5287,7 +8668,12 @@ window.RAMPS = [
 "desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|청담",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-강남구청-외부출입구-#2",
@@ -5299,7 +8685,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|강남구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-학동-외부출입구-#2",
@@ -5311,7 +8702,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|학동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.44,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-학동-외부E/V-#3",
@@ -5323,31 +8719,46 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|학동",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.68,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-7-논현-외부출입구-#6",
+"id": "SM-7-논현-외부출입구-#6(기존 #4출구)",
 "operator": "서울교통공사",
 "line": "7호선",
 "station": "논현",
 "kind": "외부출입구",
-"location": "#6",
-"desc": "6번 출구 입구의 경사로 (지상)",
+"location": "#6(기존 #4출구)",
+"desc": "#6(기존 #4출구) 출입구 경사로 (지상)",
 "stationKey": "7호선|논현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-7-논현-외부E/V-#10",
+"id": "SM-7-논현-외부E/V-#10(기존 #8출구)",
 "operator": "서울교통공사",
 "line": "7호선",
 "station": "논현",
 "kind": "외부E/V",
-"location": "#10",
-"desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"location": "#10(기존 #8출구)",
+"desc": "#10(기존 #8출구) 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|논현",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-반포-외부E/V-#1",
@@ -5359,7 +8770,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|반포",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.8,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-반포-외부E/V-#6",
@@ -5371,7 +8787,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|반포",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.29,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-반포-대합실-B1",
@@ -5383,7 +8804,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|반포",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.72,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-내방-외부출입구-#1",
@@ -5395,7 +8821,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|내방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.26,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-내방-외부출입구-#3",
@@ -5407,7 +8838,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|내방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.59,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-내방-외부출입구-#8",
@@ -5419,7 +8855,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|내방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.93,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-내방-외부E/V-#3",
@@ -5431,7 +8872,15 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|내방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.57,
+"officialSegments": [
+6.57,
+5.68
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-내방-외부E/V-#4",
@@ -5443,7 +8892,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|내방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "none",
+"officialPct": null,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-내방-외부E/V-#5",
@@ -5455,7 +8909,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|내방",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.94,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-이수-외부출입구-#4",
@@ -5467,7 +8926,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.42,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-이수-외부출입구-#5",
@@ -5479,7 +8943,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.4,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-이수-외부출입구-#8",
@@ -5491,7 +8960,12 @@ window.RAMPS = [
 "desc": "8번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.97,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-이수-외부출입구-#11",
@@ -5503,7 +8977,12 @@ window.RAMPS = [
 "desc": "11번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.75,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-이수-외부E/V-#10",
@@ -5515,7 +8994,12 @@ window.RAMPS = [
 "desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.33,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-이수-대합실-B1",
@@ -5527,19 +9011,32 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "7호선|총신대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.08,
+"officialSegments": [
+7.08,
+7.08
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-7-이수-대합실-B1-2",
+"id": "SM-7-남성-외부E/V-#2",
 "operator": "서울교통공사",
 "line": "7호선",
-"station": "이수",
-"kind": "대합실",
-"location": "B1",
-"desc": "대합실 지하 1층의 경사로",
-"stationKey": "7호선|총신대입구",
+"station": "남성",
+"kind": "외부E/V",
+"location": "#2",
+"desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|남성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-남성-외부E/V-#3",
@@ -5551,7 +9048,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|남성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.71,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-숭실대입구-외부E/V-#2",
@@ -5563,7 +9065,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|숭실대입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.18,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-숭실대입구-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "숭실대입구",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "7호선|숭실대입구",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.0,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-상도-외부출입구-#2",
@@ -5575,7 +9099,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|상도",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.68,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-상도-외부출입구-#3",
@@ -5587,7 +9116,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|상도",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.48,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-상도-외부출입구-#4",
@@ -5599,7 +9133,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|상도",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 10.91,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-상도-외부E/V-#5",
@@ -5611,7 +9150,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|상도",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.37,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-장승배기-외부출입구-#2",
@@ -5623,7 +9167,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|장승배기",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-장승배기-외부출입구-#5",
@@ -5635,7 +9184,12 @@ window.RAMPS = [
 "desc": "5번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|장승배기",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-장승배기-외부E/V-#2",
@@ -5647,7 +9201,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|장승배기",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.93,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-장승배기-대합실-B1 #1,2출구하부",
@@ -5659,7 +9218,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층 #1,2출구하부의 경사로",
 "stationKey": "7호선|장승배기",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.55,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-신대방삼거리-외부출입구-#6",
@@ -5671,7 +9235,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|신대방삼거리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.88,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-신대방삼거리-외부E/V-#2",
@@ -5683,7 +9252,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|신대방삼거리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 15.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-보라매-외부출입구-#7",
@@ -5695,7 +9269,12 @@ window.RAMPS = [
 "desc": "7번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|보라매",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-보라매-외부E/V-#6",
@@ -5707,7 +9286,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|보라매",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.6,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-신풍-외부E/V-#4",
@@ -5719,7 +9303,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|신풍",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.28,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-신풍-외부E/V-#5",
@@ -5731,7 +9320,12 @@ window.RAMPS = [
 "desc": "5번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|신풍",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.24,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-대림-외부E/V-#10",
@@ -5743,7 +9337,12 @@ window.RAMPS = [
 "desc": "10번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|대림",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.06,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-남구로-외부출입구-#1",
@@ -5755,7 +9354,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|남구로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.11,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-남구로-외부출입구-#4",
@@ -5767,7 +9371,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|남구로",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.87,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-가산디지털단지-외부E/V-#6",
@@ -5779,7 +9388,12 @@ window.RAMPS = [
 "desc": "6번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|가산디지털단지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.52,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-철산-외부E/V-#1",
@@ -5791,7 +9405,29 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|철산",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-7-철산-외부출입구-#4(경사로 추가)",
+"operator": "서울교통공사",
+"line": "7호선",
+"station": "철산",
+"kind": "외부출입구",
+"location": "#4(경사로 추가)",
+"desc": "#4(경사로 추가) 출입구 경사로 (지상)",
+"stationKey": "7호선|철산",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 3.64,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-광명사거리-외부E/V-#2",
@@ -5803,19 +9439,29 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|광명사거리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.85,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
-"id": "SM-7-천왕-외부출입구-#2",
+"id": "SM-7-천왕-외부출입구-#2,#3(위치수정)",
 "operator": "서울교통공사",
 "line": "7호선",
 "station": "천왕",
 "kind": "외부출입구",
-"location": "#2",
-"desc": "2번 출구 입구의 경사로 (지상)",
+"location": "#2,#3(위치수정)",
+"desc": "#2,#3(위치수정) 출입구 경사로 (지상)",
 "stationKey": "7호선|천왕",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.92,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-온수-외부출입구-#4",
@@ -5827,7 +9473,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|온수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.25,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-온수-외부출입구-#6",
@@ -5839,7 +9490,12 @@ window.RAMPS = [
 "desc": "6번 출구 입구의 경사로 (지상)",
 "stationKey": "7호선|온수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 12.35,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-7-온수-외부E/V-#2",
@@ -5851,7 +9507,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "7호선|온수",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.02,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-암사-외부출입구-#2",
@@ -5863,7 +9524,12 @@ window.RAMPS = [
 "desc": "2번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|암사",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 25.1,
+"officialSegments": null,
+"officialCheck": "수치 확인 필요",
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-암사-외부E/V-#3",
@@ -5875,7 +9541,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|암사",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.72,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-강동구청-외부출입구-#1",
@@ -5887,7 +9558,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|강동구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 16.12,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-강동구청-외부E/V-#4",
@@ -5899,7 +9575,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|강동구청",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.77,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-몽촌토성-외부출입구-#1",
@@ -5911,7 +9592,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|몽촌토성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 14.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-몽촌토성-외부E/V-#4",
@@ -5923,7 +9609,12 @@ window.RAMPS = [
 "desc": "4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|몽촌토성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.39,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-몽촌토성-대합실-B1",
@@ -5935,19 +9626,15 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "8호선|몽촌토성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
-},
-{
-"id": "SM-8-몽촌토성-대합실-B1-2",
-"operator": "서울교통공사",
-"line": "8호선",
-"station": "몽촌토성",
-"kind": "대합실",
-"location": "B1",
-"desc": "대합실 지하 1층의 경사로",
-"stationKey": "8호선|몽촌토성",
-"designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.57,
+"officialSegments": [
+7.25,
+7.57
+],
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-잠실-외부E/V-#9",
@@ -5959,7 +9646,12 @@ window.RAMPS = [
 "desc": "9번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|잠실",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.17,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-석촌-외부E/V-#1",
@@ -5971,7 +9663,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|석촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.9,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-석촌-대합실-B1",
@@ -5983,7 +9680,12 @@ window.RAMPS = [
 "desc": "대합실 지하 1층의 경사로",
 "stationKey": "8호선|석촌",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.23,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-송파-외부E/V-#1~2",
@@ -5995,7 +9697,29 @@ window.RAMPS = [
 "desc": "1~2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|송파",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 4.19,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-8-송파-외부E/V-#3~4",
+"operator": "서울교통공사",
+"line": "8호선",
+"station": "송파",
+"kind": "외부E/V",
+"location": "#3~4",
+"desc": "3~4번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "8호선|송파",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-가락시장-외부출입구-#3",
@@ -6007,7 +9731,12 @@ window.RAMPS = [
 "desc": "3번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|가락시장",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.62,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-문정-외부E/V-#2",
@@ -6019,7 +9748,12 @@ window.RAMPS = [
 "desc": "2번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|문정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.28,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-장지-외부E/V-#1",
@@ -6031,7 +9765,12 @@ window.RAMPS = [
 "desc": "1번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|장지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 2.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-장지-외부E/V-#3",
@@ -6043,7 +9782,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|장지",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.78,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-복정-외부출입구-#4",
@@ -6055,7 +9799,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|복정",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.04,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-산성-외부E/V-#3",
@@ -6067,7 +9816,12 @@ window.RAMPS = [
 "desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|산성",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 5.76,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-남한산성입구-외부출입구-#4",
@@ -6079,7 +9833,12 @@ window.RAMPS = [
 "desc": "4번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|남한산성입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 9.81,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-남한산성입구-대합실-B1(출구통로)",
@@ -6091,7 +9850,29 @@ window.RAMPS = [
 "desc": "대합실 지하 1층 (출구통로)의 경사로",
 "stationKey": "8호선|남한산성입구",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 7.22,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-8-남한산성입구-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "8호선",
+"station": "남한산성입구",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "8호선|남한산성입구",
+"designSlope": null,
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 6.23,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-단대오거리-외부출입구-#1",
@@ -6103,7 +9884,12 @@ window.RAMPS = [
 "desc": "1번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|단대오거리",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 13.08,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-모란-외부출입구-#12",
@@ -6115,7 +9901,12 @@ window.RAMPS = [
 "desc": "12번 출구 입구의 경사로 (지상)",
 "stationKey": "8호선|모란",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 8.06,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
 },
 {
 "id": "SM-8-모란-외부E/V-#11",
@@ -6127,7 +9918,51 @@ window.RAMPS = [
 "desc": "11번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
 "stationKey": "8호선|모란",
 "designSlope": null,
-"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)"
+"source": "서울교통공사 경사로 세부현황",
+"officialStatus": "ok",
+"officialPct": 11.67,
+"officialSegments": null,
+"officialCheck": null,
+"officialSource": "서울교통공사 관리 자료 (2022.08 작성)"
+},
+{
+"id": "SM-2-당산-외부E/V-#3",
+"operator": "서울교통공사",
+"line": "2호선",
+"station": "당산",
+"kind": "외부E/V",
+"location": "#3",
+"desc": "3번 출구 쪽 외부 엘리베이터 앞 경사로 (지상)",
+"stationKey": "2호선|당산",
+"designSlope": null,
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "notlisted"
+},
+{
+"id": "SM-3-독립문-외부출입구-#3",
+"operator": "서울교통공사",
+"line": "3호선",
+"station": "독립문",
+"kind": "외부출입구",
+"location": "#3",
+"desc": "3번 출구 입구의 경사로 (지상)",
+"stationKey": "3호선|독립문",
+"designSlope": null,
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "notlisted"
+},
+{
+"id": "SM-4-동대문-대합실-환승통로",
+"operator": "서울교통공사",
+"line": "4호선",
+"station": "동대문",
+"kind": "대합실",
+"location": "환승통로",
+"desc": "대합실, 환승통로 부근 경사로",
+"stationKey": "4호선|동대문",
+"designSlope": null,
+"source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
+"officialStatus": "notlisted"
 },
 {
 "id": "KR-매교-A2108038-011",

@@ -90,49 +90,102 @@ def load_stations():
     return coords, stations
 
 
+# 공개 목록(2024)과 공사 표(2022)가 같은 경사로를 다르게 적은 경우: 공개 목록 표기 -> 공사 표 표기들
+# 공사 표가 더 자세하므로 공사 표 쪽을 쓰고, 공개 목록 쪽은 목록에서 뺀다.
+PUBLIC_SUPERSEDED = {
+    ("1", "종로5가", "대합실", "화장실"): ["남자화장실", "여자화장실"],
+    ("2", "당산", "내부E/V", "내부E/V"): ["내부E/V(내선)", "내부E/V(외선)"],
+    ("2", "봉천", "대합실", "화장실"): ["화장실(좌)", "화장실(우)"],
+    ("2", "서울대입구", "대합실", "#5"): ["#5(하단)", "#5(상단)"],
+    ("2", "시청", "대합실", "환승통로"): ["지하 2층 상선 환승통로", "지하 2층 하선 E/S 환승통로"],
+    ("2", "을지로3가", "대합실", "환승통로"): ["환승통로(내선)", "환승통로(외선)"],
+    ("2", "잠실", "승강장", "06월 03일"): ["6-3"],              # 공개 CSV에서 엑셀이 "6-3"을 날짜로 바꾼 것
+    ("2", "잠실", "승강장", "내부계단"): ["내부계단(1)", "내부계단(2)", "내부계단(3)"],
+    ("2", "한양대", "대합실", "주민통로"): ["주민통로(왕십리측)", "주민통로(뚝섬측)"],
+    ("4", "서울", "대합실", "환승통로"): ["환승통로(#9-1번 출구 측)", "환승통로(#10번 출구 측)"],
+    ("5", "행당", "외부E/V", "#3"): ["#3(우측)", "#3(좌측)"],
+    ("6", "공덕", "승강장", "B2(상,하)"): ["B2 환승통로(상선)", "B2 환승통로(하선)"],
+    ("6", "버티고개", "대합실", "B2 E/V앞"): ["B2 E/V앞 (전면유효폭 2.9×2.5)"],
+    ("6", "새절", "외부E/V", "#1"): ["#1 (전면유효폭 2.9×1.2)"],
+    ("6", "역촌", "외부E/V", "#4"): ["#4 (전면유효폭 2.7×1.5)"],
+    ("6", "합정", "외부E/V", "#6"): ["#6 (전면유효폭 2.1×3.0)"],
+    ("6", "효창공원앞", "대합실", "B2 E/V앞"): ["B2 E/V앞 (전면유효폭 2.2×2.1)"],
+    ("7", "논현", "외부E/V", "#10"): ["#10(기존 #8출구)"],
+    ("7", "논현", "외부출입구", "#6"): ["#6(기존 #4출구)"],
+    ("7", "천왕", "외부출입구", "#2"): ["#2,#3(위치수정)"],
+}
+
+STATUS = {"있음": "ok", "경사로 없음": "none", "관리구간 외": "outside", "외부관리": "outside",
+          "별관관리": "outside", "공사중": "construction", "자료 없음": "nodata"}
+
+
 def load_official():
-    """서울교통공사 정보공개로 받은 값: {(호선, 역명, 구분, 위치): (상태, 경사%, 출처)}"""
-    out = {}
-    path = DATA / "official_slopes_seoul_metro.csv"
-    if not path.exists():
-        return out
-    with open(path, encoding="utf-8") as f:
+    """공사 자료(공개용: 상태와 % 값)를 경사로별로 묶는다. 한 경사로가 여러 구간이면 가장 가파른 값으로 판정."""
+    groups = {}
+    with open(DATA / "official_slopes_seoul_metro.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            status = {"있음": "ok", "경사로 없음": "none", "관리구간 외": "outside"}[r["공사답변"]]
-            pct = float(r["경사(%)"]) if r["경사(%)"] else None
-            out[(r["호선"], r["역명"], r["구분"], r["위치"])] = (status, pct, r["출처"])
+            key = (r["호선"], r["역명"], r["구분"], r["위치"])
+            g = groups.setdefault(key, {"segments": [], "statuses": [], "check": "", "source": r["출처"]})
+            g["statuses"].append(STATUS[r["공사답변"]])
+            if r["경사(%)"]:
+                g["segments"].append(round(float(r["경사(%)"]), 2))
+            if r["확인필요"]:
+                g["check"] = r["확인필요"]
+    out = {}
+    for key, g in groups.items():
+        st = "ok" if g["segments"] else g["statuses"][0]
+        out[key] = {
+            "officialStatus": st,
+            "officialPct": max(g["segments"]) if g["segments"] else None,
+            "officialSegments": g["segments"] if len(g["segments"]) > 1 else None,
+            "officialCheck": g["check"] or None,
+            "officialSource": g["source"],
+        }
     return out
+
+
+def seoul_ramp(line, station, kind, location, coords, no_coord, source):
+    key = STATION_ALIAS.get((line, station), (line, norm(station)))
+    if key not in coords:
+        no_coord.add(key)
+    return {
+        "id": f"SM-{line}-{station}-{kind}-{location}",
+        "operator": "서울교통공사",
+        "line": f"{line}호선",
+        "station": station,
+        "kind": kind,
+        "location": location,
+        "desc": describe(kind, location),
+        "stationKey": f"{key[0]}호선|{key[1]}",
+        "designSlope": None,
+        "source": source,
+    }
 
 
 def main():
     coords, stations = load_stations()
     official = load_official()
     ramps = []
-    seen = Counter()
     no_coord = set()
+
+    # 1) 공사 표(2022.08, 시범 19곳은 2026-12 답변)가 기본 목록
+    for (line, station, kind, location), off in official.items():
+        r = seoul_ramp(line, station, kind, location, coords, no_coord, "서울교통공사 경사로 세부현황")
+        r.update(off)
+        ramps.append(r)
+
+    # 2) 공개 목록(2024)에만 있는 경사로: 공사 표에 다르게 적힌 것은 빼고, 나머지는 "공사 자료에 없음"으로 남긴다
+    added_public = 0
     with open(DATA / "seoul_metro_ramps_20240331.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            base = f"SM-{row['호선']}-{row['역명']}-{row['구분']}-{row['위치']}"
-            seen[base] += 1
-            rid = base if seen[base] == 1 else f"{base}-{seen[base]}"
-            key = STATION_ALIAS.get((row["호선"], row["역명"]), (row["호선"], norm(row["역명"])))
-            if key not in coords:
-                no_coord.add(key)
-            ramps.append({
-                "id": rid,
-                "operator": "서울교통공사",
-                "line": f"{row['호선']}호선",
-                "station": row["역명"],
-                "kind": row["구분"],
-                "location": row["위치"],
-                "desc": describe(row["구분"], row["위치"]),
-                "stationKey": f"{key[0]}호선|{key[1]}",
-                "designSlope": None,
-                "source": "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)",
-            })
-            off = official.get((row["호선"], row["역명"], row["구분"], row["위치"]))
-            if off:
-                ramps[-1].update({"officialStatus": off[0], "officialPct": off[1], "officialSource": off[2]})
+            key = (row["호선"], row["역명"], row["구분"], row["위치"])
+            if key in official or key in PUBLIC_SUPERSEDED:
+                continue
+            r = seoul_ramp(*key, coords, no_coord, "서울교통공사 휠체어경사로 설치 현황 (2024-03-31)")
+            r.update({"officialStatus": "notlisted"})
+            if all(x["id"] != r["id"] for x in ramps):
+                ramps.append(r); added_public += 1
+    print(f"{len(official)} ramps from official table, {added_public} kept from the public list only")
 
     with open(DATA / "as_built_ramp_slopes.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -156,7 +209,6 @@ def main():
         header + "window.STATIONS = " + json.dumps(stations, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8")
     with_elev = sum(1 for s in stations.values() if s["elevators"])
-    print(f"{sum(1 for r in ramps if 'officialStatus' in r)} ramps with official answers")
     print(f"{len(ramps)} ramps -> data/ramps.js")
     print(f"{len(stations)} stations ({with_elev} with elevator points) -> data/stations.js")
     if no_coord:

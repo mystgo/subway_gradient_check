@@ -150,7 +150,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v0.9.1</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v1.0</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -395,7 +395,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "0.9.1";
+const APP_VERSION = "1.0";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -416,16 +416,20 @@ function grade(pct) {
   return { key: "bad", label: "기준 초과", color: "var(--bad)" };
 }
 const ratio = (pct) => pct > 0.05 ? "1:" + (100 / pct).toFixed(1) : "평지";
-// 실측과 비교할 참고값: 공사 정보공개 값이 있으면 우선, 없으면 준공도면 설계값
+// 실측과 비교할 참고값: 서울교통공사 자료가 있으면 우선, 없으면 준공도면 설계값.
+// 수치가 의심스러운 공사 자료(확인 필요)는 참고값으로 쓰지 않는다.
 function refOf(r) {
   if (!r) return null;
-  if (r.officialPct != null) return { pct: r.officialPct, label: "공사 자료", short: "공사" };
-  if (r.designSlope != null) return { pct: r.designSlope, label: "도면 설계값", short: "설계" };
+  if (r.officialPct != null && !r.officialCheck) return { pct: r.officialPct, label: "공사 자료", short: "공사", source: r.officialSource };
+  if (r.designSlope != null) return { pct: r.designSlope, label: "도면 설계값", short: "설계", source: r.source };
   return null;
 }
-const officialNote = (r) => r && r.officialStatus === "none" ? "공사 답변: 경사로 없음"
-  : r && r.officialStatus === "outside" ? "공사 답변: 관리구간 외" : "";
-const isPriority = (r) => r && r.officialPct != null && r.officialPct > 8.33;
+const OFFICIAL_NOTE = {
+  none: "공사 답변: 경사로 없음", outside: "공사 답변: 관리구간 외", construction: "공사 자료: 공사중",
+  nodata: "공사 자료: 수치 없음", notlisted: "공사 자료에 없음"
+};
+const officialNote = (r) => (r && OFFICIAL_NOTE[r.officialStatus]) || (r && r.officialCheck ? "공사 자료 확인 필요" : "");
+const isPriority = (r) => !!r && ((r.officialPct != null && r.officialPct > 12.5) || !!r.officialCheck);
 const pctToDeg = (p) => Math.atan(p / 100) * 180 / Math.PI;
 const degToPct = (d) => Math.tan(d * Math.PI / 180) * 100;
 const badge = (pct) => { const g = grade(pct); return `<span class="badge" style="--c:${g.color}">${g.label}</span>`; };
@@ -489,10 +493,13 @@ function selectRamp(id) {
   const r = rampById(id);
   const rec = latestRecord(id);
   $("target-info").innerHTML = `<b>${esc(r.station)}</b> ${esc(lineLabel(lineKey(r)))} · ${esc(r.desc || (r.kind + " " + r.location))}`
-    + (refOf(r) ? `<br>${refOf(r).label}: ${refOf(r).pct}% (${ratio(refOf(r).pct)}) ${badge(refOf(r).pct)}` : "")
-    + (isPriority(r) ? `<br><b style="color:var(--bad)">우선 측정 대상:</b> 공사 자료상 1/12 기준을 넘는 경사로입니다. 실제 기울기를 확인해 주세요.` : "")
-    + (officialNote(r) ? `<br><b style="color:var(--warn)">${officialNote(r)}</b> — 서울교통공사 정보공개(2026-12) 답변입니다.
+    + (refOf(r) ? `<br>${refOf(r).label}: ${refOf(r).pct}% (${ratio(refOf(r).pct)}) ${badge(refOf(r).pct)}
+        <br><small>출처: ${esc(refOf(r).source || "")}${r.officialSegments ? ` · 구간별 ${r.officialSegments.map(v => v + "%").join(", ")} (가장 가파른 구간으로 판정)` : ""}</small>` : "")
+    + (r.officialCheck ? `<br><b style="color:var(--warn)">공사 자료 확인 필요</b> — 공사 자료의 수치가 비정상적이거나(${esc(r.officialCheck)}) 오기일 수 있어 값을 표시하지 않습니다. 실제 기울기를 재 주세요.` : "")
+    + (isPriority(r) && !r.officialCheck ? `<br><b style="color:var(--bad)">우선 측정 대상:</b> 공사 자료상 1/8(12.5%)을 넘는 가파른 경사로입니다. 실제 기울기를 확인해 주세요.` : "")
+    + (["none", "outside"].includes(r.officialStatus) ? `<br><b style="color:var(--warn)">${officialNote(r)}</b> — 서울교통공사 자료입니다.
         현장에 경사로가 있는지 확인해 주세요. 있으면 평소처럼 측정하고, 없으면 측정하지 않아도 됩니다.` : "")
+    + (["construction", "nodata", "notlisted"].includes(r.officialStatus) ? `<br><b style="color:var(--warn)">${officialNote(r)}</b> — 현장에서 재 주시면 이 경사로의 첫 기록이 됩니다.` : "")
     + (rec ? `<br>최근 기록: ${rec.maxPct.toFixed(1)}% ${badge(rec.maxPct)} (${new Date(rec.at).toLocaleDateString("ko-KR")})`
       + (isMine(rec) ? ` <button class="btn" id="del-latest" style="padding:2px 10px;font-size:.8rem">이 기록 삭제</button>` : "") : "");
   if ($("del-latest")) $("del-latest").addEventListener("click", () => deleteRecord(rec.id));
