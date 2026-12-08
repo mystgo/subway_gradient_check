@@ -101,6 +101,12 @@
   .links a { margin-right: 12px; color: var(--accent); }
   a.btn { text-decoration: none; }
   .loc-box .steps li { margin-bottom: 2px; }
+  .callout { border: 2px solid var(--warn); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; background: var(--surface); }
+  .callout .big { font-size: 1.15rem; font-weight: 800; line-height: 1.45; margin: 0 0 6px; }
+  .callout p { margin: 0 0 8px; }
+  .progress-big { font-size: 1rem; font-weight: 700; margin: 6px 0; }
+  .verify { border-left: 4px solid var(--warn); padding: 8px 12px; margin-top: 8px; background: var(--bg); border-radius: 6px; }
+  .verify .big { font-size: 1.05rem; font-weight: 700; }
   #ov-map { height: 360px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); }
   .ov-st { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: var(--surface); }
   .ov-st > summary { list-style: none; cursor: pointer; padding: 10px 12px; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
@@ -159,7 +165,7 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v1.1</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v1.2</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
@@ -347,8 +353,13 @@
   <section id="tab-map" hidden>
     <div class="card">
       <h2>경사로 지도</h2>
-      <p class="hint">역마다 가장 가파른 경사로 기준으로 색을 칠했습니다. 현장 실측값이 있으면 실측값을, 없으면 서울교통공사 자료(2022년 작성)를 씁니다.
-        서류 값은 오래되어 지금과 다를 수 있습니다.</p>
+      <div class="callout" role="note">
+        <p class="big">이 값은 서울교통공사 서류(2022년 작성) 기준이에요.<br>지금 현장과 다를 수 있어요.</p>
+        <p>직접 재서 알려 주시면 지도가 더 정확해져요. 서류 값이 맞는지 확인만 해 주셔도 큰 도움이 됩니다.</p>
+        <div class="progress-big" id="ov-progress"></div>
+        <div class="progress" aria-hidden="true"><i id="ov-progress-bar" style="width:0%"></i></div>
+      </div>
+      <p class="hint">역마다 가장 가파른 경사로 기준으로 색을 칠했습니다. 현장에서 잰 값이 있으면 그 값을, 없으면 서류 값을 씁니다.</p>
       <div class="row">
         <div class="grow"><label for="ov-line">노선</label><select id="ov-line"></select></div>
         <div class="grow"><label for="ov-filter">보기</label>
@@ -394,7 +405,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "1.1";
+const APP_VERSION = "1.2";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -492,8 +503,9 @@ function selectRamp(id) {
   const r = rampById(id);
   const rec = latestRecord(id);
   $("target-info").innerHTML = `<b>${esc(r.station)}</b> ${esc(lineLabel(lineKey(r)))} · ${esc(r.desc || (r.kind + " " + r.location))}`
-    + (refOf(r) ? `<br>${refOf(r).label}: ${refOf(r).pct}% (${ratio(refOf(r).pct)}) ${badge(refOf(r).pct)}
-        <br><small>출처: ${esc(refOf(r).source || "")}${r.officialSegments ? ` · 구간별 ${r.officialSegments.map(v => v + "%").join(", ")} (가장 가파른 구간으로 판정)` : ""}</small>` : "")
+    + (refOf(r) ? `<div class="verify"><span class="big">서류상 ${refOf(r).pct}% (${ratio(refOf(r).pct)}) ${badge(refOf(r).pct)}</span>
+        <br>${rec ? "현장에서 잰 기록이 있어요. 달라졌다면 다시 재 주세요." : "<b>지금도 맞는지 재서 알려 주세요.</b> 확인만 해 주셔도 지도가 정확해져요."}
+        <br><small>출처: ${esc(refOf(r).source || "")}${r.officialSegments ? ` · 구간별 ${r.officialSegments.map(v => v + "%").join(", ")} (가장 가파른 구간으로 판정)` : ""}</small></div>` : "")
     + (r.officialCheck ? `<br><b style="color:var(--warn)">공사 자료 확인 필요</b> — 공사 자료의 수치가 비정상적이거나(${esc(r.officialCheck)}) 오기일 수 있어 값을 표시하지 않습니다. 실제 기울기를 재 주세요.` : "")
     + (isPriority(r) && !r.officialCheck ? `<br><b style="color:var(--bad)">우선 측정 대상:</b> 공사 자료상 1/8(12.5%)을 넘는 가파른 경사로입니다. 실제 기울기를 확인해 주세요.` : "")
     + (["none", "outside"].includes(r.officialStatus) ? `<br><b style="color:var(--warn)">${officialNote(r)}</b> — 서울교통공사 자료입니다.
@@ -854,6 +866,10 @@ function renderOverview() {
   const groups = ovFiltered();
   const nRamps = groups.reduce((a, g) => a + g.ramps.length, 0);
   $("ov-summary").textContent = `역 ${groups.length}곳 · 경사로 ${nRamps}곳 · 실측된 역 ${groups.filter(g => g.measured).length}곳`;
+  const all = allRamps().filter(r => !["none", "outside"].includes(r.officialStatus));
+  const done = all.filter(r => latestRecord(r.id)).length;
+  $("ov-progress").textContent = `경사로 ${all.length}곳 중 ${done}곳 현장 확인됨`;
+  $("ov-progress-bar").style.width = (all.length ? Math.max(done / all.length * 100, done ? 1 : 0) : 0) + "%";
   $("ov-list-title").textContent = `역 목록 (${groups.length})`;
   $("ov-list").innerHTML = groups.map(g => `<details class="ov-st" id="ov-${esc(g.key)}">
       <summary><span><b>${esc(g.station)}</b> <small class="hint">${esc(lineLabel(g.lk))} · 경사로 ${g.ramps.length}곳${g.over12 ? ` · 1/12 초과 ${g.over12}곳` : ""}</small></span>
@@ -861,8 +877,12 @@ function renderOverview() {
       ${g.ramps.map(r => { const v = rampValue(r), note = officialNote(r);
         return `<div class="ov-ramp"><span>${esc(r.desc || (r.kind + " " + r.location))}
             ${note ? `<span class="src">${esc(note)}</span>` : ""}
-            <button class="btn" data-goto="${esc(r.id)}" style="margin-top:4px;padding:3px 10px;font-size:.8rem">찾아가기·측정</button></span>
-          <span class="ov-val">${v ? `<b>${v.pct.toFixed(1)}%</b> ${badge(v.pct)}<span class="src">${esc(v.src)}${v.when ? " " + esc(v.when) : ""}</span>` : `<span class="chip">값 없음</span>`}</span></div>`; }).join("")}
+            ${(() => { const absent = ["none", "outside"].includes(r.officialStatus) && !(v && v.src === "실측");
+              const label = v && v.src === "실측" ? "찾아가기·다시 재기" : absent ? "있는지 확인하기" : "직접 재서 확인하기";
+              return `<button class="btn${v && v.src === "실측" || absent ? "" : " primary"}" data-goto="${esc(r.id)}"
+                style="display:block;margin-top:6px;padding:3px 10px;font-size:.8rem">${label}</button>`; })()}</span>
+          <span class="ov-val">${v ? `<b>${v.pct.toFixed(1)}%</b> ${badge(v.pct)}<span class="src">${
+            v.src === "실측" ? `현장 확인됨 ✓ ${esc(v.when)}` : `${esc(v.src)} · 현장 확인 필요`}</span>` : `<span class="chip">값 없음</span>`}</span></div>`; }).join("")}
     </details>`).join("") || `<p class="hint">조건에 맞는 역이 없습니다.</p>`;
   $("ov-list").querySelectorAll("[data-goto]").forEach(b => b.addEventListener("click", () => gotoRamp(b.dataset.goto)));
   drawOverviewMap(groups);
