@@ -101,6 +101,15 @@
   .links a { margin-right: 12px; color: var(--accent); }
   a.btn { text-decoration: none; }
   .loc-box .steps li { margin-bottom: 2px; }
+  #ov-map { height: 360px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); }
+  .ov-st { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; background: var(--surface); }
+  .ov-st > summary { list-style: none; cursor: pointer; padding: 10px 12px; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+  .ov-st > summary::-webkit-details-marker { display: none; }
+  .ov-st[open] > summary { border-bottom: 1px solid var(--line); }
+  .ov-ramp { display: flex; justify-content: space-between; gap: 8px; align-items: center; padding: 8px 12px; border-top: 1px solid var(--line); }
+  .ov-ramp:first-of-type { border-top: 0; }
+  .ov-val { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .src { font-size: .72rem; color: var(--muted); display: block; }
   .savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -4px 12px rgba(0,0,0,.08); }
   .savebar[hidden] { display: none; }
@@ -150,14 +159,14 @@
 </head>
 <body>
 <header>
-  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v1.0.1</small><span class="chip net" id="net"></span></h1>
+  <h1>지하철 경사도 지도 <small style="font-weight:400;color:var(--muted)">측정 도구 v1.1</small><span class="chip net" id="net"></span></h1>
   <p>지하철역 휠체어 경사로의 실제 기울기를 재고 기록합니다.</p>
 </header>
 
 <nav role="tablist">
   <button role="tab" aria-selected="true" data-tab="measure">현장 측정</button>
   <button role="tab" aria-selected="false" data-tab="status">측정 현황</button>
-  <button role="tab" aria-selected="false" data-tab="map">예시역 지도</button>
+  <button role="tab" aria-selected="false" data-tab="map">경사로 지도</button>
 </nav>
 
 <main>
@@ -337,41 +346,31 @@
   <!-- ================= 예시역 지도 ================= -->
   <section id="tab-map" hidden>
     <div class="card">
-      <h2 id="station-title">역 구조도</h2>
-      <p class="notice">※ "예시역"은 가상의 역이며, 모든 수치는 설명을 위한 예시 데이터입니다.</p>
-      <div class="legend">
-        <span style="--c:var(--ok)">1/12 이하 (기준 충족)</span>
-        <span style="--c:var(--warn)">1/12 ~ 1/8 (완화 기준)</span>
-        <span style="--c:var(--bad)">1/8 초과</span>
-        <span class="dash" style="--c:var(--unknown)">미측정</span>
-        <span style="--c:var(--text)">계단·에스컬레이터 (휠체어 불가)</span>
-        <span class="dash" style="--c:var(--accent)">엘리베이터</span>
+      <h2>경사로 지도</h2>
+      <p class="hint">역마다 가장 가파른 경사로 기준으로 색을 칠했습니다. 현장 실측값이 있으면 실측값을, 없으면 서울교통공사 자료(2022년 작성)를 씁니다.
+        서류 값은 오래되어 지금과 다를 수 있습니다.</p>
+      <div class="row">
+        <div class="grow"><label for="ov-line">노선</label><select id="ov-line"></select></div>
+        <div class="grow"><label for="ov-filter">보기</label>
+          <select id="ov-filter">
+            <option value="all">모든 역</option>
+            <option value="bad">1/8(12.5%) 넘는 경사로가 있는 역</option>
+            <option value="warn">1/12(8.3%) 넘는 경사로가 있는 역</option>
+            <option value="measured">현장 실측이 있는 역</option>
+          </select></div>
       </div>
-      <div class="map-wrap"><svg id="map" viewBox="0 0 780 440" role="img" aria-label="역 구조도"></svg></div>
-      <p class="hint">구간(선)을 누르면 상세 정보가 보입니다.</p>
+      <div class="legend" aria-hidden="true">
+        <span style="--c:var(--ok)">모두 1/12 이하</span>
+        <span style="--c:var(--warn)">1/12~1/8 있음</span>
+        <span style="--c:var(--bad)">1/8 초과 있음</span>
+        <span style="--c:var(--unknown)">값 없음</span>
+      </div>
+      <div id="ov-map" role="img" aria-label="역별 경사로 지도"></div>
+      <p id="ov-summary" class="hint" role="status"></p>
     </div>
     <div class="card">
-      <h2>구간 정보</h2>
-      <div id="edge-detail" class="detail"><span class="hint">선택된 구간이 없습니다.</span></div>
-    </div>
-    <div class="card">
-      <h2>휠체어 경로 찾기</h2>
-      <div class="row">
-        <label>출발 <select id="from" style="width:auto"></select></label>
-        <label>도착 <select id="to" style="width:auto"></select></label>
-      </div>
-      <div class="row">
-        <label>허용 최대 경사
-          <select id="max-slope" style="width:auto">
-            <option value="5">1/20 (5%) — 혼자 이동</option>
-            <option value="8.33" selected>1/12 (8.3%) — 법정 기준</option>
-            <option value="12.5">1/8 (12.5%) — 보조자 동행</option>
-          </select>
-        </label>
-        <label><input type="checkbox" id="allow-unknown" checked> 미측정 구간 포함</label>
-        <button class="btn primary" id="find-route">경로 찾기</button>
-      </div>
-      <div id="route-result" class="route-result"></div>
+      <h2 id="ov-list-title">역 목록</h2>
+      <div id="ov-list"></div>
     </div>
   </section>
   <p class="hint" style="text-align:center;margin:8px 0 24px">
@@ -395,7 +394,7 @@
 /* =========================================================
  * 공통
  * ========================================================= */
-const APP_VERSION = "1.0.1";
+const APP_VERSION = "1.1";
 const RAMPS = (window.RAMPS || []).slice();
 const KEY_RECORDS = "sgc-records-v1";
 const KEY_CUSTOM = "sgc-custom-ramps-v1";
@@ -815,150 +814,97 @@ $("reset").addEventListener("click", () => {
 });
 
 /* =========================================================
- * 4. 예시역 지도 (가상 데이터)
+ * 4. 경사로 지도 (실제 자료)
+ *   경사로마다 "지금 알 수 있는 값": 현장 실측 > 공사 자료/도면 설계값
  * ========================================================= */
-const STATION = {
-  name: "예시역",
-  levels: [ { z: 0, label: "지상", y: 60 }, { z: -1, label: "지하 1층 (대합실)", y: 220 }, { z: -2, label: "지하 2층 (승강장)", y: 380 } ],
-  nodes: [
-    { id: "E1", name: "1번 출구", type: "exit", z: 0, x: 150 }, { id: "E2", name: "2번 출구", type: "exit", z: 0, x: 330 },
-    { id: "E3", name: "3번 출구", type: "exit", z: 0, x: 520 }, { id: "E4", name: "4번 출구", type: "exit", z: 0, x: 720 },
-    { id: "C1", name: "대합실 서측", type: "hall", z: -1, x: 150 }, { id: "C2", name: "대합실 중앙", type: "hall", z: -1, x: 330 },
-    { id: "G", name: "개찰구", type: "gate", z: -1, x: 425 }, { id: "C3", name: "대합실 동측", type: "hall", z: -1, x: 520 },
-    { id: "C4", name: "대합실 동단", type: "hall", z: -1, x: 720 }, { id: "P", name: "승강장", type: "platform", z: -2, x: 425 },
-    { id: "T", name: "환승통로", type: "transfer", z: -2, x: 670 }
-  ],
-  edges: [
-    { id: "e1", from: "E1", to: "C1", type: "ramp", slope: 7.5, length: 24, note: "출입구 경사로 (지붕 있음)" },
-    { id: "e2", from: "E2", to: "C2", type: "stairs", slope: null, length: 18, note: "계단 전용 출구" },
-    { id: "e3", from: "E3", to: "C3", type: "elevator", slope: null, length: 0, note: "외부 엘리베이터" },
-    { id: "e4", from: "E4", to: "C4", type: "escalator", slope: null, length: 20, note: "상행 에스컬레이터 + 계단" },
-    { id: "e5", from: "C1", to: "C2", type: "ramp", slope: 10.2, length: 12, note: "통로 단차 경사로" },
-    { id: "e6", from: "C2", to: "G", type: "flat", slope: 1.0, length: 30, note: "" },
-    { id: "e7", from: "G", to: "C3", type: "flat", slope: 0.8, length: 30, note: "" },
-    { id: "e8", from: "C3", to: "C4", type: "ramp", slope: null, length: 40, note: "아직 측정하지 않음" },
-    { id: "e9", from: "G", to: "P", type: "elevator", slope: null, length: 0, note: "승강장 엘리베이터 (개찰구 안)" },
-    { id: "e10", from: "C3", to: "P", type: "stairs", slope: null, length: 22, note: "" },
-    { id: "e11", from: "P", to: "T", type: "ramp", slope: 13.5, length: 18, note: "환승통로 진입 경사로" }
-  ]
-};
-const TYPE_LABEL = { ramp: "경사로", flat: "평지 통로", stairs: "계단", escalator: "에스컬레이터", elevator: "엘리베이터" };
-const isSlopeType = (t) => t === "ramp" || t === "flat";
-const svg = $("map"), NS = "http://www.w3.org/2000/svg";
-const nodeById = Object.fromEntries(STATION.nodes.map(n => [n.id, n]));
-const levelY = Object.fromEntries(STATION.levels.map(l => [l.z, l.y]));
-let selectedEdge = null, routeEdges = new Set();
-function el(tag, attrs = {}, text) {
-  const e = document.createElementNS(NS, tag);
-  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
-  if (text != null) e.textContent = text;
-  return e;
+let ovMap = null, ovLayer = null;
+function rampValue(r) {
+  const rec = latestRecord(r.id);
+  if (rec) return { pct: rec.maxPct, src: "실측", when: new Date(rec.at).toLocaleDateString("ko-KR") };
+  const ref = refOf(r);
+  if (ref) return { pct: ref.pct, src: ref.label === "공사 자료" ? "공사 자료" : ref.label, when: "" };
+  return null;
 }
-const pos = (n) => ({ x: n.x, y: levelY[n.z] });
-function edgeStyle(e) {
-  if (e.type === "stairs" || e.type === "escalator") return { color: "var(--text)", dash: "2 6" };
-  if (e.type === "elevator") return { color: "var(--accent)", dash: "8 6" };
-  const g = grade(e.slope); return { color: g.color, dash: g.key === "unknown" ? "6 6" : null };
-}
-function edgeTag(e) {
-  if (!isSlopeType(e.type)) return TYPE_LABEL[e.type];
-  return e.slope == null ? "미측정" : e.slope.toFixed(1) + "%";
-}
-function drawMap() {
-  svg.innerHTML = "";
-  $("station-title").textContent = STATION.name + " 구조도";
-  for (const l of STATION.levels) {
-    svg.appendChild(el("rect", { class: "level-band", x: 0, y: l.y - 45, width: 780, height: 90, rx: 8 }));
-    svg.appendChild(el("text", { class: "level-label", x: 8, y: l.y - 30 }, l.label));
+function stationGroups() {
+  const by = new Map();
+  for (const r of allRamps()) {
+    const k = lineKey(r) + "|" + r.station;
+    if (!by.has(k)) by.set(k, { key: k, lk: lineKey(r), station: r.station, stationKey: r.stationKey, ramps: [] });
+    by.get(k).ramps.push(r);
   }
-  for (const e of STATION.edges) {
-    const a = pos(nodeById[e.from]), b = pos(nodeById[e.to]), s = edgeStyle(e);
-    const g = el("g", { class: "edge" + (selectedEdge === e.id ? " selected" : ""), tabindex: 0, role: "button",
-      "aria-label": `${nodeById[e.from].name}–${nodeById[e.to].name} ${TYPE_LABEL[e.type]} ${edgeTag(e)}` });
-    if (routeEdges.has(e.id)) g.appendChild(el("line", { class: "route-halo", x1: a.x, y1: a.y, x2: b.x, y2: b.y }));
-    const vis = el("line", { class: "vis", x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: s.color });
-    if (s.dash) vis.setAttribute("stroke-dasharray", s.dash);
-    g.appendChild(vis);
-    g.appendChild(el("line", { class: "hit", x1: a.x, y1: a.y, x2: b.x, y2: b.y }));
-    g.appendChild(el("text", { class: "tag", x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 - 6 }, edgeTag(e)));
-    g.addEventListener("click", () => selectEdge(e.id));
-    g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectEdge(e.id); } });
-    svg.appendChild(g);
+  for (const g of by.values()) {
+    const vals = g.ramps.map(rampValue).filter(Boolean);
+    g.worst = vals.length ? Math.max(...vals.map(v => v.pct)) : null;
+    g.measured = g.ramps.some(r => latestRecord(r.id));
+    g.over12 = vals.filter(v => v.pct > 8.33).length;
+    g.st = g.stationKey ? STATIONS[g.stationKey] : null;
   }
-  for (const n of STATION.nodes) {
-    const p = pos(n), g = el("g", { class: "node" });
-    g.appendChild(el("circle", { cx: p.x, cy: p.y, r: 8 }));
-    g.appendChild(el("text", { x: p.x, y: n.z === 0 ? p.y - 16 : p.y + 24 }, n.name));
-    svg.appendChild(g);
+  return [...by.values()].sort((a, b) => lineOrder(a.lk) - lineOrder(b.lk) || a.station.localeCompare(b.station, "ko"));
+}
+function ovFiltered() {
+  const line = $("ov-line").value, f = $("ov-filter").value;
+  return stationGroups().filter(g => (!line || g.lk === line)
+    && (f === "all" || (f === "bad" && g.worst > 12.5) || (f === "warn" && g.worst > 8.33) || (f === "measured" && g.measured)));
+}
+function renderOverview() {
+  if (!$("ov-line").options.length) {
+    const keys = [...new Set(allRamps().map(lineKey))].sort((a, b) => lineOrder(a) - lineOrder(b));
+    $("ov-line").innerHTML = `<option value="">전체 노선</option>` + keys.map(k => `<option value="${esc(k)}">${esc(lineLabel(k))}</option>`).join("");
   }
+  const groups = ovFiltered();
+  const nRamps = groups.reduce((a, g) => a + g.ramps.length, 0);
+  $("ov-summary").textContent = `역 ${groups.length}곳 · 경사로 ${nRamps}곳 · 실측된 역 ${groups.filter(g => g.measured).length}곳`;
+  $("ov-list-title").textContent = `역 목록 (${groups.length})`;
+  $("ov-list").innerHTML = groups.map(g => `<details class="ov-st" id="ov-${esc(g.key)}">
+      <summary><span><b>${esc(g.station)}</b> <small class="hint">${esc(lineLabel(g.lk))} · 경사로 ${g.ramps.length}곳${g.over12 ? ` · 1/12 초과 ${g.over12}곳` : ""}</small></span>
+        <span>${g.worst != null ? badge(g.worst) : `<span class="chip">값 없음</span>`}</span></summary>
+      ${g.ramps.map(r => { const v = rampValue(r), note = officialNote(r);
+        return `<div class="ov-ramp"><span>${esc(r.desc || (r.kind + " " + r.location))}
+            ${note ? `<span class="src">${esc(note)}</span>` : ""}
+            <button class="btn" data-goto="${esc(r.id)}" style="margin-top:4px;padding:3px 10px;font-size:.8rem">찾아가기·측정</button></span>
+          <span class="ov-val">${v ? `<b>${v.pct.toFixed(1)}%</b> ${badge(v.pct)}<span class="src">${esc(v.src)}${v.when ? " " + esc(v.when) : ""}</span>` : `<span class="chip">값 없음</span>`}</span></div>`; }).join("")}
+    </details>`).join("") || `<p class="hint">조건에 맞는 역이 없습니다.</p>`;
+  $("ov-list").querySelectorAll("[data-goto]").forEach(b => b.addEventListener("click", () => gotoRamp(b.dataset.goto)));
+  drawOverviewMap(groups);
 }
-function selectEdge(id) {
-  selectedEdge = id;
-  const e = STATION.edges.find(x => x.id === id);
-  $("edge-detail").innerHTML = `<dl>
-    <dt>구간</dt><dd>${nodeById[e.from].name} ↔ ${nodeById[e.to].name}</dd>
-    <dt>종류</dt><dd>${TYPE_LABEL[e.type]}</dd>
-    ${isSlopeType(e.type) ? `<dt>경사</dt><dd>${e.slope == null ? "미측정" : `${e.slope.toFixed(1)}% (${ratio(e.slope)})`} ${badge(e.slope)}</dd>` : ""}
-    ${e.length ? `<dt>길이</dt><dd>약 ${e.length}m</dd>` : ""}
-    <dt>휠체어</dt><dd>${e.type === "stairs" || e.type === "escalator" ? "이용 불가" : "이용 가능 (경사 조건 확인)"}</dd>
-    ${e.note ? `<dt>메모</dt><dd>${e.note}</dd>` : ""}</dl>`;
-  drawMap();
-}
-function findRoute(from, to, maxSlope, allowUnknown) {
-  const passable = (e) => e.type === "elevator" || (isSlopeType(e.type) && (e.slope == null ? allowUnknown : e.slope <= maxSlope));
-  const cost = (e) => e.type === "elevator" ? 15 : (e.length || 1) * (1 + (e.slope ?? 5) / 5);
-  const dist = { [from]: 0 }, prev = {}, done = new Set();
-  while (true) {
-    let u = null;
-    for (const k in dist) if (!done.has(k) && (u === null || dist[k] < dist[u])) u = k;
-    if (u === null || u === to) break;
-    done.add(u);
-    for (const e of STATION.edges) {
-      if (!passable(e)) continue;
-      const v = e.from === u ? e.to : e.to === u ? e.from : null;
-      if (!v || done.has(v)) continue;
-      const d = dist[u] + cost(e);
-      if (dist[v] === undefined || d < dist[v]) { dist[v] = d; prev[v] = { node: u, edge: e }; }
+function colorOf(pct) { return pct == null ? "#8a919c" : pct <= 8.33 ? "#1f8a4c" : pct <= 12.5 ? "#c27c00" : "#c8322f"; }
+function drawOverviewMap(groups) {
+  if (!navigator.onLine) { $("ov-map").innerHTML = `<p class="hint" style="padding:12px">오프라인이라 지도를 표시할 수 없습니다. 아래 목록은 볼 수 있습니다.</p>`; return; }
+  loadLeaflet().then((L) => {
+    if (!ovMap) {
+      ovMap = L.map("ov-map").setView([37.5585, 126.9900], 11);
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap contributors" }).addTo(ovMap);
     }
-  }
-  if (dist[to] === undefined) return null;
-  const path = [];
-  for (let n = to; n !== from; n = prev[n].node) path.unshift({ from: prev[n].node, to: n, edge: prev[n].edge });
-  return path;
-}
-(function initMap() {
-  const opts = STATION.nodes.map(n => `<option value="${n.id}">${n.name}</option>`).join("");
-  $("from").innerHTML = opts; $("to").innerHTML = opts; $("from").value = "E1"; $("to").value = "P";
-  $("find-route").addEventListener("click", () => {
-    const from = $("from").value, to = $("to").value;
-    const maxSlope = parseFloat($("max-slope").value), allowUnknown = $("allow-unknown").checked;
-    const out = $("route-result");
-    if (from === to) { out.textContent = "출발지와 도착지가 같습니다."; routeEdges = new Set(); drawMap(); return; }
-    const path = findRoute(from, to, maxSlope, allowUnknown);
-    if (!path) {
-      routeEdges = new Set();
-      const alt = nodeById[from].type === "exit"
-        ? STATION.nodes.filter(n => n.type === "exit" && n.id !== from && findRoute(n.id, to, maxSlope, allowUnknown)) : [];
-      out.innerHTML = `<b style="color:var(--bad)">조건에 맞는 경로가 없습니다.</b> ` + (alt.length
-        ? `대신 <b>${alt.map(n => n.name).join(", ")}</b>로 들어오면 이동할 수 있습니다.` : `허용 경사를 높이거나 다른 출발지를 선택해 보세요.`);
-    } else {
-      routeEdges = new Set(path.map(p => p.edge.id));
-      const unknown = path.some(p => isSlopeType(p.edge.type) && p.edge.slope == null);
-      const maxOn = Math.max(0, ...path.map(p => p.edge.slope ?? 0));
-      out.innerHTML = `<b style="color:var(--ok)">이동 가능한 경로를 찾았습니다.</b><ol>${path.map(p => `<li>${nodeById[p.from].name} → ${nodeById[p.to].name}
-        · ${TYPE_LABEL[p.edge.type]}${isSlopeType(p.edge.type) ? ` ${p.edge.slope == null ? "(미측정)" : p.edge.slope.toFixed(1) + "%"}` : ""}</li>`).join("")}</ol>
-        <div class="hint">경로상 최대 경사: ${maxOn.toFixed(1)}%${unknown ? " · <span style='color:var(--warn)'>미측정 구간이 포함되어 있습니다</span>" : ""}</div>`;
+    if (ovLayer) ovLayer.remove();
+    ovLayer = L.layerGroup().addTo(ovMap);
+    const pts = [];
+    for (const g of groups) {
+      if (!g.st) continue;
+      const p = [g.st.lat, g.st.lng]; pts.push(p);
+      L.circleMarker(p, { radius: g.worst > 12.5 ? 7 : 5, color: "#fff", weight: 1.5, fillColor: colorOf(g.worst), fillOpacity: .95 })
+        .bindTooltip(`${g.station} (${lineLabel(g.lk)})${g.worst != null ? " · 최대 " + g.worst.toFixed(1) + "%" : ""}`)
+        .on("click", () => { const d = document.getElementById("ov-" + g.key); if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "center" }); } })
+        .addTo(ovLayer);
     }
-    drawMap();
-  });
-  drawMap();
-})();
+    if (pts.length) ovMap.fitBounds(L.latLngBounds(pts).pad(0.05), { maxZoom: 15 });
+    setTimeout(() => ovMap.invalidateSize(), 0);
+  }).catch(() => { $("ov-map").innerHTML = `<p class="hint" style="padding:12px">지도를 불러오지 못했습니다. 아래 목록은 볼 수 있습니다.</p>`; });
+}
+function gotoRamp(id) {
+  const r = rampById(id); if (!r) return;
+  document.querySelector('nav button[data-tab="measure"]').click();
+  $("q").value = ""; $("line-sel").value = lineKey(r); fillStations(); $("station-sel").value = r.station; renderRampList();
+  selectRamp(id);
+}
+$("ov-line").addEventListener("change", renderOverview);
+$("ov-filter").addEventListener("change", renderOverview);
 
 /* ---------- 탭 ---------- */
 document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("click", () => {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b === btn));
   for (const t of ["measure", "status", "map"]) $("tab-" + t).hidden = btn.dataset.tab !== t;
   if (btn.dataset.tab === "status") renderStatus();
+  if (btn.dataset.tab === "map") renderOverview();
   updateButtons();
 }));
 
